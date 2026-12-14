@@ -10,6 +10,7 @@
  */
 import path from "node:path"
 import fs from "node:fs"
+import { pathToFileURL } from "node:url"
 import { DatabaseSync } from "node:sqlite"
 
 export const WEATHER_DATA_DIR = path.join(process.cwd(), "data", "weather")
@@ -34,7 +35,8 @@ export function getWeatherDb(): DatabaseSync {
         `Run 'python pipeline/weather_data_pipeline.py' to build it.`
     )
   }
-  cachedDb = new DatabaseSync(WEATHER_SQLITE_PATH, { readOnly: true })
+  const immutableUri = `${pathToFileURL(WEATHER_SQLITE_PATH).href}?immutable=1`
+  cachedDb = new DatabaseSync(immutableUri, { readOnly: true })
   return cachedDb
 }
 
