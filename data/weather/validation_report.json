@@ -1,0 +1,399 @@
+{
+  "validated_at": "2026-12-08T11:39:17.216382+00:00",
+  "overall_status": "PASSED",
+  "data_status": "SYNTHETIC",
+  "source": "HeatShield synthetic generator v1",
+  "generator_seed": 20261208,
+  "files": {
+    "monthly_csv": "Weather Data/Weather Data.csv",
+    "daily_csv": "Weather Data/weather_daily.csv"
+  },
+  "counts": {
+    "monthly_records": 1200,
+    "daily_records": 36520,
+    "cities": 20,
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "months_per_city": 60
+  },
+  "checks": [
+    {
+      "check": "monthly_columns",
+      "passed": true,
+      "details": {
+        "expected": 28,
+        "actual": 28,
+        "exact_match": true
+      }
+    },
+    {
+      "check": "daily_columns",
+      "passed": true,
+      "details": {
+        "expected": 21,
+        "actual": 21,
+        "exact_match": true
+      }
+    },
+    {
+      "check": "missing_and_type_parse_errors",
+      "passed": true,
+      "details": {
+        "monthly_errors": 0,
+        "daily_errors": 0
+      }
+    },
+    {
+      "check": "row_counts",
+      "passed": true,
+      "details": {
+        "monthly_expected": 1200,
+        "monthly_actual": 1200,
+        "daily_expected": 36520,
+        "daily_actual": 36520
+      }
+    },
+    {
+      "check": "twenty_unique_cities",
+      "passed": true,
+      "details": {
+        "monthly_city_count": 20,
+        "daily_city_count": 20,
+        "matches_expected_20": true
+      }
+    },
+    {
+      "check": "five_complete_years_twelve_months",
+      "passed": true,
+      "details": {
+        "monthly_years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "daily_years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "all_city_years_have_12_months": true
+      }
+    },
+    {
+      "check": "valid_dates_and_range",
+      "passed": true,
+      "details": {
+        "invalid_monthly_dates": 0,
+        "invalid_daily_dates": 0,
+        "start_date": "2021-01-01",
+        "end_date": "2025-12-31"
+      }
+    },
+    {
+      "check": "unique_keys_no_duplicates",
+      "passed": true,
+      "details": {
+        "monthly_duplicates": 0,
+        "daily_duplicates": 0
+      }
+    },
+    {
+      "check": "valid_consistent_coordinates",
+      "passed": true,
+      "details": {
+        "invalid_coords": 0,
+        "inconsistent_city_coords": 0
+      }
+    },
+    {
+      "check": "temperature_ranges_and_consistency",
+      "passed": true,
+      "details": {
+        "range_violations": 0,
+        "min_mean_max_order_violations": 0
+      }
+    },
+    {
+      "check": "nonnegative_rainfall",
+      "passed": true,
+      "details": {
+        "violations": 0
+      }
+    },
+    {
+      "check": "humidity_0_to_100",
+      "passed": true,
+      "details": {
+        "violations": 0
+      }
+    },
+    {
+      "check": "satellite_indices_minus1_to_1",
+      "passed": true,
+      "details": {
+        "violations": 0
+      }
+    },
+    {
+      "check": "wind_cloud_solar_pm_bounds",
+      "passed": true,
+      "details": {
+        "violations": 0
+      }
+    },
+    {
+      "check": "consistent_synthetic_provenance",
+      "passed": true,
+      "details": {
+        "data_status_values": [
+          "SYNTHETIC"
+        ],
+        "source_values": [
+          "HeatShield synthetic generator v1"
+        ]
+      }
+    },
+    {
+      "check": "monthly_daily_aggregation_agreement",
+      "passed": true,
+      "details": {
+        "day_count_mismatches": 0,
+        "metrics": {
+          "air_temp_mean_c": {
+            "daily_column": "air_temp_mean_c",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "air_temp_min_mean_c": {
+            "daily_column": "air_temp_min_c",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "air_temp_max_mean_c": {
+            "daily_column": "air_temp_max_c",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "air_temp_peak_c": {
+            "daily_column": "air_temp_max_c",
+            "aggregation": "max",
+            "tolerance": 0.01,
+            "max_abs_diff": 0.0,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "humidity_mean_pct": {
+            "daily_column": "humidity_pct",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "rainfall_total_mm": {
+            "daily_column": "rainfall_mm",
+            "aggregation": "sum",
+            "tolerance": 0.05,
+            "max_abs_diff": 0.0,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "wind_speed_mean_kmh": {
+            "daily_column": "wind_speed_kmh",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "cloud_cover_mean_pct": {
+            "daily_column": "cloud_cover_pct",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "solar_radiation_mean_mj_m2_day": {
+            "daily_column": "solar_radiation_mj_m2_day",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "pm25_mean_ug_m3": {
+            "daily_column": "pm25_ug_m3",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          },
+          "pm10_mean_ug_m3": {
+            "daily_column": "pm10_ug_m3",
+            "aggregation": "mean",
+            "tolerance": 0.02,
+            "max_abs_diff": 0.005,
+            "rows_exceeding_tolerance": 0,
+            "passed": true
+          }
+        }
+      }
+    }
+  ],
+  "summary_ranges": {
+    "daily": {
+      "air_temp_mean_c": {
+        "min": 8.32,
+        "max": 40.57,
+        "mean": 26.686
+      },
+      "air_temp_min_c": {
+        "min": 2.38,
+        "max": 35.15,
+        "mean": 21.737
+      },
+      "air_temp_max_c": {
+        "min": 14.27,
+        "max": 48.19,
+        "mean": 31.634
+      },
+      "humidity_pct": {
+        "min": 15.0,
+        "max": 98.0,
+        "mean": 62.776
+      },
+      "rainfall_mm": {
+        "min": 0.0,
+        "max": 251.54,
+        "mean": 3.274
+      },
+      "wind_speed_kmh": {
+        "min": 0.5,
+        "max": 23.5,
+        "mean": 8.253
+      },
+      "cloud_cover_pct": {
+        "min": 0.0,
+        "max": 100.0,
+        "mean": 40.25
+      },
+      "solar_radiation_mj_m2_day": {
+        "min": 3.15,
+        "max": 30.0,
+        "mean": 17.002
+      },
+      "pm25_ug_m3": {
+        "min": 3.0,
+        "max": 240.81,
+        "mean": 43.583
+      },
+      "pm10_ug_m3": {
+        "min": 4.14,
+        "max": 494.49,
+        "mean": 79.521
+      }
+    },
+    "monthly": {
+      "air_temp_mean_c": {
+        "min": 11.38,
+        "max": 37.14,
+        "mean": 26.677
+      },
+      "air_temp_min_mean_c": {
+        "min": 5.19,
+        "max": 31.72,
+        "mean": 21.727
+      },
+      "air_temp_max_mean_c": {
+        "min": 17.58,
+        "max": 42.95,
+        "mean": 31.626
+      },
+      "air_temp_peak_c": {
+        "min": 20.54,
+        "max": 48.19,
+        "mean": 35.334
+      },
+      "humidity_mean_pct": {
+        "min": 24.82,
+        "max": 93.98,
+        "mean": 62.702
+      },
+      "rainfall_total_mm": {
+        "min": 0.32,
+        "max": 1582.48,
+        "mean": 99.65
+      },
+      "wind_speed_mean_kmh": {
+        "min": 6.27,
+        "max": 11.7,
+        "mean": 8.251
+      },
+      "cloud_cover_mean_pct": {
+        "min": 6.43,
+        "max": 84.6,
+        "mean": 40.175
+      },
+      "solar_radiation_mean_mj_m2_day": {
+        "min": 10.0,
+        "max": 25.58,
+        "mean": 17.015
+      },
+      "lst_day_mean_c": {
+        "min": 24.5,
+        "max": 54.36,
+        "mean": 38.923
+      },
+      "lst_night_mean_c": {
+        "min": 7.62,
+        "max": 34.21,
+        "mean": 23.346
+      },
+      "ndvi": {
+        "min": 0.106,
+        "max": 0.69,
+        "mean": 0.362
+      },
+      "ndbi": {
+        "min": 0.074,
+        "max": 0.467,
+        "mean": 0.274
+      },
+      "ndwi": {
+        "min": -0.309,
+        "max": 0.014,
+        "mean": -0.175
+      },
+      "pm25_mean_ug_m3": {
+        "min": 9.47,
+        "max": 120.05,
+        "mean": 43.651
+      },
+      "pm10_mean_ug_m3": {
+        "min": 17.01,
+        "max": 222.37,
+        "mean": 79.644
+      }
+    }
+  }
+}

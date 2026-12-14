@@ -1,0 +1,1201 @@
+city_id,city,state,country,latitude,longitude,year,month,month_start,days_in_month,lst_day_mean_c,lst_night_mean_c,ndvi,ndbi,ndwi,data_status,source
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,1,2021-01-01,31,35.94,22.3,0.317,0.276,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,2,2021-02-01,28,34.23,24.37,0.322,0.236,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,3,2021-03-01,31,36.29,24.88,0.351,0.255,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,4,2021-04-01,30,39.8,27.56,0.289,0.279,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,5,2021-05-01,31,44.27,28.25,0.315,0.258,-0.197,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,6,2021-06-01,30,38.63,27.23,0.505,0.238,-0.039,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,7,2021-07-01,31,30.19,22.02,0.491,0.229,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,8,2021-08-01,31,34.37,23.77,0.492,0.237,-0.064,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,9,2021-09-01,30,34.29,24.33,0.472,0.229,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,10,2021-10-01,31,35.84,26.12,0.469,0.225,-0.076,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,11,2021-11-01,30,37.94,24.73,0.38,0.253,-0.178,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2021,12,2021-12-01,31,37.3,24.23,0.328,0.269,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,1,2022-01-01,31,37.12,23.82,0.294,0.267,-0.196,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,2,2022-02-01,28,40.26,24.74,0.285,0.27,-0.251,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,3,2022-03-01,31,39.64,27.3,0.331,0.279,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,4,2022-04-01,30,41.36,28.37,0.332,0.271,-0.252,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,5,2022-05-01,31,40.42,27.57,0.351,0.269,-0.172,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,6,2022-06-01,30,35.92,27.13,0.499,0.234,-0.051,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,7,2022-07-01,31,34.56,25.88,0.466,0.226,-0.045,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,8,2022-08-01,31,35.35,26.59,0.507,0.21,-0.088,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,9,2022-09-01,30,35.67,26.63,0.516,0.224,-0.069,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,10,2022-10-01,31,37.21,27.55,0.469,0.21,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,11,2022-11-01,30,37.07,26.64,0.367,0.239,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2022,12,2022-12-01,31,36.96,26.15,0.36,0.283,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,1,2023-01-01,31,35.38,22.38,0.35,0.276,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,2,2023-02-01,28,38.17,25.82,0.33,0.27,-0.245,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,3,2023-03-01,31,42.24,25.88,0.296,0.272,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,4,2023-04-01,30,43.67,29.69,0.336,0.282,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,5,2023-05-01,31,39.23,27.58,0.359,0.238,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,6,2023-06-01,30,37.46,27.63,0.492,0.205,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,7,2023-07-01,31,34.99,24.9,0.516,0.233,-0.115,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,8,2023-08-01,31,34.04,25.47,0.507,0.242,-0.064,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,9,2023-09-01,30,35.68,24.66,0.444,0.259,-0.063,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,10,2023-10-01,31,38.95,26.98,0.467,0.24,-0.139,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,11,2023-11-01,30,39.27,27.18,0.368,0.259,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2023,12,2023-12-01,31,36.77,25.66,0.364,0.253,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,1,2024-01-01,31,37.17,23.93,0.3,0.261,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,2,2024-02-01,29,38.49,24.9,0.271,0.316,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,3,2024-03-01,31,40.95,26.38,0.28,0.292,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,4,2024-04-01,30,42.31,27.56,0.341,0.26,-0.199,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,5,2024-05-01,31,42.31,29.15,0.305,0.304,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,6,2024-06-01,30,41.16,26.61,0.447,0.237,-0.068,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,7,2024-07-01,31,33.17,25.23,0.531,0.23,-0.037,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,8,2024-08-01,31,34.86,26.03,0.529,0.242,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,9,2024-09-01,30,34.99,25.19,0.514,0.228,-0.073,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,10,2024-10-01,31,36.47,27.28,0.488,0.233,-0.067,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,11,2024-11-01,30,36.55,24.59,0.36,0.233,-0.171,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2024,12,2024-12-01,31,37.1,23.97,0.338,0.278,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,1,2025-01-01,31,37.66,24.82,0.323,0.279,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,2,2025-02-01,28,39.33,25.18,0.334,0.27,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,3,2025-03-01,31,41.01,28.62,0.307,0.29,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,4,2025-04-01,30,45.24,29.68,0.323,0.285,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,5,2025-05-01,31,43.13,29.16,0.298,0.314,-0.205,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,6,2025-06-01,30,35.88,24.49,0.545,0.232,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,7,2025-07-01,31,36.09,26.0,0.476,0.222,0.014,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,8,2025-08-01,31,31.65,25.12,0.558,0.21,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,9,2025-09-01,30,37.11,25.54,0.533,0.249,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,10,2025-10-01,31,39.03,27.46,0.465,0.248,-0.112,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,11,2025-11-01,30,39.58,27.93,0.344,0.284,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+thane,Thane,Maharashtra,India,19.2183,72.9781,2025,12,2025-12-01,31,36.39,23.75,0.293,0.307,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,1,2021-01-01,31,35.93,24.0,0.211,0.372,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,2,2021-02-01,28,38.17,23.25,0.259,0.372,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,3,2021-03-01,31,38.84,25.08,0.235,0.395,-0.253,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,4,2021-04-01,30,44.58,29.99,0.166,0.376,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,5,2021-05-01,31,43.61,28.75,0.257,0.363,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,6,2021-06-01,30,38.85,26.01,0.379,0.35,-0.076,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,7,2021-07-01,31,34.79,25.88,0.454,0.339,-0.074,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,8,2021-08-01,31,35.75,24.58,0.419,0.33,-0.059,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,9,2021-09-01,30,35.31,22.97,0.404,0.342,-0.082,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,10,2021-10-01,31,38.05,27.03,0.384,0.362,-0.101,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,11,2021-11-01,30,39.72,25.95,0.288,0.357,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2021,12,2021-12-01,31,36.7,24.72,0.235,0.358,-0.18,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,1,2022-01-01,31,39.51,24.63,0.262,0.344,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,2,2022-02-01,28,39.13,25.63,0.233,0.386,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,3,2022-03-01,31,40.36,27.3,0.248,0.399,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,4,2022-04-01,30,43.75,28.79,0.274,0.373,-0.191,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,5,2022-05-01,31,44.34,30.83,0.235,0.355,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,6,2022-06-01,30,41.34,28.35,0.379,0.388,-0.112,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,7,2022-07-01,31,37.03,26.33,0.42,0.331,-0.044,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,8,2022-08-01,31,34.98,24.38,0.417,0.339,-0.034,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,9,2022-09-01,30,39.68,28.79,0.407,0.311,-0.041,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,10,2022-10-01,31,37.87,27.02,0.412,0.319,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,11,2022-11-01,30,41.07,27.97,0.242,0.37,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2022,12,2022-12-01,31,38.11,24.41,0.246,0.363,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,1,2023-01-01,31,37.18,23.66,0.255,0.365,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,2,2023-02-01,28,40.35,24.35,0.182,0.392,-0.282,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,3,2023-03-01,31,40.91,25.71,0.232,0.361,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,4,2023-04-01,30,43.27,29.56,0.215,0.367,-0.254,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,5,2023-05-01,31,45.7,30.28,0.261,0.349,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,6,2023-06-01,30,39.13,26.47,0.387,0.328,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,7,2023-07-01,31,35.27,25.07,0.397,0.337,-0.077,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,8,2023-08-01,31,36.17,25.38,0.42,0.329,-0.093,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,9,2023-09-01,30,40.14,27.63,0.36,0.354,-0.078,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,10,2023-10-01,31,42.08,27.66,0.329,0.341,-0.166,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,11,2023-11-01,30,40.34,27.25,0.293,0.392,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2023,12,2023-12-01,31,37.91,25.35,0.22,0.367,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,1,2024-01-01,31,39.33,22.66,0.211,0.378,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,2,2024-02-01,29,37.72,22.53,0.202,0.397,-0.254,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,3,2024-03-01,31,40.19,26.89,0.25,0.396,-0.279,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,4,2024-04-01,30,40.38,26.67,0.227,0.34,-0.268,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,5,2024-05-01,31,42.67,28.79,0.282,0.35,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,6,2024-06-01,30,38.29,25.27,0.37,0.341,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,7,2024-07-01,31,31.39,22.13,0.395,0.343,-0.107,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,8,2024-08-01,31,34.8,24.1,0.402,0.353,-0.059,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,9,2024-09-01,30,36.51,25.13,0.455,0.345,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,10,2024-10-01,31,38.1,25.78,0.388,0.352,-0.115,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,11,2024-11-01,30,37.56,25.42,0.228,0.391,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2024,12,2024-12-01,31,38.02,24.68,0.205,0.407,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,1,2025-01-01,31,38.68,26.27,0.21,0.404,-0.267,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,2,2025-02-01,28,38.79,25.16,0.228,0.389,-0.262,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,3,2025-03-01,31,39.49,26.34,0.219,0.412,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,4,2025-04-01,30,46.65,30.04,0.255,0.398,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,5,2025-05-01,31,44.2,29.9,0.228,0.384,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,6,2025-06-01,30,37.72,27.97,0.414,0.334,-0.089,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,7,2025-07-01,31,34.23,27.19,0.423,0.368,-0.052,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,8,2025-08-01,31,33.74,24.98,0.407,0.316,-0.074,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,9,2025-09-01,30,36.87,26.05,0.386,0.365,-0.079,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,10,2025-10-01,31,40.18,27.15,0.388,0.358,-0.108,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,11,2025-11-01,30,41.58,27.32,0.281,0.381,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+mumbai,Mumbai,Maharashtra,India,19.076,72.8777,2025,12,2025-12-01,31,37.2,24.43,0.252,0.365,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,1,2021-01-01,31,28.31,9.41,0.205,0.383,-0.243,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,2,2021-02-01,28,31.46,12.99,0.207,0.401,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,3,2021-03-01,31,38.46,19.33,0.227,0.41,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,4,2021-04-01,30,47.49,27.74,0.193,0.417,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,5,2021-05-01,31,51.42,30.86,0.177,0.432,-0.257,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,6,2021-06-01,30,49.29,30.75,0.24,0.388,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,7,2021-07-01,31,43.96,24.91,0.311,0.361,-0.164,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,8,2021-08-01,31,43.93,26.49,0.317,0.368,-0.085,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,9,2021-09-01,30,42.98,26.01,0.319,0.375,-0.13,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,10,2021-10-01,31,39.49,21.68,0.259,0.363,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,11,2021-11-01,30,34.69,17.61,0.201,0.414,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2021,12,2021-12-01,31,24.5,8.82,0.216,0.409,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,1,2022-01-01,31,29.92,10.55,0.139,0.406,-0.261,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,2,2022-02-01,28,33.03,14.01,0.22,0.433,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,3,2022-03-01,31,38.38,19.18,0.169,0.419,-0.256,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,4,2022-04-01,30,47.32,26.3,0.235,0.38,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,5,2022-05-01,31,49.94,30.73,0.246,0.397,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,6,2022-06-01,30,51.82,31.98,0.244,0.401,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,7,2022-07-01,31,42.99,27.14,0.301,0.358,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,8,2022-08-01,31,43.79,26.84,0.367,0.354,-0.107,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,9,2022-09-01,30,43.76,25.33,0.282,0.396,-0.161,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,10,2022-10-01,31,39.07,21.7,0.261,0.4,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,11,2022-11-01,30,37.09,17.0,0.176,0.42,-0.26,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2022,12,2022-12-01,31,31.92,11.43,0.168,0.417,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,1,2023-01-01,31,28.12,10.14,0.243,0.405,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,2,2023-02-01,28,33.22,14.59,0.217,0.397,-0.268,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,3,2023-03-01,31,40.47,20.67,0.215,0.384,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,4,2023-04-01,30,48.68,27.03,0.18,0.419,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,5,2023-05-01,31,51.97,28.58,0.169,0.419,-0.264,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,6,2023-06-01,30,47.64,30.08,0.219,0.391,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,7,2023-07-01,31,45.85,27.43,0.299,0.405,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,8,2023-08-01,31,42.83,26.19,0.291,0.389,-0.099,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,9,2023-09-01,30,43.28,25.43,0.32,0.363,-0.117,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,10,2023-10-01,31,40.51,22.43,0.185,0.404,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,11,2023-11-01,30,35.42,16.05,0.21,0.419,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2023,12,2023-12-01,31,31.51,11.75,0.165,0.4,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,1,2024-01-01,31,28.47,11.24,0.173,0.369,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,2,2024-02-01,29,34.32,12.83,0.163,0.423,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,3,2024-03-01,31,39.34,19.28,0.258,0.398,-0.243,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,4,2024-04-01,30,48.36,27.77,0.19,0.467,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,5,2024-05-01,31,51.81,31.71,0.199,0.382,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,6,2024-06-01,30,52.36,29.98,0.257,0.411,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,7,2024-07-01,31,41.7,25.05,0.315,0.375,-0.144,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,8,2024-08-01,31,42.99,24.36,0.347,0.392,-0.125,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,9,2024-09-01,30,43.22,23.3,0.29,0.401,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,10,2024-10-01,31,42.01,22.93,0.221,0.399,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,11,2024-11-01,30,35.56,17.54,0.227,0.412,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2024,12,2024-12-01,31,26.41,9.97,0.201,0.397,-0.277,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,1,2025-01-01,31,25.08,8.42,0.25,0.396,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,2,2025-02-01,28,33.34,12.76,0.203,0.434,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,3,2025-03-01,31,39.1,17.58,0.201,0.424,-0.255,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,4,2025-04-01,30,45.0,24.22,0.194,0.404,-0.26,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,5,2025-05-01,31,48.53,29.36,0.231,0.393,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,6,2025-06-01,30,48.54,24.82,0.234,0.411,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,7,2025-07-01,31,42.75,26.02,0.36,0.367,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,8,2025-08-01,31,42.06,22.67,0.356,0.368,-0.122,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,9,2025-09-01,30,42.12,22.4,0.32,0.373,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,10,2025-10-01,31,39.77,21.13,0.229,0.397,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,11,2025-11-01,30,36.31,15.91,0.198,0.439,-0.28,SYNTHETIC,HeatShield synthetic generator v1
+delhi,Delhi,Delhi,India,28.6139,77.209,2025,12,2025-12-01,31,26.28,8.58,0.238,0.376,-0.269,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,1,2021-01-01,31,33.35,15.36,0.245,0.272,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,2,2021-02-01,28,36.4,18.4,0.303,0.266,-0.278,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,3,2021-03-01,31,41.07,23.33,0.264,0.253,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,4,2021-04-01,30,48.92,29.52,0.292,0.263,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,5,2021-05-01,31,45.63,29.06,0.324,0.258,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,6,2021-06-01,30,41.35,24.2,0.316,0.233,-0.152,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,7,2021-07-01,31,38.59,21.87,0.404,0.219,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,8,2021-08-01,31,34.47,20.49,0.415,0.199,-0.085,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,9,2021-09-01,30,36.67,21.14,0.379,0.258,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,10,2021-10-01,31,37.9,21.81,0.343,0.261,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,11,2021-11-01,30,35.67,19.22,0.316,0.24,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2021,12,2021-12-01,31,34.86,18.79,0.292,0.238,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,1,2022-01-01,31,35.1,18.27,0.306,0.267,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,2,2022-02-01,28,36.89,19.36,0.276,0.25,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,3,2022-03-01,31,43.34,23.9,0.266,0.243,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,4,2022-04-01,30,45.59,26.61,0.294,0.261,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,5,2022-05-01,31,51.06,30.76,0.282,0.255,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,6,2022-06-01,30,40.93,24.83,0.339,0.246,-0.191,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,7,2022-07-01,31,36.54,23.44,0.412,0.219,-0.074,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,8,2022-08-01,31,38.14,21.41,0.44,0.221,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,9,2022-09-01,30,36.69,21.67,0.386,0.243,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,10,2022-10-01,31,37.33,23.13,0.35,0.228,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,11,2022-11-01,30,35.89,20.57,0.306,0.259,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2022,12,2022-12-01,31,35.15,20.33,0.282,0.244,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,1,2023-01-01,31,36.68,18.4,0.256,0.256,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,2,2023-02-01,28,37.91,21.1,0.342,0.234,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,3,2023-03-01,31,41.57,24.39,0.29,0.257,-0.275,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,4,2023-04-01,30,47.39,28.15,0.263,0.25,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,5,2023-05-01,31,48.52,30.13,0.314,0.264,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,6,2023-06-01,30,43.5,27.09,0.338,0.226,-0.125,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,7,2023-07-01,31,36.4,20.86,0.411,0.242,-0.114,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,8,2023-08-01,31,36.87,20.01,0.453,0.264,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,9,2023-09-01,30,37.0,22.4,0.424,0.243,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,10,2023-10-01,31,40.96,25.05,0.364,0.233,-0.145,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,11,2023-11-01,30,38.96,22.92,0.307,0.263,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2023,12,2023-12-01,31,32.65,17.73,0.309,0.27,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,1,2024-01-01,31,31.81,15.26,0.334,0.273,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,2,2024-02-01,29,37.09,19.91,0.294,0.24,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,3,2024-03-01,31,41.68,26.79,0.313,0.258,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,4,2024-04-01,30,45.46,29.59,0.369,0.262,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,5,2024-05-01,31,48.1,29.75,0.309,0.245,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,6,2024-06-01,30,40.57,24.4,0.344,0.244,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,7,2024-07-01,31,35.46,20.94,0.42,0.194,-0.062,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,8,2024-08-01,31,35.76,20.73,0.424,0.227,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,9,2024-09-01,30,37.12,22.4,0.438,0.206,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,10,2024-10-01,31,38.91,22.66,0.415,0.24,-0.177,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,11,2024-11-01,30,38.84,21.13,0.259,0.251,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2024,12,2024-12-01,31,33.63,17.71,0.288,0.258,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,1,2025-01-01,31,34.85,17.49,0.266,0.287,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,2,2025-02-01,28,39.68,22.0,0.263,0.271,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,3,2025-03-01,31,45.34,26.22,0.254,0.279,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,4,2025-04-01,30,46.95,29.92,0.301,0.247,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,5,2025-05-01,31,50.44,31.42,0.358,0.269,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,6,2025-06-01,30,39.97,25.54,0.382,0.249,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,7,2025-07-01,31,35.27,20.39,0.466,0.229,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,8,2025-08-01,31,34.15,21.11,0.489,0.246,-0.127,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,9,2025-09-01,30,37.37,23.45,0.392,0.228,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,10,2025-10-01,31,38.83,23.27,0.385,0.217,-0.175,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,11,2025-11-01,30,35.53,21.36,0.306,0.243,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+pune,Pune,Maharashtra,India,18.5204,73.8567,2025,12,2025-12-01,31,34.84,18.31,0.273,0.254,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,1,2021-01-01,31,36.71,16.92,0.186,0.332,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,2,2021-02-01,28,37.79,17.58,0.204,0.316,-0.309,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,3,2021-03-01,31,41.18,22.11,0.207,0.313,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,4,2021-04-01,30,51.63,27.9,0.18,0.348,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,5,2021-05-01,31,53.38,32.34,0.164,0.314,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,6,2021-06-01,30,48.88,31.39,0.222,0.33,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,7,2021-07-01,31,41.75,24.28,0.411,0.294,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,8,2021-08-01,31,42.4,24.22,0.356,0.311,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,9,2021-09-01,30,43.57,24.6,0.349,0.283,-0.166,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,10,2021-10-01,31,42.89,24.45,0.268,0.296,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,11,2021-11-01,30,39.81,19.81,0.195,0.326,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2021,12,2021-12-01,31,35.68,15.17,0.147,0.303,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,1,2022-01-01,31,35.75,15.9,0.262,0.334,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,2,2022-02-01,28,38.6,18.12,0.22,0.313,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,3,2022-03-01,31,44.23,23.21,0.179,0.317,-0.177,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,4,2022-04-01,30,50.68,29.01,0.197,0.343,-0.251,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,5,2022-05-01,31,53.42,30.88,0.216,0.324,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,6,2022-06-01,30,50.3,29.77,0.265,0.321,-0.18,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,7,2022-07-01,31,42.53,24.19,0.367,0.287,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,8,2022-08-01,31,40.37,24.98,0.363,0.299,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,9,2022-09-01,30,45.05,24.87,0.323,0.309,-0.114,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,10,2022-10-01,31,43.04,24.91,0.256,0.326,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,11,2022-11-01,30,39.48,19.62,0.225,0.35,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2022,12,2022-12-01,31,36.13,16.59,0.193,0.349,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,1,2023-01-01,31,35.68,16.13,0.24,0.366,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,2,2023-02-01,28,38.49,18.09,0.172,0.341,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,3,2023-03-01,31,44.21,25.49,0.211,0.353,-0.243,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,4,2023-04-01,30,49.86,26.5,0.197,0.325,-0.214,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,5,2023-05-01,31,54.19,32.02,0.195,0.335,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,6,2023-06-01,30,50.69,30.46,0.217,0.342,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,7,2023-07-01,31,43.36,25.55,0.324,0.333,-0.078,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,8,2023-08-01,31,41.15,22.62,0.369,0.292,-0.119,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,9,2023-09-01,30,41.99,23.09,0.34,0.285,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,10,2023-10-01,31,44.38,24.57,0.22,0.364,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,11,2023-11-01,30,40.41,21.67,0.213,0.337,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2023,12,2023-12-01,31,34.39,14.39,0.225,0.336,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,1,2024-01-01,31,37.67,16.0,0.156,0.384,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,2,2024-02-01,29,41.43,18.94,0.198,0.334,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,3,2024-03-01,31,45.17,25.09,0.215,0.335,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,4,2024-04-01,30,50.96,29.4,0.21,0.331,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,5,2024-05-01,31,52.97,30.99,0.182,0.368,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,6,2024-06-01,30,50.27,30.63,0.232,0.34,-0.183,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,7,2024-07-01,31,42.02,24.43,0.38,0.272,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,8,2024-08-01,31,41.96,23.77,0.339,0.288,-0.125,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,9,2024-09-01,30,45.18,25.66,0.344,0.323,-0.132,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,10,2024-10-01,31,44.12,24.2,0.26,0.322,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,11,2024-11-01,30,42.43,22.54,0.186,0.324,-0.177,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2024,12,2024-12-01,31,36.09,16.85,0.215,0.353,-0.262,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,1,2025-01-01,31,37.92,17.07,0.163,0.322,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,2,2025-02-01,28,39.65,19.29,0.248,0.318,-0.25,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,3,2025-03-01,31,45.42,23.26,0.173,0.353,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,4,2025-04-01,30,51.67,28.75,0.157,0.37,-0.252,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,5,2025-05-01,31,51.64,30.77,0.187,0.325,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,6,2025-06-01,30,50.73,31.8,0.235,0.341,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,7,2025-07-01,31,42.95,25.6,0.382,0.339,-0.149,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,8,2025-08-01,31,44.18,25.25,0.377,0.313,-0.157,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,9,2025-09-01,30,44.7,25.65,0.332,0.316,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,10,2025-10-01,31,44.52,23.75,0.233,0.36,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,11,2025-11-01,30,39.65,20.69,0.214,0.358,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+ahmedabad,Ahmedabad,Gujarat,India,23.0225,72.5714,2025,12,2025-12-01,31,36.85,17.35,0.197,0.36,-0.263,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,1,2021-01-01,31,35.49,23.02,0.283,0.303,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,2,2021-02-01,28,38.13,24.08,0.271,0.287,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,3,2021-03-01,31,39.2,27.42,0.271,0.275,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,4,2021-04-01,30,43.49,28.71,0.275,0.308,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,5,2021-05-01,31,44.13,29.45,0.274,0.295,-0.255,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,6,2021-06-01,30,38.2,27.63,0.374,0.296,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,7,2021-07-01,31,35.33,24.87,0.439,0.29,-0.128,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,8,2021-08-01,31,36.49,26.27,0.437,0.28,-0.052,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,9,2021-09-01,30,36.72,26.58,0.442,0.256,-0.128,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,10,2021-10-01,31,35.79,25.38,0.377,0.266,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,11,2021-11-01,30,39.83,26.29,0.251,0.302,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2021,12,2021-12-01,31,35.84,22.64,0.32,0.291,-0.254,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,1,2022-01-01,31,39.35,23.64,0.247,0.358,-0.278,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,2,2022-02-01,28,37.24,23.67,0.236,0.322,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,3,2022-03-01,31,39.98,25.89,0.299,0.308,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,4,2022-04-01,30,43.49,29.3,0.236,0.338,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,5,2022-05-01,31,42.98,30.72,0.286,0.315,-0.277,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,6,2022-06-01,30,40.25,28.16,0.379,0.285,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,7,2022-07-01,31,37.21,24.93,0.437,0.28,-0.126,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,8,2022-08-01,31,33.5,24.39,0.445,0.254,-0.075,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,9,2022-09-01,30,36.18,26.58,0.366,0.275,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,10,2022-10-01,31,39.81,28.85,0.32,0.309,-0.133,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,11,2022-11-01,30,39.47,26.51,0.232,0.289,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2022,12,2022-12-01,31,34.82,23.82,0.27,0.303,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,1,2023-01-01,31,35.66,22.93,0.296,0.31,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,2,2023-02-01,28,36.37,23.15,0.253,0.324,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,3,2023-03-01,31,40.93,27.47,0.261,0.32,-0.28,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,4,2023-04-01,30,44.28,30.31,0.245,0.314,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,5,2023-05-01,31,43.78,30.61,0.287,0.304,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,6,2023-06-01,30,37.51,26.48,0.418,0.26,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,7,2023-07-01,31,35.44,25.0,0.421,0.252,-0.036,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,8,2023-08-01,31,37.36,25.68,0.416,0.306,-0.082,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,9,2023-09-01,30,37.24,26.09,0.475,0.269,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,10,2023-10-01,31,39.62,27.28,0.332,0.289,-0.149,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,11,2023-11-01,30,38.75,26.57,0.319,0.307,-0.196,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2023,12,2023-12-01,31,36.59,25.47,0.311,0.301,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,1,2024-01-01,31,35.89,24.91,0.277,0.295,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,2,2024-02-01,29,43.91,28.03,0.226,0.338,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,3,2024-03-01,31,40.27,26.18,0.278,0.322,-0.243,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,4,2024-04-01,30,41.85,29.58,0.288,0.303,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,5,2024-05-01,31,44.28,30.84,0.26,0.336,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,6,2024-06-01,30,36.47,28.47,0.393,0.297,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,7,2024-07-01,31,38.43,26.45,0.477,0.265,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,8,2024-08-01,31,36.83,24.3,0.481,0.255,-0.085,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,9,2024-09-01,30,37.75,26.75,0.42,0.273,-0.082,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,10,2024-10-01,31,40.76,29.6,0.316,0.312,-0.145,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,11,2024-11-01,30,39.96,29.08,0.278,0.303,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2024,12,2024-12-01,31,37.31,25.27,0.241,0.291,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,1,2025-01-01,31,36.25,22.18,0.219,0.309,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,2,2025-02-01,28,38.54,25.97,0.222,0.306,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,3,2025-03-01,31,40.44,26.31,0.275,0.315,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,4,2025-04-01,30,42.98,29.28,0.296,0.322,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,5,2025-05-01,31,43.39,30.18,0.317,0.323,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,6,2025-06-01,30,38.34,26.86,0.423,0.28,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,7,2025-07-01,31,36.44,25.42,0.489,0.259,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,8,2025-08-01,31,35.75,26.96,0.459,0.289,-0.076,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,9,2025-09-01,30,40.34,27.56,0.466,0.311,-0.066,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,10,2025-10-01,31,40.57,27.51,0.34,0.314,-0.116,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,11,2025-11-01,30,37.71,26.03,0.32,0.307,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+surat,Surat,Gujarat,India,21.1702,72.8311,2025,12,2025-12-01,31,36.89,23.86,0.243,0.37,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,1,2021-01-01,31,34.47,19.53,0.339,0.267,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,2,2021-02-01,28,38.87,20.83,0.313,0.215,-0.182,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,3,2021-03-01,31,44.58,25.27,0.336,0.267,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,4,2021-04-01,30,48.83,29.75,0.33,0.268,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,5,2021-05-01,31,50.05,31.77,0.281,0.289,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,6,2021-06-01,30,42.3,26.75,0.444,0.227,-0.143,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,7,2021-07-01,31,39.67,24.86,0.414,0.221,-0.082,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,8,2021-08-01,31,35.98,22.2,0.45,0.203,-0.052,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,9,2021-09-01,30,38.41,23.6,0.473,0.241,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,10,2021-10-01,31,41.79,26.04,0.399,0.246,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,11,2021-11-01,30,39.42,22.46,0.319,0.293,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2021,12,2021-12-01,31,34.44,18.24,0.297,0.255,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,1,2022-01-01,31,36.54,19.61,0.312,0.266,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,2,2022-02-01,28,39.54,21.26,0.292,0.266,-0.265,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,3,2022-03-01,31,45.8,27.27,0.31,0.258,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,4,2022-04-01,30,47.24,29.51,0.329,0.249,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,5,2022-05-01,31,48.29,29.86,0.317,0.265,-0.196,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,6,2022-06-01,30,42.3,28.35,0.4,0.262,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,7,2022-07-01,31,38.43,24.7,0.456,0.222,-0.094,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,8,2022-08-01,31,35.68,23.58,0.495,0.237,-0.048,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,9,2022-09-01,30,39.64,23.36,0.435,0.218,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,10,2022-10-01,31,39.26,24.85,0.385,0.273,-0.121,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,11,2022-11-01,30,39.07,22.23,0.291,0.268,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2022,12,2022-12-01,31,34.01,18.86,0.336,0.284,-0.26,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,1,2023-01-01,31,34.18,16.82,0.32,0.255,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,2,2023-02-01,28,37.08,21.42,0.334,0.258,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,3,2023-03-01,31,43.37,24.78,0.326,0.284,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,4,2023-04-01,30,47.43,29.25,0.3,0.251,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,5,2023-05-01,31,52.94,33.4,0.296,0.242,-0.245,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,6,2023-06-01,30,43.19,25.83,0.354,0.245,-0.172,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,7,2023-07-01,31,37.0,21.25,0.467,0.201,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,8,2023-08-01,31,36.37,22.67,0.423,0.232,-0.122,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,9,2023-09-01,30,38.36,24.54,0.39,0.243,-0.049,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,10,2023-10-01,31,41.0,24.41,0.397,0.237,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,11,2023-11-01,30,36.73,21.49,0.301,0.254,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2023,12,2023-12-01,31,36.6,18.9,0.305,0.258,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,1,2024-01-01,31,35.33,20.39,0.309,0.267,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,2,2024-02-01,29,38.15,20.73,0.275,0.251,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,3,2024-03-01,31,44.89,25.36,0.302,0.223,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,4,2024-04-01,30,50.19,30.68,0.283,0.298,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,5,2024-05-01,31,48.95,30.85,0.27,0.297,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,6,2024-06-01,30,44.89,26.96,0.396,0.271,-0.16,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,7,2024-07-01,31,37.89,22.39,0.469,0.234,-0.093,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,8,2024-08-01,31,34.3,20.72,0.462,0.222,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,9,2024-09-01,30,36.25,21.61,0.465,0.208,-0.117,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,10,2024-10-01,31,40.17,24.61,0.402,0.245,-0.178,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,11,2024-11-01,30,37.3,21.16,0.293,0.289,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2024,12,2024-12-01,31,34.89,19.47,0.332,0.244,-0.196,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,1,2025-01-01,31,35.34,17.04,0.307,0.288,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,2,2025-02-01,28,38.74,21.15,0.334,0.29,-0.251,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,3,2025-03-01,31,45.68,25.17,0.299,0.287,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,4,2025-04-01,30,47.16,28.91,0.32,0.274,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,5,2025-05-01,31,49.98,32.19,0.285,0.282,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,6,2025-06-01,30,42.95,25.29,0.389,0.223,-0.133,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,7,2025-07-01,31,35.59,23.6,0.486,0.257,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,8,2025-08-01,31,38.43,22.68,0.465,0.227,-0.112,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,9,2025-09-01,30,40.33,23.06,0.444,0.276,-0.098,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,10,2025-10-01,31,41.83,23.14,0.387,0.273,-0.181,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,11,2025-11-01,30,38.85,22.05,0.312,0.277,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+nagpur,Nagpur,Maharashtra,India,21.1458,79.0882,2025,12,2025-12-01,31,37.69,19.87,0.277,0.29,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,1,2021-01-01,31,35.89,19.96,0.372,0.267,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,2,2021-02-01,28,36.15,20.78,0.35,0.277,-0.191,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,3,2021-03-01,31,40.7,22.86,0.345,0.28,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,4,2021-04-01,30,41.16,25.92,0.357,0.259,-0.181,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,5,2021-05-01,31,40.6,24.72,0.397,0.258,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,6,2021-06-01,30,37.45,22.8,0.348,0.228,-0.18,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,7,2021-07-01,31,36.52,23.52,0.452,0.256,-0.133,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,8,2021-08-01,31,36.18,22.25,0.425,0.221,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,9,2021-09-01,30,35.5,22.42,0.49,0.231,-0.098,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,10,2021-10-01,31,35.33,23.04,0.466,0.253,-0.119,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,11,2021-11-01,30,32.94,19.79,0.434,0.232,-0.177,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2021,12,2021-12-01,31,35.61,19.62,0.37,0.258,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,1,2022-01-01,31,33.96,19.25,0.319,0.252,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,2,2022-02-01,28,37.36,21.2,0.343,0.279,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,3,2022-03-01,31,37.3,21.45,0.379,0.287,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,4,2022-04-01,30,43.62,26.32,0.342,0.295,-0.255,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,5,2022-05-01,31,37.76,22.43,0.425,0.264,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,6,2022-06-01,30,36.06,20.72,0.398,0.27,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,7,2022-07-01,31,36.2,19.26,0.45,0.288,-0.148,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,8,2022-08-01,31,32.17,18.59,0.436,0.254,-0.126,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,9,2022-09-01,30,33.42,20.94,0.478,0.251,-0.092,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,10,2022-10-01,31,36.64,21.93,0.483,0.254,-0.144,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,11,2022-11-01,30,33.41,17.8,0.383,0.243,-0.173,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2022,12,2022-12-01,31,32.99,18.43,0.354,0.298,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,1,2023-01-01,31,33.5,17.5,0.344,0.286,-0.25,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,2,2023-02-01,28,37.64,20.46,0.346,0.274,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,3,2023-03-01,31,38.61,22.1,0.372,0.284,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,4,2023-04-01,30,41.9,26.51,0.35,0.281,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,5,2023-05-01,31,40.4,22.66,0.373,0.285,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,6,2023-06-01,30,36.52,22.55,0.442,0.265,-0.161,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,7,2023-07-01,31,34.94,21.08,0.433,0.277,-0.144,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,8,2023-08-01,31,33.15,20.74,0.483,0.246,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,9,2023-09-01,30,37.71,22.24,0.496,0.23,-0.117,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,10,2023-10-01,31,35.14,22.02,0.468,0.247,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,11,2023-11-01,30,32.59,15.64,0.422,0.273,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2023,12,2023-12-01,31,31.85,17.04,0.39,0.252,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,1,2024-01-01,31,34.32,17.9,0.332,0.287,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,2,2024-02-01,29,36.58,20.25,0.327,0.28,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,3,2024-03-01,31,41.85,23.82,0.324,0.316,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,4,2024-04-01,30,41.79,24.79,0.353,0.289,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,5,2024-05-01,31,40.37,24.56,0.442,0.264,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,6,2024-06-01,30,37.03,22.07,0.455,0.293,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,7,2024-07-01,31,34.67,20.88,0.413,0.28,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,8,2024-08-01,31,35.66,19.45,0.474,0.255,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,9,2024-09-01,30,36.2,23.17,0.481,0.272,-0.135,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,10,2024-10-01,31,35.92,20.25,0.485,0.228,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,11,2024-11-01,30,35.52,18.77,0.409,0.24,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2024,12,2024-12-01,31,32.53,17.84,0.395,0.272,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,1,2025-01-01,31,34.26,19.59,0.38,0.282,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,2,2025-02-01,28,35.92,21.58,0.367,0.282,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,3,2025-03-01,31,41.88,24.81,0.34,0.299,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,4,2025-04-01,30,44.22,26.7,0.375,0.282,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,5,2025-05-01,31,40.89,25.04,0.376,0.284,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,6,2025-06-01,30,34.89,21.02,0.413,0.239,-0.122,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,7,2025-07-01,31,34.97,20.49,0.423,0.222,-0.133,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,8,2025-08-01,31,34.43,19.69,0.45,0.252,-0.17,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,9,2025-09-01,30,34.39,19.53,0.457,0.248,-0.173,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,10,2025-10-01,31,34.43,21.94,0.485,0.238,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,11,2025-11-01,30,37.23,21.77,0.387,0.294,-0.173,SYNTHETIC,HeatShield synthetic generator v1
+bengaluru,Bengaluru,Karnataka,India,12.9716,77.5946,2025,12,2025-12-01,31,34.18,19.65,0.358,0.312,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,1,2021-01-01,31,38.55,24.22,0.311,0.304,-0.166,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,2,2021-02-01,28,38.95,25.62,0.254,0.321,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,3,2021-03-01,31,42.01,27.28,0.209,0.393,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,4,2021-04-01,30,44.09,30.59,0.229,0.375,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,5,2021-05-01,31,48.41,31.77,0.235,0.319,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,6,2021-06-01,30,45.59,30.94,0.305,0.314,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,7,2021-07-01,31,42.95,30.48,0.313,0.311,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,8,2021-08-01,31,43.4,27.61,0.365,0.329,-0.141,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,9,2021-09-01,30,44.64,28.63,0.346,0.336,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,10,2021-10-01,31,36.85,25.06,0.387,0.314,-0.084,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,11,2021-11-01,30,36.9,23.88,0.421,0.293,-0.055,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2021,12,2021-12-01,31,37.46,23.62,0.422,0.322,-0.089,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,1,2022-01-01,31,36.43,23.24,0.329,0.329,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,2,2022-02-01,28,37.71,22.14,0.25,0.34,-0.256,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,3,2022-03-01,31,40.44,25.36,0.224,0.334,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,4,2022-04-01,30,43.25,28.51,0.268,0.345,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,5,2022-05-01,31,46.65,31.93,0.25,0.321,-0.196,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,6,2022-06-01,30,43.87,30.72,0.314,0.324,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,7,2022-07-01,31,42.96,27.27,0.31,0.325,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,8,2022-08-01,31,42.04,28.24,0.272,0.332,-0.169,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,9,2022-09-01,30,39.11,26.58,0.347,0.322,-0.119,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,10,2022-10-01,31,39.28,25.55,0.383,0.324,-0.077,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,11,2022-11-01,30,38.12,25.14,0.454,0.303,-0.095,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2022,12,2022-12-01,31,36.66,23.84,0.389,0.316,-0.141,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,1,2023-01-01,31,34.21,22.83,0.357,0.354,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,2,2023-02-01,28,37.94,22.95,0.276,0.334,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,3,2023-03-01,31,42.16,26.59,0.203,0.341,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,4,2023-04-01,30,44.57,30.15,0.232,0.354,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,5,2023-05-01,31,46.72,30.22,0.236,0.385,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,6,2023-06-01,30,45.76,30.32,0.252,0.343,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,7,2023-07-01,31,41.11,27.72,0.273,0.342,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,8,2023-08-01,31,43.26,27.74,0.365,0.306,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,9,2023-09-01,30,39.99,28.59,0.387,0.341,-0.135,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,10,2023-10-01,31,37.75,25.35,0.367,0.331,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,11,2023-11-01,30,36.67,24.5,0.38,0.38,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2023,12,2023-12-01,31,34.27,22.53,0.414,0.308,-0.052,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,1,2024-01-01,31,36.17,22.79,0.304,0.323,-0.161,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,2,2024-02-01,29,39.57,23.28,0.298,0.345,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,3,2024-03-01,31,41.69,26.12,0.235,0.352,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,4,2024-04-01,30,44.2,29.39,0.219,0.358,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,5,2024-05-01,31,47.34,31.38,0.282,0.323,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,6,2024-06-01,30,44.76,30.86,0.222,0.338,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,7,2024-07-01,31,42.49,29.55,0.275,0.336,-0.17,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,8,2024-08-01,31,44.02,28.65,0.299,0.331,-0.165,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,9,2024-09-01,30,39.09,26.81,0.381,0.297,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,10,2024-10-01,31,39.19,28.19,0.375,0.331,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,11,2024-11-01,30,38.86,25.63,0.373,0.32,-0.06,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2024,12,2024-12-01,31,36.52,25.08,0.389,0.323,-0.098,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,1,2025-01-01,31,38.88,24.06,0.339,0.361,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,2,2025-02-01,28,39.01,23.71,0.244,0.342,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,3,2025-03-01,31,41.71,27.86,0.204,0.33,-0.262,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,4,2025-04-01,30,42.25,29.74,0.218,0.35,-0.261,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,5,2025-05-01,31,46.81,31.13,0.209,0.374,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,6,2025-06-01,30,48.14,30.93,0.226,0.361,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,7,2025-07-01,31,44.7,30.3,0.264,0.372,-0.157,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,8,2025-08-01,31,42.06,27.43,0.327,0.325,-0.162,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,9,2025-09-01,30,42.32,28.96,0.348,0.334,-0.138,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,10,2025-10-01,31,39.26,29.2,0.358,0.325,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,11,2025-11-01,30,39.1,25.69,0.383,0.348,-0.126,SYNTHETIC,HeatShield synthetic generator v1
+chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,2025,12,2025-12-01,31,36.92,23.54,0.402,0.325,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,1,2021-01-01,31,36.7,18.6,0.267,0.329,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,2,2021-02-01,28,39.02,19.36,0.297,0.302,-0.272,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,3,2021-03-01,31,47.13,27.23,0.281,0.299,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,4,2021-04-01,30,48.03,28.25,0.279,0.292,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,5,2021-05-01,31,50.61,32.45,0.297,0.302,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,6,2021-06-01,30,43.1,27.37,0.385,0.284,-0.155,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,7,2021-07-01,31,39.63,24.27,0.415,0.289,-0.136,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,8,2021-08-01,31,36.54,21.17,0.408,0.265,-0.091,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,9,2021-09-01,30,36.95,20.28,0.395,0.324,-0.136,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,10,2021-10-01,31,43.11,25.9,0.339,0.294,-0.157,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,11,2021-11-01,30,38.48,19.92,0.29,0.323,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2021,12,2021-12-01,31,34.05,17.03,0.305,0.333,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,1,2022-01-01,31,37.54,19.73,0.277,0.293,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,2,2022-02-01,28,41.23,22.9,0.277,0.312,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,3,2022-03-01,31,45.25,26.65,0.26,0.309,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,4,2022-04-01,30,52.75,31.06,0.212,0.35,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,5,2022-05-01,31,51.38,34.21,0.292,0.315,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,6,2022-06-01,30,43.71,26.95,0.363,0.324,-0.139,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,7,2022-07-01,31,38.28,24.69,0.428,0.276,-0.145,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,8,2022-08-01,31,40.9,23.96,0.424,0.267,-0.095,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,9,2022-09-01,30,40.34,23.35,0.398,0.288,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,10,2022-10-01,31,43.73,27.18,0.375,0.293,-0.15,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,11,2022-11-01,30,36.71,19.42,0.285,0.298,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2022,12,2022-12-01,31,35.61,18.85,0.301,0.325,-0.257,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,1,2023-01-01,31,30.78,17.55,0.252,0.332,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,2,2023-02-01,28,37.86,22.33,0.268,0.334,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,3,2023-03-01,31,42.55,25.46,0.3,0.313,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,4,2023-04-01,30,46.55,27.15,0.276,0.31,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,5,2023-05-01,31,49.96,31.02,0.243,0.353,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,6,2023-06-01,30,43.01,26.47,0.362,0.321,-0.151,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,7,2023-07-01,31,35.02,22.12,0.454,0.266,-0.158,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,8,2023-08-01,31,36.14,21.99,0.417,0.283,-0.107,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,9,2023-09-01,30,36.98,22.41,0.387,0.29,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,10,2023-10-01,31,40.45,23.7,0.36,0.305,-0.151,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,11,2023-11-01,30,37.61,20.58,0.266,0.307,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2023,12,2023-12-01,31,33.97,15.87,0.289,0.333,-0.283,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,1,2024-01-01,31,34.26,19.41,0.271,0.308,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,2,2024-02-01,29,40.88,21.39,0.284,0.336,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,3,2024-03-01,31,45.31,27.12,0.308,0.303,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,4,2024-04-01,30,50.16,29.21,0.253,0.339,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,5,2024-05-01,31,51.1,31.75,0.312,0.325,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,6,2024-06-01,30,46.88,28.26,0.384,0.287,-0.145,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,7,2024-07-01,31,39.71,23.08,0.406,0.325,-0.094,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,8,2024-08-01,31,35.22,22.96,0.47,0.288,-0.073,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,9,2024-09-01,30,39.98,23.62,0.434,0.297,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,10,2024-10-01,31,40.25,23.24,0.36,0.323,-0.197,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,11,2024-11-01,30,36.0,19.0,0.258,0.318,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2024,12,2024-12-01,31,33.9,18.32,0.266,0.353,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,1,2025-01-01,31,36.35,18.3,0.276,0.348,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,2,2025-02-01,28,40.43,21.98,0.275,0.345,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,3,2025-03-01,31,42.44,24.11,0.251,0.335,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,4,2025-04-01,30,50.25,31.22,0.266,0.346,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,5,2025-05-01,31,48.66,30.91,0.313,0.35,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,6,2025-06-01,30,46.39,28.19,0.324,0.296,-0.14,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,7,2025-07-01,31,39.26,22.07,0.445,0.299,-0.101,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,8,2025-08-01,31,37.17,20.44,0.444,0.311,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,9,2025-09-01,30,40.87,24.81,0.389,0.294,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,10,2025-10-01,31,38.79,22.72,0.342,0.307,-0.101,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,11,2025-11-01,30,39.89,24.14,0.265,0.343,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+hyderabad,Hyderabad,Telangana,India,17.385,78.4867,2025,12,2025-12-01,31,37.46,20.47,0.272,0.319,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,1,2021-01-01,31,33.0,18.01,0.292,0.344,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,2,2021-02-01,28,37.46,20.18,0.251,0.358,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,3,2021-03-01,31,38.92,25.61,0.33,0.345,-0.191,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,4,2021-04-01,30,42.95,27.5,0.337,0.319,-0.182,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,5,2021-05-01,31,44.58,28.61,0.377,0.34,-0.169,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,6,2021-06-01,30,40.25,27.23,0.464,0.313,-0.115,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,7,2021-07-01,31,41.2,26.49,0.423,0.345,-0.089,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,8,2021-08-01,31,41.47,27.82,0.444,0.322,-0.074,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,9,2021-09-01,30,40.41,26.77,0.39,0.341,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,10,2021-10-01,31,35.92,24.54,0.359,0.336,-0.147,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,11,2021-11-01,30,35.58,21.39,0.328,0.336,-0.182,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2021,12,2021-12-01,31,35.05,19.68,0.234,0.385,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,1,2022-01-01,31,31.97,16.33,0.322,0.327,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,2,2022-02-01,28,33.89,19.84,0.276,0.347,-0.278,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,3,2022-03-01,31,40.61,25.53,0.299,0.324,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,4,2022-04-01,30,42.88,28.15,0.354,0.339,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,5,2022-05-01,31,43.02,27.25,0.323,0.359,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,6,2022-06-01,30,40.57,27.02,0.395,0.334,-0.147,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,7,2022-07-01,31,38.35,25.58,0.453,0.31,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,8,2022-08-01,31,38.75,26.69,0.406,0.353,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,9,2022-09-01,30,39.21,25.28,0.418,0.336,-0.1,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,10,2022-10-01,31,37.21,24.92,0.372,0.349,-0.099,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,11,2022-11-01,30,35.38,22.13,0.381,0.323,-0.181,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2022,12,2022-12-01,31,36.22,18.88,0.252,0.366,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,1,2023-01-01,31,32.19,17.29,0.296,0.352,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,2,2023-02-01,28,33.44,19.82,0.282,0.365,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,3,2023-03-01,31,41.34,23.75,0.318,0.367,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,4,2023-04-01,30,44.04,25.52,0.317,0.362,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,5,2023-05-01,31,43.08,26.71,0.359,0.349,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,6,2023-06-01,30,40.0,26.93,0.482,0.325,-0.126,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,7,2023-07-01,31,40.68,27.46,0.462,0.317,-0.098,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,8,2023-08-01,31,38.8,26.09,0.457,0.335,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,9,2023-09-01,30,38.59,25.19,0.458,0.332,-0.077,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,10,2023-10-01,31,39.45,25.39,0.407,0.344,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,11,2023-11-01,30,36.96,21.59,0.302,0.324,-0.161,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2023,12,2023-12-01,31,34.95,19.81,0.296,0.375,-0.272,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,1,2024-01-01,31,33.02,16.6,0.228,0.408,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,2,2024-02-01,29,33.41,20.12,0.256,0.362,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,3,2024-03-01,31,39.82,24.15,0.308,0.377,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,4,2024-04-01,30,43.06,25.11,0.325,0.368,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,5,2024-05-01,31,43.82,27.38,0.362,0.361,-0.125,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,6,2024-06-01,30,41.1,26.6,0.479,0.323,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,7,2024-07-01,31,39.59,24.78,0.502,0.341,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,8,2024-08-01,31,38.13,25.35,0.453,0.344,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,9,2024-09-01,30,36.84,24.81,0.386,0.337,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,10,2024-10-01,31,37.54,24.58,0.399,0.359,-0.129,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,11,2024-11-01,30,35.99,19.47,0.348,0.321,-0.169,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2024,12,2024-12-01,31,31.6,16.18,0.275,0.401,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,1,2025-01-01,31,33.81,17.39,0.307,0.379,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,2,2025-02-01,28,36.82,22.39,0.29,0.358,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,3,2025-03-01,31,41.49,23.22,0.298,0.383,-0.171,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,4,2025-04-01,30,43.74,27.57,0.346,0.359,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,5,2025-05-01,31,44.12,29.85,0.356,0.36,-0.138,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,6,2025-06-01,30,40.69,28.49,0.451,0.357,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,7,2025-07-01,31,40.52,25.73,0.414,0.324,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,8,2025-08-01,31,38.84,28.14,0.476,0.326,-0.074,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,9,2025-09-01,30,39.2,27.82,0.392,0.357,-0.126,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,10,2025-10-01,31,39.64,24.27,0.392,0.371,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,11,2025-11-01,30,32.99,20.05,0.345,0.381,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+kolkata,Kolkata,West Bengal,India,22.5726,88.3639,2025,12,2025-12-01,31,31.93,17.36,0.271,0.385,-0.253,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,1,2021-01-01,31,37.83,13.98,0.143,0.353,-0.258,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,2,2021-02-01,28,38.52,18.62,0.128,0.301,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,3,2021-03-01,31,46.3,21.78,0.118,0.362,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,4,2021-04-01,30,49.91,27.57,0.161,0.339,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,5,2021-05-01,31,52.85,30.34,0.148,0.376,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,6,2021-06-01,30,48.1,29.78,0.208,0.331,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,7,2021-07-01,31,41.77,22.92,0.31,0.275,-0.165,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,8,2021-08-01,31,42.45,23.53,0.276,0.31,-0.137,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,9,2021-09-01,30,45.06,25.75,0.235,0.322,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,10,2021-10-01,31,46.05,23.84,0.109,0.362,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,11,2021-11-01,30,41.1,20.05,0.17,0.348,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2021,12,2021-12-01,31,37.86,15.47,0.111,0.369,-0.25,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,1,2022-01-01,31,36.89,15.13,0.128,0.373,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,2,2022-02-01,28,38.39,18.75,0.181,0.339,-0.251,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,3,2022-03-01,31,44.27,23.51,0.115,0.367,-0.262,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,4,2022-04-01,30,52.72,30.53,0.156,0.357,-0.277,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,5,2022-05-01,31,54.36,31.63,0.16,0.32,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,6,2022-06-01,30,49.58,28.7,0.192,0.341,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,7,2022-07-01,31,43.17,25.89,0.294,0.32,-0.134,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,8,2022-08-01,31,44.69,25.25,0.272,0.3,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,9,2022-09-01,30,46.9,26.14,0.232,0.336,-0.145,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,10,2022-10-01,31,44.09,24.83,0.184,0.342,-0.199,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,11,2022-11-01,30,40.42,20.47,0.136,0.363,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2022,12,2022-12-01,31,39.25,18.07,0.161,0.341,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,1,2023-01-01,31,34.72,14.41,0.172,0.361,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,2,2023-02-01,28,36.35,17.73,0.177,0.35,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,3,2023-03-01,31,42.21,22.06,0.18,0.353,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,4,2023-04-01,30,51.75,28.17,0.126,0.354,-0.273,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,5,2023-05-01,31,53.39,31.12,0.144,0.363,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,6,2023-06-01,30,49.23,28.12,0.227,0.374,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,7,2023-07-01,31,44.45,25.76,0.285,0.296,-0.112,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,8,2023-08-01,31,44.09,24.21,0.314,0.332,-0.139,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,9,2023-09-01,30,44.29,24.76,0.253,0.3,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,10,2023-10-01,31,44.33,24.52,0.196,0.356,-0.169,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,11,2023-11-01,30,38.41,20.41,0.171,0.329,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2023,12,2023-12-01,31,36.53,16.46,0.158,0.369,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,1,2024-01-01,31,35.39,12.47,0.163,0.387,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,2,2024-02-01,29,37.85,16.62,0.168,0.385,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,3,2024-03-01,31,45.8,24.28,0.18,0.333,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,4,2024-04-01,30,49.85,27.39,0.153,0.341,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,5,2024-05-01,31,51.58,31.87,0.207,0.36,-0.259,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,6,2024-06-01,30,49.83,29.36,0.183,0.342,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,7,2024-07-01,31,45.77,24.91,0.316,0.34,-0.114,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,8,2024-08-01,31,40.67,22.3,0.281,0.332,-0.156,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,9,2024-09-01,30,43.53,25.69,0.314,0.322,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,10,2024-10-01,31,44.64,23.42,0.198,0.356,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,11,2024-11-01,30,41.0,20.63,0.159,0.376,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2024,12,2024-12-01,31,37.02,16.17,0.152,0.374,-0.278,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,1,2025-01-01,31,35.25,14.9,0.152,0.36,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,2,2025-02-01,28,38.61,18.72,0.146,0.402,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,3,2025-03-01,31,43.97,22.74,0.15,0.386,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,4,2025-04-01,30,50.31,28.19,0.106,0.377,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,5,2025-05-01,31,51.8,29.16,0.156,0.384,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,6,2025-06-01,30,49.54,28.36,0.212,0.363,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,7,2025-07-01,31,45.67,24.6,0.266,0.354,-0.111,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,8,2025-08-01,31,43.16,22.87,0.298,0.321,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,9,2025-09-01,30,47.02,27.0,0.274,0.349,-0.169,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,10,2025-10-01,31,44.89,23.55,0.182,0.368,-0.248,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,11,2025-11-01,30,39.37,19.29,0.164,0.354,-0.263,SYNTHETIC,HeatShield synthetic generator v1
+jaipur,Jaipur,Rajasthan,India,26.9124,75.7873,2025,12,2025-12-01,31,38.16,16.55,0.156,0.383,-0.254,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,1,2021-01-01,31,26.8,9.18,0.331,0.274,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,2,2021-02-01,28,30.22,10.67,0.303,0.269,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,3,2021-03-01,31,38.75,19.53,0.31,0.33,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,4,2021-04-01,30,45.99,25.8,0.278,0.321,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,5,2021-05-01,31,51.02,30.88,0.307,0.29,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,6,2021-06-01,30,47.22,30.33,0.335,0.265,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,7,2021-07-01,31,41.55,26.28,0.405,0.252,-0.109,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,8,2021-08-01,31,40.24,24.21,0.473,0.231,-0.071,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,9,2021-09-01,30,41.71,25.1,0.413,0.237,-0.153,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,10,2021-10-01,31,37.2,19.71,0.345,0.286,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,11,2021-11-01,30,36.19,17.97,0.287,0.286,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2021,12,2021-12-01,31,30.63,11.21,0.274,0.289,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,1,2022-01-01,31,28.08,11.81,0.293,0.287,-0.294,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,2,2022-02-01,28,35.52,16.2,0.297,0.297,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,3,2022-03-01,31,40.73,21.3,0.318,0.273,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,4,2022-04-01,30,45.81,27.93,0.327,0.288,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,5,2022-05-01,31,50.14,31.06,0.322,0.287,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,6,2022-06-01,30,50.9,31.94,0.364,0.26,-0.181,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,7,2022-07-01,31,42.88,26.46,0.379,0.275,-0.164,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,8,2022-08-01,31,42.36,25.73,0.423,0.269,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,9,2022-09-01,30,43.29,26.94,0.465,0.273,-0.113,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,10,2022-10-01,31,39.94,21.19,0.362,0.298,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,11,2022-11-01,30,35.18,20.15,0.295,0.279,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2022,12,2022-12-01,31,30.25,11.18,0.304,0.282,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,1,2023-01-01,31,29.49,12.73,0.291,0.298,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,2,2023-02-01,28,33.96,15.6,0.313,0.296,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,3,2023-03-01,31,39.97,20.62,0.292,0.298,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,4,2023-04-01,30,47.17,27.31,0.287,0.267,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,5,2023-05-01,31,51.18,33.21,0.295,0.292,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,6,2023-06-01,30,51.23,31.6,0.343,0.284,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,7,2023-07-01,31,45.14,27.78,0.426,0.245,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,8,2023-08-01,31,39.88,26.07,0.407,0.294,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,9,2023-09-01,30,41.36,25.51,0.38,0.265,-0.123,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,10,2023-10-01,31,38.27,23.1,0.323,0.297,-0.188,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,11,2023-11-01,30,36.2,17.05,0.286,0.294,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2023,12,2023-12-01,31,28.73,14.24,0.295,0.284,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,1,2024-01-01,31,25.95,9.66,0.306,0.287,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,2,2024-02-01,29,32.07,13.39,0.303,0.306,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,3,2024-03-01,31,36.73,19.74,0.314,0.268,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,4,2024-04-01,30,46.08,27.26,0.278,0.292,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,5,2024-05-01,31,48.37,29.34,0.315,0.31,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,6,2024-06-01,30,48.65,29.83,0.315,0.252,-0.199,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,7,2024-07-01,31,43.89,27.11,0.357,0.26,-0.11,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,8,2024-08-01,31,40.09,24.31,0.409,0.26,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,9,2024-09-01,30,41.31,22.54,0.453,0.233,-0.086,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,10,2024-10-01,31,41.39,23.88,0.326,0.266,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,11,2024-11-01,30,33.23,15.73,0.285,0.302,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2024,12,2024-12-01,31,25.86,11.04,0.318,0.298,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,1,2025-01-01,31,31.27,11.26,0.249,0.323,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,2,2025-02-01,28,31.18,13.4,0.328,0.316,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,3,2025-03-01,31,36.65,18.3,0.291,0.29,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,4,2025-04-01,30,46.85,27.54,0.246,0.322,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,5,2025-05-01,31,50.59,31.41,0.244,0.32,-0.25,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,6,2025-06-01,30,47.81,29.81,0.313,0.27,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,7,2025-07-01,31,41.81,25.79,0.433,0.25,-0.113,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,8,2025-08-01,31,40.78,24.89,0.465,0.276,-0.122,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,9,2025-09-01,30,44.1,25.97,0.393,0.269,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,10,2025-10-01,31,39.93,23.05,0.322,0.287,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,11,2025-11-01,30,34.43,15.89,0.287,0.268,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+lucknow,Lucknow,Uttar Pradesh,India,26.8467,80.9462,2025,12,2025-12-01,31,30.16,11.83,0.334,0.272,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,1,2021-01-01,31,28.73,11.05,0.316,0.255,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,2,2021-02-01,28,30.45,14.3,0.293,0.22,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,3,2021-03-01,31,35.58,18.38,0.316,0.23,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,4,2021-04-01,30,46.31,25.89,0.298,0.257,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,5,2021-05-01,31,53.18,31.75,0.318,0.241,-0.16,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,6,2021-06-01,30,50.51,29.97,0.363,0.243,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,7,2021-07-01,31,43.6,28.18,0.477,0.227,-0.08,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,8,2021-08-01,31,40.49,26.29,0.435,0.209,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,9,2021-09-01,30,42.7,23.6,0.413,0.266,-0.083,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,10,2021-10-01,31,38.43,22.34,0.346,0.228,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,11,2021-11-01,30,33.67,15.9,0.269,0.221,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2021,12,2021-12-01,31,28.8,12.92,0.305,0.26,-0.247,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,1,2022-01-01,31,27.93,9.61,0.284,0.25,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,2,2022-02-01,28,33.41,15.12,0.278,0.256,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,3,2022-03-01,31,41.74,21.5,0.323,0.245,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,4,2022-04-01,30,48.74,28.63,0.317,0.26,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,5,2022-05-01,31,49.34,31.41,0.355,0.252,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,6,2022-06-01,30,49.18,29.4,0.354,0.277,-0.156,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,7,2022-07-01,31,43.14,26.05,0.467,0.23,-0.084,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,8,2022-08-01,31,45.66,28.96,0.5,0.215,-0.055,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,9,2022-09-01,30,41.79,24.09,0.445,0.248,-0.105,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,10,2022-10-01,31,40.55,24.51,0.353,0.254,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,11,2022-11-01,30,33.28,17.37,0.272,0.296,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2022,12,2022-12-01,31,30.33,12.04,0.306,0.264,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,1,2023-01-01,31,28.66,11.28,0.302,0.261,-0.244,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,2,2023-02-01,28,33.42,15.73,0.319,0.307,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,3,2023-03-01,31,39.69,22.29,0.326,0.27,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,4,2023-04-01,30,48.8,28.34,0.294,0.228,-0.173,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,5,2023-05-01,31,49.81,30.53,0.349,0.25,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,6,2023-06-01,30,50.15,31.8,0.299,0.263,-0.207,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,7,2023-07-01,31,42.93,26.99,0.424,0.229,-0.096,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,8,2023-08-01,31,41.9,26.57,0.457,0.254,-0.087,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,9,2023-09-01,30,41.36,25.25,0.47,0.216,-0.114,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,10,2023-10-01,31,38.85,22.14,0.371,0.265,-0.171,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,11,2023-11-01,30,36.2,20.01,0.235,0.259,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2023,12,2023-12-01,31,29.71,12.99,0.293,0.24,-0.22,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,1,2024-01-01,31,27.04,9.77,0.35,0.271,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,2,2024-02-01,29,32.13,15.13,0.319,0.262,-0.265,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,3,2024-03-01,31,38.58,19.82,0.329,0.271,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,4,2024-04-01,30,46.88,26.24,0.291,0.272,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,5,2024-05-01,31,50.72,31.97,0.268,0.291,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,6,2024-06-01,30,47.88,28.92,0.396,0.267,-0.153,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,7,2024-07-01,31,42.82,27.03,0.466,0.256,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,8,2024-08-01,31,40.17,24.75,0.527,0.199,-0.085,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,9,2024-09-01,30,40.39,24.83,0.413,0.229,-0.147,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,10,2024-10-01,31,38.17,22.52,0.397,0.248,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,11,2024-11-01,30,33.24,17.5,0.325,0.251,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2024,12,2024-12-01,31,30.08,12.37,0.302,0.277,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,1,2025-01-01,31,26.91,10.31,0.299,0.283,-0.182,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,2,2025-02-01,28,32.85,13.9,0.234,0.296,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,3,2025-03-01,31,40.55,20.2,0.307,0.284,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,4,2025-04-01,30,45.34,26.57,0.309,0.267,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,5,2025-05-01,31,51.38,31.75,0.306,0.277,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,6,2025-06-01,30,50.76,31.28,0.326,0.278,-0.161,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,7,2025-07-01,31,43.76,27.91,0.452,0.255,-0.116,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,8,2025-08-01,31,40.29,24.88,0.466,0.224,-0.078,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,9,2025-09-01,30,40.28,25.13,0.412,0.255,-0.139,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,10,2025-10-01,31,40.48,24.64,0.394,0.272,-0.172,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,11,2025-11-01,30,34.76,17.18,0.344,0.295,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+patna,Patna,Bihar,India,25.5941,85.1376,2025,12,2025-12-01,31,30.22,10.99,0.264,0.286,-0.289,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,1,2021-01-01,31,32.76,16.88,0.356,0.216,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,2,2021-02-01,28,35.62,17.71,0.346,0.225,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,3,2021-03-01,31,39.04,22.64,0.387,0.22,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,4,2021-04-01,30,46.14,26.07,0.352,0.209,-0.256,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,5,2021-05-01,31,48.06,28.36,0.398,0.202,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,6,2021-06-01,30,36.46,23.07,0.484,0.168,-0.183,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,7,2021-07-01,31,33.76,20.46,0.532,0.176,-0.095,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,8,2021-08-01,31,32.12,18.95,0.566,0.179,-0.095,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,9,2021-09-01,30,35.86,22.05,0.594,0.17,-0.096,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,10,2021-10-01,31,36.04,20.92,0.455,0.211,-0.163,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,11,2021-11-01,30,35.3,17.09,0.406,0.209,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2021,12,2021-12-01,31,32.85,16.57,0.395,0.225,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,1,2022-01-01,31,32.17,16.06,0.416,0.184,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,2,2022-02-01,28,36.73,20.46,0.354,0.207,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,3,2022-03-01,31,41.69,24.13,0.344,0.217,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,4,2022-04-01,30,45.17,28.17,0.386,0.215,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,5,2022-05-01,31,47.0,29.1,0.46,0.193,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,6,2022-06-01,30,40.64,25.04,0.476,0.201,-0.132,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,7,2022-07-01,31,36.3,22.3,0.509,0.185,-0.096,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,8,2022-08-01,31,33.16,20.6,0.573,0.156,-0.046,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,9,2022-09-01,30,36.06,21.99,0.484,0.17,-0.073,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,10,2022-10-01,31,37.02,22.9,0.449,0.204,-0.15,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,11,2022-11-01,30,36.56,21.42,0.417,0.208,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2022,12,2022-12-01,31,32.58,18.95,0.442,0.201,-0.199,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,1,2023-01-01,31,32.16,16.49,0.346,0.228,-0.18,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,2,2023-02-01,28,36.61,20.57,0.385,0.212,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,3,2023-03-01,31,39.44,22.73,0.411,0.199,-0.254,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,4,2023-04-01,30,45.18,27.31,0.416,0.232,-0.227,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,5,2023-05-01,31,44.56,27.55,0.404,0.179,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,6,2023-06-01,30,40.51,24.5,0.472,0.193,-0.153,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,7,2023-07-01,31,34.86,21.98,0.584,0.201,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,8,2023-08-01,31,37.17,20.43,0.567,0.192,-0.091,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,9,2023-09-01,30,34.35,20.42,0.564,0.199,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,10,2023-10-01,31,38.96,23.86,0.467,0.202,-0.147,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,11,2023-11-01,30,35.52,18.99,0.384,0.221,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2023,12,2023-12-01,31,30.59,13.21,0.414,0.189,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,1,2024-01-01,31,28.36,13.67,0.365,0.229,-0.214,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,2,2024-02-01,29,34.99,19.86,0.385,0.226,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,3,2024-03-01,31,41.01,23.05,0.403,0.219,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,4,2024-04-01,30,45.04,26.09,0.364,0.221,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,5,2024-05-01,31,47.71,29.27,0.364,0.253,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,6,2024-06-01,30,38.13,23.9,0.485,0.209,-0.111,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,7,2024-07-01,31,36.83,22.35,0.569,0.172,-0.121,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,8,2024-08-01,31,37.56,22.38,0.512,0.203,-0.017,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,9,2024-09-01,30,33.35,18.94,0.547,0.213,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,10,2024-10-01,31,37.13,22.56,0.446,0.22,-0.138,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,11,2024-11-01,30,34.58,19.11,0.386,0.239,-0.178,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2024,12,2024-12-01,31,33.39,16.01,0.379,0.247,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,1,2025-01-01,31,33.09,16.01,0.409,0.208,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,2,2025-02-01,28,36.65,18.68,0.387,0.256,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,3,2025-03-01,31,41.85,22.17,0.329,0.24,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,4,2025-04-01,30,44.87,26.67,0.38,0.245,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,5,2025-05-01,31,45.34,28.29,0.42,0.2,-0.18,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,6,2025-06-01,30,41.75,24.62,0.464,0.208,-0.119,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,7,2025-07-01,31,35.41,18.74,0.573,0.19,-0.068,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,8,2025-08-01,31,35.33,19.34,0.569,0.203,-0.05,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,9,2025-09-01,30,34.34,20.28,0.548,0.207,-0.132,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,10,2025-10-01,31,36.13,20.34,0.51,0.195,-0.091,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,11,2025-11-01,30,32.31,18.61,0.392,0.234,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+bhopal,Bhopal,Madhya Pradesh,India,23.2599,77.4126,2025,12,2025-12-01,31,32.77,13.68,0.381,0.243,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,1,2021-01-01,31,34.08,16.83,0.31,0.274,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,2,2021-02-01,28,35.95,19.57,0.305,0.267,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,3,2021-03-01,31,42.19,22.71,0.263,0.282,-0.236,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,4,2021-04-01,30,45.82,27.69,0.247,0.283,-0.175,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,5,2021-05-01,31,46.66,29.21,0.303,0.3,-0.269,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,6,2021-06-01,30,41.3,25.63,0.329,0.317,-0.209,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,7,2021-07-01,31,36.55,21.8,0.375,0.213,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,8,2021-08-01,31,32.71,20.32,0.392,0.251,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,9,2021-09-01,30,37.27,20.93,0.424,0.234,-0.063,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,10,2021-10-01,31,40.03,22.91,0.342,0.276,-0.13,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,11,2021-11-01,30,35.94,20.69,0.309,0.278,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2021,12,2021-12-01,31,32.54,15.17,0.258,0.309,-0.267,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,1,2022-01-01,31,34.37,17.22,0.254,0.305,-0.255,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,2,2022-02-01,28,38.53,20.58,0.212,0.323,-0.278,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,3,2022-03-01,31,40.0,22.45,0.298,0.246,-0.268,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,4,2022-04-01,30,45.84,28.16,0.347,0.282,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,5,2022-05-01,31,49.9,31.78,0.268,0.318,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,6,2022-06-01,30,42.55,23.68,0.367,0.305,-0.144,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,7,2022-07-01,31,37.5,20.26,0.457,0.253,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,8,2022-08-01,31,35.28,20.54,0.418,0.248,-0.119,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,9,2022-09-01,30,36.27,21.3,0.413,0.262,-0.135,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,10,2022-10-01,31,38.99,23.01,0.31,0.284,-0.155,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,11,2022-11-01,30,37.5,20.27,0.311,0.272,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2022,12,2022-12-01,31,31.86,15.99,0.271,0.306,-0.239,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,1,2023-01-01,31,35.26,16.98,0.294,0.289,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,2,2023-02-01,28,40.77,21.23,0.321,0.319,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,3,2023-03-01,31,40.66,22.47,0.298,0.3,-0.24,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,4,2023-04-01,30,44.77,27.4,0.302,0.294,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,5,2023-05-01,31,46.88,29.09,0.277,0.286,-0.263,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,6,2023-06-01,30,41.4,25.31,0.369,0.274,-0.163,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,7,2023-07-01,31,37.14,20.42,0.446,0.245,-0.089,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,8,2023-08-01,31,33.99,20.85,0.457,0.258,-0.087,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,9,2023-09-01,30,36.5,19.97,0.411,0.284,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,10,2023-10-01,31,35.69,20.78,0.333,0.282,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,11,2023-11-01,30,38.83,20.21,0.266,0.304,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2023,12,2023-12-01,31,31.91,14.44,0.244,0.329,-0.246,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,1,2024-01-01,31,34.48,15.37,0.304,0.294,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,2,2024-02-01,29,38.49,20.0,0.276,0.305,-0.271,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,3,2024-03-01,31,42.43,24.67,0.276,0.293,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,4,2024-04-01,30,45.82,28.29,0.23,0.305,-0.238,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,5,2024-05-01,31,46.59,28.68,0.263,0.299,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,6,2024-06-01,30,41.28,23.82,0.305,0.268,-0.156,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,7,2024-07-01,31,36.21,19.43,0.422,0.277,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,8,2024-08-01,31,36.37,20.73,0.435,0.274,-0.113,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,9,2024-09-01,30,37.37,22.74,0.445,0.278,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,10,2024-10-01,31,39.96,22.66,0.362,0.281,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,11,2024-11-01,30,34.15,20.17,0.33,0.314,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2024,12,2024-12-01,31,35.04,17.16,0.291,0.297,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,1,2025-01-01,31,33.4,17.27,0.265,0.301,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,2,2025-02-01,28,37.52,17.99,0.277,0.3,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,3,2025-03-01,31,41.94,24.98,0.258,0.317,-0.264,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,4,2025-04-01,30,46.95,29.81,0.27,0.302,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,5,2025-05-01,31,51.09,30.8,0.303,0.3,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,6,2025-06-01,30,43.76,25.19,0.324,0.309,-0.13,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,7,2025-07-01,31,37.59,21.39,0.411,0.305,-0.14,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,8,2025-08-01,31,32.87,19.39,0.434,0.258,-0.07,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,9,2025-09-01,30,35.96,21.59,0.424,0.293,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,10,2025-10-01,31,37.91,20.32,0.365,0.301,-0.138,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,11,2025-11-01,30,38.51,20.72,0.265,0.311,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+indore,Indore,Madhya Pradesh,India,22.7196,75.8577,2025,12,2025-12-01,31,35.19,16.87,0.324,0.315,-0.306,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,1,2021-01-01,31,31.21,17.61,0.412,0.191,-0.271,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,2,2021-02-01,28,34.44,19.91,0.375,0.221,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,3,2021-03-01,31,37.1,25.25,0.425,0.228,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,4,2021-04-01,30,41.77,27.74,0.48,0.204,-0.184,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,5,2021-05-01,31,43.54,28.59,0.485,0.198,-0.127,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,6,2021-06-01,30,39.46,26.94,0.549,0.181,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,7,2021-07-01,31,36.84,25.79,0.541,0.162,-0.075,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,8,2021-08-01,31,37.27,28.79,0.507,0.179,-0.057,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,9,2021-09-01,30,36.51,25.61,0.593,0.162,-0.068,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,10,2021-10-01,31,34.7,22.65,0.568,0.181,-0.106,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,11,2021-11-01,30,34.17,22.08,0.474,0.205,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2021,12,2021-12-01,31,29.93,18.2,0.445,0.216,-0.214,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,1,2022-01-01,31,32.53,17.87,0.41,0.22,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,2,2022-02-01,28,34.88,21.06,0.386,0.223,-0.223,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,3,2022-03-01,31,36.82,23.27,0.499,0.213,-0.229,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,4,2022-04-01,30,42.19,27.92,0.463,0.178,-0.2,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,5,2022-05-01,31,41.05,27.77,0.506,0.139,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,6,2022-06-01,30,39.7,28.41,0.641,0.14,-0.095,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,7,2022-07-01,31,36.59,24.63,0.593,0.162,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,8,2022-08-01,31,38.71,27.53,0.605,0.167,-0.118,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,9,2022-09-01,30,38.83,26.78,0.599,0.194,-0.061,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,10,2022-10-01,31,36.69,23.58,0.564,0.169,-0.103,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,11,2022-11-01,30,34.69,21.9,0.505,0.174,-0.197,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2022,12,2022-12-01,31,30.0,17.85,0.453,0.207,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,1,2023-01-01,31,28.5,16.17,0.379,0.198,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,2,2023-02-01,28,35.45,19.34,0.414,0.235,-0.215,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,3,2023-03-01,31,38.27,25.45,0.453,0.22,-0.167,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,4,2023-04-01,30,40.43,26.04,0.443,0.222,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,5,2023-05-01,31,40.5,27.44,0.499,0.191,-0.1,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,6,2023-06-01,30,38.83,27.11,0.592,0.186,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,7,2023-07-01,31,37.26,24.88,0.533,0.195,-0.066,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,8,2023-08-01,31,38.62,25.29,0.575,0.178,-0.085,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,9,2023-09-01,30,39.26,26.58,0.567,0.202,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,10,2023-10-01,31,35.31,24.81,0.533,0.175,-0.168,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,11,2023-11-01,30,33.32,21.56,0.454,0.223,-0.177,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2023,12,2023-12-01,31,31.95,17.74,0.459,0.211,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,1,2024-01-01,31,29.73,15.23,0.43,0.231,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,2,2024-02-01,29,34.13,19.76,0.427,0.227,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,3,2024-03-01,31,37.49,24.9,0.426,0.218,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,4,2024-04-01,30,41.25,28.06,0.433,0.191,-0.165,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,5,2024-05-01,31,43.79,26.71,0.51,0.187,-0.136,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,6,2024-06-01,30,39.9,25.92,0.584,0.176,-0.121,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,7,2024-07-01,31,38.42,25.32,0.589,0.176,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,8,2024-08-01,31,39.9,25.92,0.532,0.199,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,9,2024-09-01,30,38.9,27.04,0.495,0.198,-0.116,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,10,2024-10-01,31,36.8,23.73,0.571,0.186,-0.147,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,11,2024-11-01,30,33.14,20.16,0.427,0.218,-0.185,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2024,12,2024-12-01,31,32.28,18.02,0.386,0.216,-0.205,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,1,2025-01-01,31,29.15,14.97,0.384,0.211,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,2,2025-02-01,28,33.38,17.23,0.434,0.247,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,3,2025-03-01,31,38.94,25.6,0.413,0.205,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,4,2025-04-01,30,38.84,25.01,0.419,0.222,-0.157,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,5,2025-05-01,31,43.39,28.69,0.502,0.225,-0.132,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,6,2025-06-01,30,38.59,26.2,0.572,0.166,-0.127,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,7,2025-07-01,31,37.28,24.91,0.544,0.158,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,8,2025-08-01,31,36.19,24.21,0.559,0.195,-0.084,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,9,2025-09-01,30,37.27,25.35,0.555,0.199,-0.054,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,10,2025-10-01,31,36.14,23.78,0.561,0.201,-0.084,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,11,2025-11-01,30,33.8,21.09,0.495,0.214,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+bhubaneswar,Bhubaneswar,Odisha,India,20.2961,85.8245,2025,12,2025-12-01,31,28.2,17.53,0.392,0.221,-0.185,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,1,2021-01-01,31,24.67,12.79,0.536,0.14,-0.219,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,2,2021-02-01,28,28.95,15.13,0.505,0.159,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,3,2021-03-01,31,35.16,19.3,0.521,0.148,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,4,2021-04-01,30,37.04,23.65,0.572,0.118,-0.172,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,5,2021-05-01,31,34.79,20.3,0.561,0.151,-0.08,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,6,2021-06-01,30,34.98,22.62,0.644,0.124,-0.079,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,7,2021-07-01,31,35.11,22.51,0.645,0.128,-0.061,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,8,2021-08-01,31,34.54,22.96,0.663,0.119,-0.056,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,9,2021-09-01,30,31.74,20.67,0.645,0.126,-0.065,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,10,2021-10-01,31,33.03,20.85,0.624,0.105,-0.075,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,11,2021-11-01,30,30.78,18.19,0.536,0.11,-0.131,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2021,12,2021-12-01,31,27.95,15.21,0.438,0.144,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,1,2022-01-01,31,27.69,15.43,0.474,0.154,-0.153,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,2,2022-02-01,28,31.56,19.35,0.491,0.147,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,3,2022-03-01,31,34.94,23.76,0.495,0.152,-0.166,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,4,2022-04-01,30,39.58,25.34,0.52,0.169,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,5,2022-05-01,31,38.33,26.21,0.607,0.134,-0.088,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,6,2022-06-01,30,36.17,25.44,0.668,0.09,-0.087,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,7,2022-07-01,31,35.46,22.68,0.611,0.127,-0.048,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,8,2022-08-01,31,34.98,24.57,0.652,0.107,-0.058,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,9,2022-09-01,30,33.46,23.81,0.628,0.123,-0.048,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,10,2022-10-01,31,33.76,21.06,0.638,0.112,-0.12,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,11,2022-11-01,30,31.42,19.21,0.545,0.124,-0.183,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2022,12,2022-12-01,31,29.5,17.23,0.491,0.144,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,1,2023-01-01,31,24.67,11.73,0.502,0.135,-0.176,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,2,2023-02-01,28,29.35,16.05,0.485,0.134,-0.168,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,3,2023-03-01,31,32.19,20.87,0.514,0.195,-0.157,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,4,2023-04-01,30,35.0,23.84,0.547,0.15,-0.174,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,5,2023-05-01,31,36.95,25.99,0.591,0.08,-0.104,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,6,2023-06-01,30,35.59,23.01,0.666,0.135,-0.067,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,7,2023-07-01,31,34.71,22.28,0.646,0.101,-0.026,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,8,2023-08-01,31,31.32,20.57,0.66,0.115,-0.063,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,9,2023-09-01,30,33.33,21.38,0.61,0.137,-0.035,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,10,2023-10-01,31,30.06,20.82,0.638,0.106,-0.114,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,11,2023-11-01,30,31.84,19.48,0.569,0.14,-0.151,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2023,12,2023-12-01,31,26.54,13.72,0.478,0.154,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,1,2024-01-01,31,26.91,13.84,0.47,0.167,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,2,2024-02-01,29,31.82,18.51,0.531,0.153,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,3,2024-03-01,31,34.47,21.67,0.473,0.157,-0.159,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,4,2024-04-01,30,34.05,22.98,0.528,0.186,-0.163,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,5,2024-05-01,31,36.45,23.05,0.533,0.129,-0.088,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,6,2024-06-01,30,32.35,23.75,0.609,0.132,-0.081,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,7,2024-07-01,31,31.06,22.23,0.643,0.104,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,8,2024-08-01,31,33.43,21.83,0.622,0.145,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,9,2024-09-01,30,32.64,21.6,0.66,0.121,-0.056,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,10,2024-10-01,31,31.74,20.12,0.661,0.104,-0.111,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,11,2024-11-01,30,28.14,16.06,0.508,0.14,-0.16,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2024,12,2024-12-01,31,28.8,15.23,0.473,0.166,-0.245,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,1,2025-01-01,31,28.31,14.47,0.494,0.172,-0.171,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,2,2025-02-01,28,31.38,17.54,0.47,0.14,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,3,2025-03-01,31,36.64,22.11,0.503,0.174,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,4,2025-04-01,30,37.13,24.64,0.492,0.155,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,5,2025-05-01,31,37.58,25.77,0.578,0.126,-0.108,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,6,2025-06-01,30,35.68,24.16,0.602,0.159,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,7,2025-07-01,31,36.0,24.57,0.658,0.142,-0.063,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,8,2025-08-01,31,33.28,21.8,0.665,0.114,-0.061,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,9,2025-09-01,30,32.66,23.14,0.642,0.114,-0.059,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,10,2025-10-01,31,34.79,22.62,0.626,0.131,-0.089,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,11,2025-11-01,30,32.28,17.62,0.501,0.152,-0.17,SYNTHETIC,HeatShield synthetic generator v1
+guwahati,Guwahati,Assam,India,26.1445,91.7362,2025,12,2025-12-01,31,29.94,16.18,0.502,0.146,-0.19,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,1,2021-01-01,31,34.93,22.07,0.418,0.14,-0.183,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,2,2021-02-01,28,35.6,22.63,0.45,0.12,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,3,2021-03-01,31,36.22,25.57,0.436,0.115,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,4,2021-04-01,30,39.53,28.25,0.418,0.169,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,5,2021-05-01,31,40.01,28.45,0.511,0.136,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,6,2021-06-01,30,36.67,26.43,0.599,0.079,-0.073,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,7,2021-07-01,31,33.0,23.92,0.674,0.092,-0.043,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,8,2021-08-01,31,31.9,23.98,0.569,0.074,-0.045,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,9,2021-09-01,30,34.23,24.98,0.62,0.109,-0.016,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,10,2021-10-01,31,35.34,25.23,0.623,0.122,-0.046,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,11,2021-11-01,30,36.97,26.39,0.468,0.138,-0.224,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2021,12,2021-12-01,31,33.94,23.27,0.464,0.107,-0.234,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,1,2022-01-01,31,34.84,23.06,0.477,0.111,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,2,2022-02-01,28,36.36,25.32,0.421,0.159,-0.192,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,3,2022-03-01,31,37.1,26.66,0.477,0.166,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,4,2022-04-01,30,41.86,29.84,0.459,0.131,-0.191,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,5,2022-05-01,31,40.02,27.72,0.477,0.141,-0.172,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,6,2022-06-01,30,35.84,27.8,0.602,0.122,-0.032,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,7,2022-07-01,31,34.44,24.59,0.61,0.099,-0.06,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,8,2022-08-01,31,32.31,24.53,0.661,0.076,-0.07,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,9,2022-09-01,30,34.25,26.58,0.617,0.105,-0.02,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,10,2022-10-01,31,36.81,27.02,0.612,0.084,-0.09,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,11,2022-11-01,30,36.74,28.42,0.506,0.127,-0.185,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2022,12,2022-12-01,31,36.65,25.73,0.47,0.13,-0.185,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,1,2023-01-01,31,33.25,24.01,0.458,0.121,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,2,2023-02-01,28,34.06,24.48,0.502,0.125,-0.271,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,3,2023-03-01,31,37.65,26.26,0.46,0.169,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,4,2023-04-01,30,41.12,28.86,0.466,0.127,-0.213,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,5,2023-05-01,31,38.02,26.81,0.522,0.103,-0.149,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,6,2023-06-01,30,32.99,25.23,0.69,0.089,-0.027,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,7,2023-07-01,31,33.07,24.4,0.621,0.144,-0.014,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,8,2023-08-01,31,33.04,23.65,0.661,0.123,-0.116,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,9,2023-09-01,30,34.34,24.55,0.662,0.13,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,10,2023-10-01,31,38.56,28.29,0.629,0.097,-0.115,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,11,2023-11-01,30,36.73,25.37,0.508,0.104,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2023,12,2023-12-01,31,35.33,22.69,0.471,0.15,-0.187,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,1,2024-01-01,31,37.5,24.26,0.473,0.147,-0.202,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,2,2024-02-01,29,36.04,24.88,0.513,0.116,-0.233,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,3,2024-03-01,31,37.88,26.5,0.42,0.129,-0.226,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,4,2024-04-01,30,43.25,30.64,0.467,0.164,-0.232,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,5,2024-05-01,31,40.69,28.98,0.486,0.124,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,6,2024-06-01,30,36.32,27.46,0.617,0.14,-0.033,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,7,2024-07-01,31,31.5,22.57,0.64,0.115,-0.033,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,8,2024-08-01,31,33.74,26.34,0.654,0.083,-0.049,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,9,2024-09-01,30,33.4,26.24,0.601,0.108,-0.087,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,10,2024-10-01,31,36.53,26.92,0.62,0.105,-0.052,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,11,2024-11-01,30,36.49,25.7,0.503,0.138,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2024,12,2024-12-01,31,35.06,23.22,0.477,0.169,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,1,2025-01-01,31,35.9,24.2,0.424,0.149,-0.179,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,2,2025-02-01,28,37.87,24.67,0.453,0.15,-0.201,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,3,2025-03-01,31,37.62,26.91,0.454,0.181,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,4,2025-04-01,30,41.09,27.79,0.449,0.14,-0.204,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,5,2025-05-01,31,43.04,30.85,0.476,0.174,-0.21,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,6,2025-06-01,30,36.24,27.09,0.667,0.088,-0.047,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,7,2025-07-01,31,35.28,26.04,0.646,0.098,-0.067,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,8,2025-08-01,31,32.52,25.38,0.634,0.114,-0.048,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,9,2025-09-01,30,34.41,26.56,0.668,0.076,-0.072,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,10,2025-10-01,31,35.95,27.69,0.612,0.115,-0.058,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,11,2025-11-01,30,35.21,24.99,0.508,0.126,-0.164,SYNTHETIC,HeatShield synthetic generator v1
+kochi,Kochi,Kerala,India,9.9312,76.2673,2025,12,2025-12-01,31,35.26,23.65,0.443,0.153,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,1,2021-01-01,31,25.55,7.7,0.368,0.226,-0.252,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,2,2021-02-01,28,30.05,13.5,0.32,0.252,-0.237,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,3,2021-03-01,31,37.71,16.36,0.342,0.242,-0.217,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,4,2021-04-01,30,42.03,24.27,0.364,0.221,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,5,2021-05-01,31,47.87,29.24,0.335,0.251,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,6,2021-06-01,30,45.56,28.79,0.41,0.219,-0.16,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,7,2021-07-01,31,40.62,24.07,0.476,0.187,-0.08,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,8,2021-08-01,31,38.59,21.44,0.497,0.184,-0.044,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,9,2021-09-01,30,38.64,22.29,0.507,0.229,-0.124,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,10,2021-10-01,31,38.08,22.64,0.447,0.238,-0.173,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,11,2021-11-01,30,34.57,14.65,0.329,0.233,-0.163,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2021,12,2021-12-01,31,27.51,9.27,0.307,0.25,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,1,2022-01-01,31,25.81,10.71,0.334,0.231,-0.257,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,2,2022-02-01,28,32.13,12.62,0.386,0.27,-0.243,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,3,2022-03-01,31,36.81,19.4,0.338,0.251,-0.231,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,4,2022-04-01,30,44.55,23.45,0.361,0.217,-0.206,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,5,2022-05-01,31,47.35,28.73,0.345,0.243,-0.241,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,6,2022-06-01,30,48.77,29.59,0.374,0.222,-0.181,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,7,2022-07-01,31,39.1,24.21,0.496,0.212,-0.08,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,8,2022-08-01,31,37.85,22.79,0.487,0.213,-0.068,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,9,2022-09-01,30,41.06,23.97,0.464,0.221,-0.142,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,10,2022-10-01,31,39.12,20.66,0.352,0.254,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,11,2022-11-01,30,33.86,16.63,0.347,0.225,-0.222,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2022,12,2022-12-01,31,26.58,10.31,0.343,0.248,-0.212,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,1,2023-01-01,31,25.98,7.69,0.356,0.238,-0.205,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,2,2023-02-01,28,31.33,11.69,0.344,0.217,-0.195,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,3,2023-03-01,31,34.45,17.1,0.339,0.28,-0.221,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,4,2023-04-01,30,45.87,24.1,0.346,0.264,-0.272,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,5,2023-05-01,31,47.02,28.43,0.318,0.26,-0.198,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,6,2023-06-01,30,46.64,27.91,0.393,0.24,-0.208,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,7,2023-07-01,31,38.6,23.15,0.444,0.249,-0.097,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,8,2023-08-01,31,39.5,23.97,0.477,0.225,-0.045,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,9,2023-09-01,30,37.98,21.4,0.499,0.172,-0.102,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,10,2023-10-01,31,38.37,21.45,0.383,0.276,-0.189,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,11,2023-11-01,30,33.83,14.84,0.336,0.233,-0.228,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2023,12,2023-12-01,31,25.88,10.15,0.365,0.237,-0.225,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,1,2024-01-01,31,24.93,7.62,0.392,0.256,-0.249,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,2,2024-02-01,29,28.56,11.65,0.307,0.235,-0.211,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,3,2024-03-01,31,36.58,17.49,0.359,0.275,-0.23,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,4,2024-04-01,30,43.0,24.27,0.373,0.267,-0.216,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,5,2024-05-01,31,49.57,30.43,0.308,0.257,-0.205,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,6,2024-06-01,30,45.62,27.13,0.373,0.258,-0.186,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,7,2024-07-01,31,42.06,24.74,0.448,0.229,-0.101,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,8,2024-08-01,31,40.08,23.12,0.42,0.229,-0.057,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,9,2024-09-01,30,37.13,22.8,0.478,0.221,-0.079,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,10,2024-10-01,31,36.64,20.7,0.389,0.216,-0.15,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,11,2024-11-01,30,32.39,15.85,0.367,0.258,-0.182,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2024,12,2024-12-01,31,26.09,10.47,0.351,0.27,-0.235,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,1,2025-01-01,31,26.9,8.91,0.356,0.274,-0.203,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,2,2025-02-01,28,30.01,10.04,0.337,0.254,-0.193,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,3,2025-03-01,31,36.88,20.85,0.354,0.258,-0.194,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,4,2025-04-01,30,41.29,24.37,0.338,0.276,-0.205,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,5,2025-05-01,31,47.17,27.38,0.341,0.266,-0.242,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,6,2025-06-01,30,45.93,27.33,0.412,0.235,-0.143,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,7,2025-07-01,31,38.22,21.6,0.495,0.235,-0.125,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,8,2025-08-01,31,37.39,20.15,0.46,0.219,-0.054,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,9,2025-09-01,30,39.13,23.23,0.451,0.224,-0.066,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,10,2025-10-01,31,37.65,21.28,0.396,0.227,-0.154,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,11,2025-11-01,30,32.07,16.95,0.347,0.269,-0.218,SYNTHETIC,HeatShield synthetic generator v1
+chandigarh,Chandigarh,Chandigarh,India,30.7333,76.7794,2025,12,2025-12-01,31,29.79,10.44,0.35,0.253,-0.182,SYNTHETIC,HeatShield synthetic generator v1

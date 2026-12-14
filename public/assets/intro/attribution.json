@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "public/assets/intro/maps/india-map-data.json",
+    "source": "@svg-maps/india v1.0.1 (https://github.com/VictorCazanave/svg-maps)",
+    "license": "MIT License",
+    "artist": "Victor Cazanave / @svg-maps"
+  },
+  {
+    "asset": "public/assets/intro/architecture/bandra-worli-sea-link.jpg",
+    "title": "File:Bandra-Worli Sea Link night.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra-Worli_Sea_Link_night.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bandra-Worli_Sea_Link_night.jpg/1920px-Bandra-Worli_Sea_Link_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1400,
+    "height": 931,
+    "bytes": 334131,
+    "license": "CC BY-SA 2.0",
+    "artist": "seanpinto"
+  },
+  {
+    "asset": "public/assets/intro/architecture/gateway-of-india.jpg",
+    "title": "File:Gateway of India at night.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gateway_of_India_at_night.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gateway_of_India_at_night.jpg/1920px-Gateway_of_India_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1400,
+    "height": 929,
+    "bytes": 658791,
+    "license": "CC BY-SA 3.0",
+    "artist": "Vijay Sharma"
+  }
+]

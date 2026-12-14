@@ -1,0 +1,101 @@
+{
+  "dataset_size": 1435,
+  "years": "2015 - 2026",
+  "features": [
+    "ndvi",
+    "ndbi",
+    "albedo",
+    "building_density",
+    "air_temp",
+    "humidity",
+    "radiation",
+    "wind_speed"
+  ],
+  "model_metrics": [
+    {
+      "name": "Random Forest (baseline)",
+      "rmse": 1.093,
+      "mae": 0.791,
+      "r2": 0.955,
+      "physicsResidual": 33.9
+    },
+    {
+      "name": "Physics-Informed NN (primary)",
+      "rmse": 1.214,
+      "mae": 0.922,
+      "r2": 0.944,
+      "physicsResidual": 29.6
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "humidity",
+      "importance": 0.683
+    },
+    {
+      "feature": "radiation",
+      "importance": 0.166
+    },
+    {
+      "feature": "air_temp",
+      "importance": 0.065
+    },
+    {
+      "feature": "ndvi",
+      "importance": 0.036
+    },
+    {
+      "feature": "ndbi",
+      "importance": 0.034
+    },
+    {
+      "feature": "wind_speed",
+      "importance": 0.01
+    },
+    {
+      "feature": "albedo",
+      "importance": 0.003
+    },
+    {
+      "feature": "building_density",
+      "importance": 0.003
+    }
+  ],
+  "pinn_training": [
+    {
+      "epoch": 0,
+      "dataLoss": 1.0169,
+      "physicsLoss": 0.0112
+    },
+    {
+      "epoch": 20,
+      "dataLoss": 0.1048,
+      "physicsLoss": 0.2752
+    },
+    {
+      "epoch": 40,
+      "dataLoss": 0.065,
+      "physicsLoss": 0.2368
+    },
+    {
+      "epoch": 60,
+      "dataLoss": 0.0525,
+      "physicsLoss": 0.2651
+    },
+    {
+      "epoch": 80,
+      "dataLoss": 0.0514,
+      "physicsLoss": 0.2528
+    },
+    {
+      "epoch": 100,
+      "dataLoss": 0.0486,
+      "physicsLoss": 0.2555
+    },
+    {
+      "epoch": 120,
+      "dataLoss": 0.0463,
+      "physicsLoss": 0.2586
+    }
+  ]
+}

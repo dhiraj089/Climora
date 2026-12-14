@@ -1,0 +1,1481 @@
+{
+  "generated_at": "2026-12-08T12:39:34.684126+00:00",
+  "model_id": "temp_forecast_1d_experimental_v1",
+  "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+  "model_version": "1.0.0-experimental",
+  "algorithm": "xgboost",
+  "explainer_type": "XGBoost Native Exact TreeSHAP (pred_contribs=True)",
+  "data_classification": "EXPERIMENTAL_SYNTHETIC",
+  "validation_status": "EXPERIMENTAL_SYNTHETIC",
+  "background_sample_size": 120,
+  "explained_sample_size": 120,
+  "base_value": 26.908,
+  "units": "\u00b0C",
+  "global_feature_importance": [
+    {
+      "feature": "air_temp_mean_c",
+      "mean_abs_shap": 2.8296,
+      "mean_signed_shap": -0.1779,
+      "relative_importance_pct": 59.28
+    },
+    {
+      "feature": "temp_anomaly_vs_train_clim_c",
+      "mean_abs_shap": 0.319,
+      "mean_signed_shap": -0.0058,
+      "relative_importance_pct": 6.68
+    },
+    {
+      "feature": "temp_roll_3d_c",
+      "mean_abs_shap": 0.263,
+      "mean_signed_shap": -0.0185,
+      "relative_importance_pct": 5.51
+    },
+    {
+      "feature": "doy_sin",
+      "mean_abs_shap": 0.1927,
+      "mean_signed_shap": 0.0897,
+      "relative_importance_pct": 4.04
+    },
+    {
+      "feature": "air_temp_min_c",
+      "mean_abs_shap": 0.1672,
+      "mean_signed_shap": 0.0061,
+      "relative_importance_pct": 3.5
+    },
+    {
+      "feature": "temp_roll_7d_c",
+      "mean_abs_shap": 0.1196,
+      "mean_signed_shap": -0.0017,
+      "relative_importance_pct": 2.51
+    },
+    {
+      "feature": "day_of_year",
+      "mean_abs_shap": 0.1193,
+      "mean_signed_shap": 0.0825,
+      "relative_importance_pct": 2.5
+    },
+    {
+      "feature": "month",
+      "mean_abs_shap": 0.086,
+      "mean_signed_shap": -0.0703,
+      "relative_importance_pct": 1.8
+    },
+    {
+      "feature": "air_temp_max_c",
+      "mean_abs_shap": 0.0835,
+      "mean_signed_shap": -0.005,
+      "relative_importance_pct": 1.75
+    },
+    {
+      "feature": "temp_roll_14d_c",
+      "mean_abs_shap": 0.0793,
+      "mean_signed_shap": -0.0001,
+      "relative_importance_pct": 1.66
+    },
+    {
+      "feature": "temp_roll_30d_c",
+      "mean_abs_shap": 0.0784,
+      "mean_signed_shap": 0.0015,
+      "relative_importance_pct": 1.64
+    },
+    {
+      "feature": "rainfall_mm",
+      "mean_abs_shap": 0.0781,
+      "mean_signed_shap": -0.036,
+      "relative_importance_pct": 1.64
+    },
+    {
+      "feature": "doy_cos",
+      "mean_abs_shap": 0.0663,
+      "mean_signed_shap": 0.0463,
+      "relative_importance_pct": 1.39
+    },
+    {
+      "feature": "temp_lag_14d_c",
+      "mean_abs_shap": 0.0312,
+      "mean_signed_shap": 0.0079,
+      "relative_importance_pct": 0.65
+    },
+    {
+      "feature": "rainfall_roll_7d_mm",
+      "mean_abs_shap": 0.0269,
+      "mean_signed_shap": 0.0114,
+      "relative_importance_pct": 0.56
+    },
+    {
+      "feature": "temp_lag_2d_c",
+      "mean_abs_shap": 0.0224,
+      "mean_signed_shap": 0.0041,
+      "relative_importance_pct": 0.47
+    },
+    {
+      "feature": "latitude",
+      "mean_abs_shap": 0.0196,
+      "mean_signed_shap": 0.0035,
+      "relative_importance_pct": 0.41
+    },
+    {
+      "feature": "temp_lag_1d_c",
+      "mean_abs_shap": 0.0189,
+      "mean_signed_shap": 0.0026,
+      "relative_importance_pct": 0.4
+    },
+    {
+      "feature": "solar_roll_7d_mj",
+      "mean_abs_shap": 0.0167,
+      "mean_signed_shap": -0.0038,
+      "relative_importance_pct": 0.35
+    },
+    {
+      "feature": "solar_radiation_mj_m2_day",
+      "mean_abs_shap": 0.0154,
+      "mean_signed_shap": -0.0012,
+      "relative_importance_pct": 0.32
+    },
+    {
+      "feature": "cloud_roll_7d_pct",
+      "mean_abs_shap": 0.0148,
+      "mean_signed_shap": -0.0045,
+      "relative_importance_pct": 0.31
+    },
+    {
+      "feature": "temp_lag_3d_c",
+      "mean_abs_shap": 0.0141,
+      "mean_signed_shap": -0.0043,
+      "relative_importance_pct": 0.3
+    },
+    {
+      "feature": "temp_trend_3d_vs_14d_c",
+      "mean_abs_shap": 0.013,
+      "mean_signed_shap": -0.0015,
+      "relative_importance_pct": 0.27
+    },
+    {
+      "feature": "cloud_cover_pct",
+      "mean_abs_shap": 0.0125,
+      "mean_signed_shap": -0.0002,
+      "relative_importance_pct": 0.26
+    },
+    {
+      "feature": "temp_lag_7d_c",
+      "mean_abs_shap": 0.0125,
+      "mean_signed_shap": 0.0029,
+      "relative_importance_pct": 0.26
+    },
+    {
+      "feature": "temp_std_7d_c",
+      "mean_abs_shap": 0.0111,
+      "mean_signed_shap": 0.0004,
+      "relative_importance_pct": 0.23
+    },
+    {
+      "feature": "humidity_pct",
+      "mean_abs_shap": 0.0106,
+      "mean_signed_shap": 0.0029,
+      "relative_importance_pct": 0.22
+    },
+    {
+      "feature": "humidity_roll_7d_pct",
+      "mean_abs_shap": 0.0101,
+      "mean_signed_shap": 0.0003,
+      "relative_importance_pct": 0.21
+    },
+    {
+      "feature": "longitude",
+      "mean_abs_shap": 0.0098,
+      "mean_signed_shap": -0.0023,
+      "relative_importance_pct": 0.2
+    },
+    {
+      "feature": "wind_speed_kmh",
+      "mean_abs_shap": 0.0087,
+      "mean_signed_shap": 0.0037,
+      "relative_importance_pct": 0.18
+    },
+    {
+      "feature": "season_code",
+      "mean_abs_shap": 0.0075,
+      "mean_signed_shap": -0.0068,
+      "relative_importance_pct": 0.16
+    },
+    {
+      "feature": "diurnal_temp_range_c",
+      "mean_abs_shap": 0.0069,
+      "mean_signed_shap": 0.001,
+      "relative_importance_pct": 0.15
+    },
+    {
+      "feature": "month_cos",
+      "mean_abs_shap": 0.0048,
+      "mean_signed_shap": 0.0032,
+      "relative_importance_pct": 0.1
+    },
+    {
+      "feature": "month_sin",
+      "mean_abs_shap": 0.0036,
+      "mean_signed_shap": 0.0002,
+      "relative_importance_pct": 0.07
+    }
+  ],
+  "local_explanations": [
+    {
+      "city_id": "ahmedabad",
+      "city": "Ahmedabad",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 21.5561,
+      "top_positive_drivers": [
+        {
+          "feature": "solar_roll_7d_mj",
+          "feature_value": 16.9886,
+          "shap_contribution": 0.0375,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0305,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_std_7d_c",
+          "feature_value": 0.6655,
+          "shap_contribution": 0.0299,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_pct",
+          "feature_value": 38.94,
+          "shap_contribution": 0.026,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 21.88,
+          "shap_contribution": 0.0242,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 22.44,
+          "shap_contribution": -3.5849,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.6175,
+          "shap_contribution": -0.5861,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 22.1333,
+          "shap_contribution": -0.4358,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 22.5171,
+          "shap_contribution": -0.2209,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 21.006,
+          "shap_contribution": -0.1712,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 22.44,
+          "shap_contribution": -3.5849,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.6175,
+          "shap_contribution": -0.5861,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 22.1333,
+          "shap_contribution": -0.4358,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 22.5171,
+          "shap_contribution": -0.2209,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 21.006,
+          "shap_contribution": -0.1712,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 16.86,
+          "shap_contribution": -0.1126,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0881,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.0863,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "bengaluru",
+      "city": "Bengaluru",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 24.034,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 20.51,
+          "shap_contribution": 0.059,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0564,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 12.9716,
+          "shap_contribution": 0.0433,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_2d_c",
+          "feature_value": 26.26,
+          "shap_contribution": 0.0397,
+          "direction": "positive"
+        },
+        {
+          "feature": "doy_cos",
+          "feature_value": 1.0,
+          "shap_contribution": 0.0237,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 24.51,
+          "shap_contribution": -1.9534,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.738,
+          "shap_contribution": -0.5162,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.1064,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 22.6664,
+          "shap_contribution": -0.1025,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 25.2,
+          "shap_contribution": -0.0786,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 24.51,
+          "shap_contribution": -1.9534,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.738,
+          "shap_contribution": -0.5162,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.1064,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 22.6664,
+          "shap_contribution": -0.1025,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 25.2,
+          "shap_contribution": -0.0786,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0712,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 28.52,
+          "shap_contribution": -0.0696,
+          "direction": "negative"
+        },
+        {
+          "feature": "rainfall_mm",
+          "feature_value": 0.0,
+          "shap_contribution": -0.0694,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "bhopal",
+      "city": "Bhopal",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 20.2112,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 20.13,
+          "shap_contribution": 0.0787,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -0.5355,
+          "shap_contribution": 0.07,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_pct",
+          "feature_value": 46.8,
+          "shap_contribution": 0.0561,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_7d_c",
+          "feature_value": 18.81,
+          "shap_contribution": 0.0273,
+          "direction": "positive"
+        },
+        {
+          "feature": "wind_speed_kmh",
+          "feature_value": 8.86,
+          "shap_contribution": 0.0268,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.39,
+          "shap_contribution": -5.762,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 20.3667,
+          "shap_contribution": -0.4174,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 20.3314,
+          "shap_contribution": -0.1777,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 15.39,
+          "shap_contribution": -0.1373,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 19.359,
+          "shap_contribution": -0.1331,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.39,
+          "shap_contribution": -5.762,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 20.3667,
+          "shap_contribution": -0.4174,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 20.3314,
+          "shap_contribution": -0.1777,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 15.39,
+          "shap_contribution": -0.1373,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 19.359,
+          "shap_contribution": -0.1331,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 23.39,
+          "shap_contribution": -0.0848,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 20.13,
+          "shap_contribution": 0.0787,
+          "direction": "positive"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0715,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "bhubaneswar",
+      "city": "Bhubaneswar",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 20.2253,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -1.4349,
+          "shap_contribution": 0.2103,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 19.15,
+          "shap_contribution": 0.0922,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 20.2961,
+          "shap_contribution": 0.0854,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_7d_c",
+          "feature_value": 16.51,
+          "shap_contribution": 0.0377,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_roll_7d_pct",
+          "feature_value": 71.8329,
+          "shap_contribution": 0.0286,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.76,
+          "shap_contribution": -5.769,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 18.8567,
+          "shap_contribution": -0.5017,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 19.67,
+          "shap_contribution": -0.1623,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 23.91,
+          "shap_contribution": -0.1578,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 20.708,
+          "shap_contribution": -0.1564,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.76,
+          "shap_contribution": -5.769,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 18.8567,
+          "shap_contribution": -0.5017,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -1.4349,
+          "shap_contribution": 0.2103,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 19.67,
+          "shap_contribution": -0.1623,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 23.91,
+          "shap_contribution": -0.1578,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 20.708,
+          "shap_contribution": -0.1564,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 15.6,
+          "shap_contribution": -0.1148,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 19.9079,
+          "shap_contribution": -0.1054,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "chandigarh",
+      "city": "Chandigarh",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 13.6907,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -0.5956,
+          "shap_contribution": 0.1017,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 13.95,
+          "shap_contribution": 0.0604,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_7d_c",
+          "feature_value": 14.32,
+          "shap_contribution": 0.0494,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0281,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_2d_c",
+          "feature_value": 16.99,
+          "shap_contribution": 0.0279,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 13.3,
+          "shap_contribution": -9.9004,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 14.7467,
+          "shap_contribution": -1.2007,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 6.75,
+          "shap_contribution": -0.7024,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 15.0986,
+          "shap_contribution": -0.3555,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 14.9764,
+          "shap_contribution": -0.2554,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 13.3,
+          "shap_contribution": -9.9004,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 14.7467,
+          "shap_contribution": -1.2007,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 6.75,
+          "shap_contribution": -0.7024,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 15.0986,
+          "shap_contribution": -0.3555,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 14.9764,
+          "shap_contribution": -0.2554,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 15.215,
+          "shap_contribution": -0.2484,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_lag_14d_c",
+          "feature_value": 15.71,
+          "shap_contribution": -0.1858,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 19.86,
+          "shap_contribution": -0.1817,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "chennai",
+      "city": "Chennai",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 26.0275,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 27.0979,
+          "shap_contribution": 0.0431,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 13.0827,
+          "shap_contribution": 0.0263,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.025,
+          "direction": "positive"
+        },
+        {
+          "feature": "solar_radiation_mj_m2_day",
+          "feature_value": 12.89,
+          "shap_contribution": 0.0097,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_roll_7d_pct",
+          "feature_value": 79.8443,
+          "shap_contribution": 0.0096,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 1.482,
+          "shap_contribution": -0.2626,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 26.61,
+          "shap_contribution": -0.2577,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0868,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 26.43,
+          "shap_contribution": -0.0816,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.0776,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 1.482,
+          "shap_contribution": -0.2626,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 26.61,
+          "shap_contribution": -0.2577,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0868,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 26.43,
+          "shap_contribution": -0.0816,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.0776,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 26.3933,
+          "shap_contribution": -0.0607,
+          "direction": "negative"
+        },
+        {
+          "feature": "rainfall_mm",
+          "feature_value": 0.0,
+          "shap_contribution": -0.0539,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 25.43,
+          "shap_contribution": -0.0475,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "delhi",
+      "city": "Delhi",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 13.3555,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -1.9202,
+          "shap_contribution": 0.2658,
+          "direction": "positive"
+        },
+        {
+          "feature": "doy_cos",
+          "feature_value": 1.0,
+          "shap_contribution": 0.0812,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 13.65,
+          "shap_contribution": 0.0615,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_2d_c",
+          "feature_value": 12.5,
+          "shap_contribution": 0.0471,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_roll_7d_pct",
+          "feature_value": 70.6143,
+          "shap_contribution": 0.0231,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 12.38,
+          "shap_contribution": -10.1248,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 12.8433,
+          "shap_contribution": -1.2263,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 7.65,
+          "shap_contribution": -0.7169,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 13.8929,
+          "shap_contribution": -0.4157,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 13.3729,
+          "shap_contribution": -0.3263,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 12.38,
+          "shap_contribution": -10.1248,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 12.8433,
+          "shap_contribution": -1.2263,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 7.65,
+          "shap_contribution": -0.7169,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 13.8929,
+          "shap_contribution": -0.4157,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 13.3729,
+          "shap_contribution": -0.3263,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": -1.9202,
+          "shap_contribution": 0.2658,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 12.276,
+          "shap_contribution": -0.2421,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_lag_14d_c",
+          "feature_value": 13.69,
+          "shap_contribution": -0.2328,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "guwahati",
+      "city": "Guwahati",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 19.4888,
+      "top_positive_drivers": [
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 19.21,
+          "shap_contribution": 0.0814,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_7d_c",
+          "feature_value": 18.44,
+          "shap_contribution": 0.0288,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0271,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_std_7d_c",
+          "feature_value": 1.3768,
+          "shap_contribution": 0.0139,
+          "direction": "positive"
+        },
+        {
+          "feature": "longitude",
+          "feature_value": 91.7362,
+          "shap_contribution": 0.0122,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.7,
+          "shap_contribution": -5.736,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 19.76,
+          "shap_contribution": -0.5007,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 14.46,
+          "shap_contribution": -0.2925,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 0.91,
+          "shap_contribution": -0.206,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 19.8957,
+          "shap_contribution": -0.1497,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.7,
+          "shap_contribution": -5.736,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 19.76,
+          "shap_contribution": -0.5007,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 14.46,
+          "shap_contribution": -0.2925,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 0.91,
+          "shap_contribution": -0.206,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 19.8957,
+          "shap_contribution": -0.1497,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 19.8123,
+          "shap_contribution": -0.135,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_c",
+          "feature_value": 24.95,
+          "shap_contribution": -0.1324,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.1213,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "hyderabad",
+      "city": "Hyderabad",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 23.0143,
+      "top_positive_drivers": [
+        {
+          "feature": "latitude",
+          "feature_value": 17.385,
+          "shap_contribution": 0.0434,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_std_7d_c",
+          "feature_value": 0.6977,
+          "shap_contribution": 0.0349,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_2d_c",
+          "feature_value": 23.26,
+          "shap_contribution": 0.0328,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0278,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_pct",
+          "feature_value": 44.76,
+          "shap_contribution": 0.0213,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.42,
+          "shap_contribution": -2.8329,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.2212,
+          "shap_contribution": -0.5433,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 23.6033,
+          "shap_contribution": -0.1954,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0793,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 17.59,
+          "shap_contribution": -0.0728,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.42,
+          "shap_contribution": -2.8329,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 2.2212,
+          "shap_contribution": -0.5433,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 23.6033,
+          "shap_contribution": -0.1954,
+          "direction": "negative"
+        },
+        {
+          "feature": "doy_sin",
+          "feature_value": -0.0043,
+          "shap_contribution": -0.0793,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 17.59,
+          "shap_contribution": -0.0728,
+          "direction": "negative"
+        },
+        {
+          "feature": "rainfall_mm",
+          "feature_value": 0.0,
+          "shap_contribution": -0.0703,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.0693,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 24.2971,
+          "shap_contribution": -0.0614,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "indore",
+      "city": "Indore",
+      "reference_date": "2025-12-31",
+      "base_value": 26.908,
+      "predicted_value": 21.1447,
+      "top_positive_drivers": [
+        {
+          "feature": "solar_roll_7d_mj",
+          "feature_value": 18.3129,
+          "shap_contribution": 0.0404,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_7d_c",
+          "feature_value": 18.46,
+          "shap_contribution": 0.0353,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0298,
+          "direction": "positive"
+        },
+        {
+          "feature": "temp_lag_1d_c",
+          "feature_value": 24.31,
+          "shap_contribution": 0.016,
+          "direction": "positive"
+        },
+        {
+          "feature": "rainfall_roll_7d_mm",
+          "feature_value": 5.12,
+          "shap_contribution": 0.013,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 22.14,
+          "shap_contribution": -3.6527,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 3.3687,
+          "shap_contribution": -0.7093,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 22.89,
+          "shap_contribution": -0.4395,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 21.3229,
+          "shap_contribution": -0.231,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 20.9747,
+          "shap_contribution": -0.173,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 22.14,
+          "shap_contribution": -3.6527,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_anomaly_vs_train_clim_c",
+          "feature_value": 3.3687,
+          "shap_contribution": -0.7093,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_3d_c",
+          "feature_value": 22.89,
+          "shap_contribution": -0.4395,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_7d_c",
+          "feature_value": 21.3229,
+          "shap_contribution": -0.231,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_30d_c",
+          "feature_value": 20.9747,
+          "shap_contribution": -0.173,
+          "direction": "negative"
+        },
+        {
+          "feature": "day_of_year",
+          "feature_value": 365.0,
+          "shap_contribution": -0.1589,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_c",
+          "feature_value": 16.18,
+          "shap_contribution": -0.1287,
+          "direction": "negative"
+        },
+        {
+          "feature": "temp_roll_14d_c",
+          "feature_value": 20.8171,
+          "shap_contribution": -0.1007,
+          "direction": "negative"
+        }
+      ]
+    }
+  ],
+  "model_sensitivity_analysis": [
+    {
+      "feature": "air_temp_mean_c",
+      "perturbation": "+1 SD (4.7271)",
+      "mean_prediction_delta": 3.2879,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "temp_anomaly_vs_train_clim_c",
+      "perturbation": "+1 SD (1.8082)",
+      "mean_prediction_delta": -0.3863,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "temp_roll_3d_c",
+      "perturbation": "+1 SD (4.6041)",
+      "mean_prediction_delta": 0.2929,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "doy_sin",
+      "perturbation": "+1 SD (0.7153)",
+      "mean_prediction_delta": 1.0158,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "air_temp_min_c",
+      "perturbation": "+1 SD (5.0002)",
+      "mean_prediction_delta": 0.2257,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "temp_roll_7d_c",
+      "perturbation": "+1 SD (4.5007)",
+      "mean_prediction_delta": 0.1906,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    }
+  ],
+  "plots": {
+    "bar_plot": "output/explanations/plots/temp_forecast_1d_shap_bar.png",
+    "summary_plot": "output/explanations/plots/temp_forecast_1d_shap_summary.png"
+  },
+  "causal_disclaimer": "SHAP attributions quantify how this EXPERIMENTAL_SYNTHETIC model weights input features on synthetic data. They do NOT establish physical or environmental causation."
+}

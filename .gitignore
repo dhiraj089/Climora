@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Next.js build & output
+.next/
+out/
+.vercel/
+coverage/
+
+# TypeScript build cache & logs
+*.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Private credentials & service-account keys
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*.pem
+*.key
+
+# Python virtual environments, caches & bytecode
+.venv/
+.venv-satellite/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Large raw satellite rasters & archives (keep out of Git)
+*.tif
+*.tiff
+*.geotiff
+*.cog
+*.hdf
+*.nc
+*.parquet
+data/satellite/raw/
+
+# Sandbox / internal tooling artifacts
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/

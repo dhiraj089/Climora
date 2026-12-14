@@ -1,0 +1,127 @@
+{
+  "schema_version": "phase4-ml-feature-contract-v1",
+  "generated_at": "2026-12-08T12:14:37.400729+00:00",
+  "training_status": "PREPARATION_ONLY_NO_MODELS_TRAINED_IN_PHASE_4",
+  "target_phase": "Phase 5 (Experimental Machine Learning)",
+  "spatial_join_key": [
+    "city_id",
+    "grid_id (when spatial rasters exist)"
+  ],
+  "temporal_join_key": [
+    "year",
+    "month",
+    "month_start"
+  ],
+  "leakage_prevention_rules": [
+    "Chronological splits only: Train (2021-2023), Validation (2024), Test (2025).",
+    "Satellite features for period t must have acquisition_date <= end of period t.",
+    "Future satellite observations (t + k, k > 0) must NEVER be joined to predict period t.",
+    "Static reference-year layers (SRTM 2000, WorldCover 2021, GHSL epochs) must carry explicit reference_year metadata.",
+    "Synthetic training features must NEVER be reported as verified real-world model accuracy."
+  ],
+  "feature_groups": {
+    "meteorological": [
+      {
+        "name": "air_temp_mean_c",
+        "unit": "degC",
+        "current_source": "SYNTHETIC / Live Open-Meteo"
+      },
+      {
+        "name": "humidity_mean_pct",
+        "unit": "%",
+        "current_source": "SYNTHETIC / Live Open-Meteo"
+      },
+      {
+        "name": "solar_radiation_mean_mj_m2_day",
+        "unit": "MJ/m2/day",
+        "current_source": "SYNTHETIC / Live Open-Meteo"
+      },
+      {
+        "name": "wind_speed_mean_kmh",
+        "unit": "km/h",
+        "current_source": "SYNTHETIC / Live Open-Meteo"
+      },
+      {
+        "name": "rainfall_total_mm",
+        "unit": "mm",
+        "current_source": "SYNTHETIC / Live Open-Meteo"
+      }
+    ],
+    "satellite_indices": [
+      {
+        "name": "lst_day_mean_c",
+        "unit": "degC",
+        "current_source": "SYNTHETIC (2021-2025) / Future Landsat+MODIS"
+      },
+      {
+        "name": "lst_night_mean_c",
+        "unit": "degC",
+        "current_source": "SYNTHETIC (2021-2025) / Future MODIS"
+      },
+      {
+        "name": "ndvi",
+        "unit": "index [-1, 1]",
+        "current_source": "SYNTHETIC (2021-2025) / Future Sentinel-2+Landsat+MODIS"
+      },
+      {
+        "name": "ndbi",
+        "unit": "index [-1, 1]",
+        "current_source": "SYNTHETIC (2021-2025) / Future Sentinel-2+Landsat"
+      },
+      {
+        "name": "ndwi",
+        "unit": "index [-1, 1]",
+        "current_source": "SYNTHETIC (2021-2025) / Future Sentinel-2+Landsat"
+      }
+    ],
+    "terrain_and_geospatial": [
+      {
+        "name": "elevation_m",
+        "unit": "m",
+        "current_source": "UNAVAILABLE (Future USGS/SRTMGL1_003)"
+      },
+      {
+        "name": "slope_deg",
+        "unit": "degrees",
+        "current_source": "UNAVAILABLE (Future SRTM derived)"
+      },
+      {
+        "name": "land_cover_fractions",
+        "unit": "fraction [0, 1]",
+        "current_source": "UNAVAILABLE (Future ESA/WorldCover/v200)"
+      },
+      {
+        "name": "built_up_surface_m2",
+        "unit": "m^2",
+        "current_source": "UNAVAILABLE (Future JRC/GHSL/P2023A/GHS_BUILT_S)"
+      },
+      {
+        "name": "population_exposure_count",
+        "unit": "persons/cell",
+        "current_source": "UNAVAILABLE (Future JRC/GHSL/P2023A/GHS_POP)"
+      }
+    ],
+    "seasonal_temporal": [
+      {
+        "name": "month_sin",
+        "unit": "dimensionless",
+        "formula": "sin(2*pi*month/12)"
+      },
+      {
+        "name": "month_cos",
+        "unit": "dimensionless",
+        "formula": "cos(2*pi*month/12)"
+      },
+      {
+        "name": "imd_season",
+        "unit": "categorical",
+        "values": [
+          "winter",
+          "pre_monsoon",
+          "monsoon",
+          "post_monsoon"
+        ]
+      }
+    ]
+  }
+}

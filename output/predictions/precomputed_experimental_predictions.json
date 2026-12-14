@@ -1,0 +1,3407 @@
+{
+  "generated_at": "2026-12-08T12:39:36.432065+00:00",
+  "data_classification": "EXPERIMENTAL_SYNTHETIC",
+  "validation_status": "EXPERIMENTAL_SYNTHETIC",
+  "production_use_allowed": false,
+  "warning": "Precomputed from EXPERIMENTAL_SYNTHETIC models trained on synthetic 2021-2023 Weather Data fixtures. Do NOT present as authentic satellite LST or operational weather forecasts.",
+  "lst_monthly_by_city": {
+    "ahmedabad": {
+      "city_id": "ahmedabad",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 36.85,
+      "observed_synthetic_lst_night_c": 17.35,
+      "ndvi": 0.197,
+      "ndbi": 0.36,
+      "ndwi": -0.263,
+      "air_temp_mean_c": 21.05,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.786074+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "ahmedabad",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 36.748,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 35.041,
+          "interval_90_upper": 38.455,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.793169+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "ahmedabad",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 16.845,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 15.911,
+          "interval_90_upper": 17.779,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "bengaluru": {
+      "city_id": "bengaluru",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 34.18,
+      "observed_synthetic_lst_night_c": 19.65,
+      "ndvi": 0.358,
+      "ndbi": 0.312,
+      "ndwi": -0.238,
+      "air_temp_mean_c": 23.01,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.799180+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bengaluru",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 35.012,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 33.305,
+          "interval_90_upper": 36.719,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.805057+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bengaluru",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 19.693,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 18.759,
+          "interval_90_upper": 20.627,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "bhopal": {
+      "city_id": "bhopal",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2599,
+      "longitude": 77.4126,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 32.77,
+      "observed_synthetic_lst_night_c": 13.68,
+      "ndvi": 0.381,
+      "ndbi": 0.243,
+      "ndwi": -0.21,
+      "air_temp_mean_c": 19.33,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.812307+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bhopal",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 31.546,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 29.839,
+          "interval_90_upper": 33.253,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.818369+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bhopal",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 15.296,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 14.362,
+          "interval_90_upper": 16.23,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "bhubaneswar": {
+      "city_id": "bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.2961,
+      "longitude": 85.8245,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 28.2,
+      "observed_synthetic_lst_night_c": 17.53,
+      "ndvi": 0.392,
+      "ndbi": 0.221,
+      "ndwi": -0.185,
+      "air_temp_mean_c": 20.73,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.825387+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bhubaneswar",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 31.35,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 29.643,
+          "interval_90_upper": 33.058,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.831276+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "bhubaneswar",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 17.844,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 16.91,
+          "interval_90_upper": 18.778,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "chandigarh": {
+      "city_id": "chandigarh",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "latitude": 30.7333,
+      "longitude": 76.7794,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 29.79,
+      "observed_synthetic_lst_night_c": 10.44,
+      "ndvi": 0.35,
+      "ndbi": 0.253,
+      "ndwi": -0.182,
+      "air_temp_mean_c": 15.21,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.837285+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "chandigarh",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 27.776,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 26.069,
+          "interval_90_upper": 29.483,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.845053+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "chandigarh",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 10.924,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 9.991,
+          "interval_90_upper": 11.858,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "chennai": {
+      "city_id": "chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 36.92,
+      "observed_synthetic_lst_night_c": 23.54,
+      "ndvi": 0.402,
+      "ndbi": 0.325,
+      "ndwi": -0.131,
+      "air_temp_mean_c": 25.4,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.851936+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "chennai",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 35.691,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 33.984,
+          "interval_90_upper": 37.398,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.858335+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "chennai",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 23.237,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 22.303,
+          "interval_90_upper": 24.17,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "delhi": {
+      "city_id": "delhi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 26.28,
+      "observed_synthetic_lst_night_c": 8.58,
+      "ndvi": 0.238,
+      "ndbi": 0.376,
+      "ndwi": -0.269,
+      "air_temp_mean_c": 12.32,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.866427+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "delhi",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 26.855,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 25.148,
+          "interval_90_upper": 28.562,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_mean_c",
+              "value": 12.32,
+              "training_min": 12.47,
+              "training_max": 37.14
+            },
+            {
+              "feature": "air_temp_min_mean_c",
+              "value": 6.37,
+              "training_min": 6.64,
+              "training_max": 31.72
+            },
+            {
+              "feature": "air_temp_max_mean_c",
+              "value": 18.27,
+              "training_min": 18.3,
+              "training_max": 42.79
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "3 input feature(s) fall outside the synthetic training distribution."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.872668+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "delhi",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 8.732,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 7.798,
+          "interval_90_upper": 9.666,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_mean_c",
+              "value": 12.32,
+              "training_min": 12.47,
+              "training_max": 37.14
+            },
+            {
+              "feature": "air_temp_min_mean_c",
+              "value": 6.37,
+              "training_min": 6.64,
+              "training_max": 31.72
+            },
+            {
+              "feature": "air_temp_max_mean_c",
+              "value": 18.27,
+              "training_min": 18.3,
+              "training_max": 42.79
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "3 input feature(s) fall outside the synthetic training distribution."
+        ]
+      }
+    },
+    "guwahati": {
+      "city_id": "guwahati",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.1445,
+      "longitude": 91.7362,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 29.94,
+      "observed_synthetic_lst_night_c": 16.18,
+      "ndvi": 0.502,
+      "ndbi": 0.146,
+      "ndwi": -0.19,
+      "air_temp_mean_c": 19.79,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.878978+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "guwahati",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 29.34,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 27.633,
+          "interval_90_upper": 31.047,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.886641+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "guwahati",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 16.049,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 15.115,
+          "interval_90_upper": 16.983,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "hyderabad": {
+      "city_id": "hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 37.46,
+      "observed_synthetic_lst_night_c": 20.47,
+      "ndvi": 0.272,
+      "ndbi": 0.319,
+      "ndwi": -0.228,
+      "air_temp_mean_c": 23.59,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.893828+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "hyderabad",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 37.247,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 35.54,
+          "interval_90_upper": 38.954,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_anomaly_vs_train_clim_c",
+              "value": 2.3900000000000006,
+              "training_min": -2.82,
+              "training_max": 2.19
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "1 input feature(s) fall outside the synthetic training distribution."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.899878+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "hyderabad",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 20.121,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 19.187,
+          "interval_90_upper": 21.055,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_anomaly_vs_train_clim_c",
+              "value": 2.3900000000000006,
+              "training_min": -2.82,
+              "training_max": 2.19
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "1 input feature(s) fall outside the synthetic training distribution."
+        ]
+      }
+    },
+    "indore": {
+      "city_id": "indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.7196,
+      "longitude": 75.8577,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 35.19,
+      "observed_synthetic_lst_night_c": 16.87,
+      "ndvi": 0.324,
+      "ndbi": 0.315,
+      "ndwi": -0.306,
+      "air_temp_mean_c": 20.96,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.907152+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "indore",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 34.189,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 32.482,
+          "interval_90_upper": 35.897,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_anomaly_vs_train_clim_c",
+              "value": 2.1900000000000013,
+              "training_min": -2.82,
+              "training_max": 2.19
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "1 input feature(s) fall outside the synthetic training distribution."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.913359+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "indore",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 17.352,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 16.418,
+          "interval_90_upper": 18.286,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": [
+            {
+              "feature": "air_temp_anomaly_vs_train_clim_c",
+              "value": 2.1900000000000013,
+              "training_min": -2.82,
+              "training_max": 2.19
+            }
+          ]
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+          "1 input feature(s) fall outside the synthetic training distribution."
+        ]
+      }
+    },
+    "jaipur": {
+      "city_id": "jaipur",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 38.16,
+      "observed_synthetic_lst_night_c": 16.55,
+      "ndvi": 0.156,
+      "ndbi": 0.383,
+      "ndwi": -0.254,
+      "air_temp_mean_c": 21.02,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.919813+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "jaipur",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 37.345,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 35.638,
+          "interval_90_upper": 39.052,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.926730+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "jaipur",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 16.803,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 15.869,
+          "interval_90_upper": 17.737,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "kochi": {
+      "city_id": "kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.9312,
+      "longitude": 76.2673,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 35.26,
+      "observed_synthetic_lst_night_c": 23.65,
+      "ndvi": 0.443,
+      "ndbi": 0.153,
+      "ndwi": -0.189,
+      "air_temp_mean_c": 26.44,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.932848+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "kochi",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 35.2,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 33.493,
+          "interval_90_upper": 36.907,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.939668+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "kochi",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 24.014,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 23.08,
+          "interval_90_upper": 24.948,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "kolkata": {
+      "city_id": "kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 31.93,
+      "observed_synthetic_lst_night_c": 17.36,
+      "ndvi": 0.271,
+      "ndbi": 0.385,
+      "ndwi": -0.253,
+      "air_temp_mean_c": 19.98,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.946735+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "kolkata",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 32.86,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 31.153,
+          "interval_90_upper": 34.568,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.953416+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "kolkata",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 17.698,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 16.764,
+          "interval_90_upper": 18.631,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "lucknow": {
+      "city_id": "lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.8467,
+      "longitude": 80.9462,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 30.16,
+      "observed_synthetic_lst_night_c": 11.83,
+      "ndvi": 0.334,
+      "ndbi": 0.272,
+      "ndwi": -0.219,
+      "air_temp_mean_c": 15.9,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.959360+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "lucknow",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 28.633,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 26.926,
+          "interval_90_upper": 30.341,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.966312+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "lucknow",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 11.739,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 10.805,
+          "interval_90_upper": 12.672,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "mumbai": {
+      "city_id": "mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 37.2,
+      "observed_synthetic_lst_night_c": 24.43,
+      "ndvi": 0.252,
+      "ndbi": 0.365,
+      "ndwi": -0.207,
+      "air_temp_mean_c": 25.55,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.974463+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "mumbai",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 37.693,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 35.986,
+          "interval_90_upper": 39.401,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.979091+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "mumbai",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 24.303,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 23.369,
+          "interval_90_upper": 25.237,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "nagpur": {
+      "city_id": "nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.1458,
+      "longitude": 79.0882,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 37.69,
+      "observed_synthetic_lst_night_c": 19.87,
+      "ndvi": 0.277,
+      "ndbi": 0.29,
+      "ndwi": -0.221,
+      "air_temp_mean_c": 24.14,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.985156+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "nagpur",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 37.816,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 36.109,
+          "interval_90_upper": 39.523,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.992426+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "nagpur",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 20.476,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 19.542,
+          "interval_90_upper": 21.41,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "patna": {
+      "city_id": "patna",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.5941,
+      "longitude": 85.1376,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 30.22,
+      "observed_synthetic_lst_night_c": 10.99,
+      "ndvi": 0.264,
+      "ndbi": 0.286,
+      "ndwi": -0.289,
+      "air_temp_mean_c": 15.65,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:34.999113+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "patna",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 29.147,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 27.439,
+          "interval_90_upper": 30.854,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.005180+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "patna",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 11.63,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 10.696,
+          "interval_90_upper": 12.564,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "pune": {
+      "city_id": "pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.5204,
+      "longitude": 73.8567,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 34.84,
+      "observed_synthetic_lst_night_c": 18.31,
+      "ndvi": 0.273,
+      "ndbi": 0.254,
+      "ndwi": -0.237,
+      "air_temp_mean_c": 22.06,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.012278+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "pune",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 35.118,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 33.411,
+          "interval_90_upper": 36.825,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.018031+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "pune",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 18.479,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 17.545,
+          "interval_90_upper": 19.413,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "surat": {
+      "city_id": "surat",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.1702,
+      "longitude": 72.8311,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 36.89,
+      "observed_synthetic_lst_night_c": 23.86,
+      "ndvi": 0.243,
+      "ndbi": 0.37,
+      "ndwi": -0.238,
+      "air_temp_mean_c": 25.85,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.027440+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "surat",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 37.79,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 36.083,
+          "interval_90_upper": 39.497,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.033059+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "surat",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 24.62,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 23.686,
+          "interval_90_upper": 25.554,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    },
+    "thane": {
+      "city_id": "thane",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "latitude": 19.2183,
+      "longitude": 72.9781,
+      "reference_month": "2025-12-01",
+      "observed_synthetic_lst_day_c": 36.39,
+      "observed_synthetic_lst_night_c": 23.75,
+      "ndvi": 0.293,
+      "ndbi": 0.307,
+      "ndwi": -0.247,
+      "air_temp_mean_c": 25.38,
+      "lst_day_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.039256+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "thane",
+        "model_id": "lst_day_experimental_v1",
+        "model_name": "Experimental Monthly Daytime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_day_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 36.764,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 35.057,
+          "interval_90_upper": 38.471,
+          "halfwidth": 1.707,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      },
+      "lst_night_prediction": {
+        "status": "EXPERIMENTAL_PREDICTION",
+        "prediction_timestamp": "2026-12-08T12:39:35.044450+00:00",
+        "input_timestamp": "2025-12-01",
+        "location": "thane",
+        "model_id": "lst_night_experimental_v1",
+        "model_name": "Experimental Monthly Nighttime LST Estimator",
+        "model_version": "1.0.0-experimental",
+        "target_variable": "lst_night_mean_c",
+        "data_classification": "EXPERIMENTAL_SYNTHETIC",
+        "validation_status": "EXPERIMENTAL_SYNTHETIC",
+        "prediction": 23.702,
+        "units": "\u00b0C",
+        "uncertainty": {
+          "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+          "interval_90_lower": 22.768,
+          "interval_90_upper": 24.636,
+          "halfwidth": 0.934,
+          "is_real_world_calibrated": false
+        },
+        "reliability_checks": {
+          "unseen_location": false,
+          "out_of_distribution_features": []
+        },
+        "known_limitations": [
+          "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+        ]
+      }
+    }
+  },
+  "temperature_daily_by_city": {
+    "ahmedabad": {
+      "city_id": "ahmedabad",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 22.44,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.073160+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "ahmedabad",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 21.556,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.103,
+            "interval_90_upper": 24.009,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.123868+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "ahmedabad",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.967,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.933,
+            "interval_90_upper": 24.002,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.168721+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "ahmedabad",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.684,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.5,
+            "interval_90_upper": 23.867,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "bengaluru": {
+      "city_id": "bengaluru",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 24.51,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.194679+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bengaluru",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 24.034,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 21.581,
+            "interval_90_upper": 26.487,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.221243+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bengaluru",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 22.759,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.724,
+            "interval_90_upper": 25.794,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.244879+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bengaluru",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 23.027,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.843,
+            "interval_90_upper": 26.21,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "bhopal": {
+      "city_id": "bhopal",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2599,
+      "longitude": 77.4126,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 19.39,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.266710+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhopal",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.211,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.758,
+            "interval_90_upper": 22.664,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.288932+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhopal",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.095,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.06,
+            "interval_90_upper": 23.13,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.310048+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhopal",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 19.546,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 16.362,
+            "interval_90_upper": 22.729,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "bhubaneswar": {
+      "city_id": "bhubaneswar",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.2961,
+      "longitude": 85.8245,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 19.76,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.335928+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhubaneswar",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.225,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.772,
+            "interval_90_upper": 22.678,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.358972+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhubaneswar",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.788,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.753,
+            "interval_90_upper": 23.823,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.381107+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "bhubaneswar",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.566,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.383,
+            "interval_90_upper": 23.75,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "chandigarh": {
+      "city_id": "chandigarh",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "latitude": 30.7333,
+      "longitude": 76.7794,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 13.3,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.402733+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chandigarh",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 13.691,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 11.237,
+            "interval_90_upper": 16.144,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.427460+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chandigarh",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 14.296,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 11.261,
+            "interval_90_upper": 17.331,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.449088+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chandigarh",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 14.578,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 11.394,
+            "interval_90_upper": 17.762,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "chennai": {
+      "city_id": "chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 26.61,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.473185+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chennai",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 26.027,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 23.574,
+            "interval_90_upper": 28.481,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.493890+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chennai",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.639,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.604,
+            "interval_90_upper": 28.674,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.517627+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "chennai",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.241,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.058,
+            "interval_90_upper": 28.425,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "delhi": {
+      "city_id": "delhi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 12.38,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.538708+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "delhi",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 13.356,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 10.902,
+            "interval_90_upper": 15.809,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": [
+              {
+                "feature": "temp_roll_30d_c",
+                "value": 12.276,
+                "training_min": 12.3717,
+                "training_max": 37.1893
+              }
+            ]
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+            "1 input feature(s) fall outside the synthetic training distribution."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.559046+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "delhi",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 13.796,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 10.761,
+            "interval_90_upper": 16.831,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": [
+              {
+                "feature": "temp_roll_30d_c",
+                "value": 12.276,
+                "training_min": 12.3717,
+                "training_max": 37.1893
+              }
+            ]
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+            "1 input feature(s) fall outside the synthetic training distribution."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.579092+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "delhi",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 13.999,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 10.816,
+            "interval_90_upper": 17.183,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": [
+              {
+                "feature": "temp_roll_30d_c",
+                "value": 12.276,
+                "training_min": 12.3717,
+                "training_max": 37.1893
+              }
+            ]
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations.",
+            "1 input feature(s) fall outside the synthetic training distribution."
+          ]
+        }
+      }
+    },
+    "guwahati": {
+      "city_id": "guwahati",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.1445,
+      "longitude": 91.7362,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 19.7,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.601260+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "guwahati",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 19.489,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.036,
+            "interval_90_upper": 21.942,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.622024+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "guwahati",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 19.131,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 16.096,
+            "interval_90_upper": 22.166,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.642752+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "guwahati",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 18.698,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 15.515,
+            "interval_90_upper": 21.882,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "hyderabad": {
+      "city_id": "hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 23.42,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.662867+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "hyderabad",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 23.014,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 20.561,
+            "interval_90_upper": 25.467,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.684968+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "hyderabad",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 22.712,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.677,
+            "interval_90_upper": 25.747,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.707071+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "hyderabad",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 22.699,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.516,
+            "interval_90_upper": 25.883,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "indore": {
+      "city_id": "indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.7196,
+      "longitude": 75.8577,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 22.14,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.728177+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "indore",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 21.145,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 18.692,
+            "interval_90_upper": 23.598,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.750306+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "indore",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 19.886,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 16.852,
+            "interval_90_upper": 22.921,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.769733+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "indore",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.546,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.362,
+            "interval_90_upper": 23.729,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "jaipur": {
+      "city_id": "jaipur",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 19.13,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.791181+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "jaipur",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.067,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.613,
+            "interval_90_upper": 22.52,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.812270+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "jaipur",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.28,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.245,
+            "interval_90_upper": 23.315,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.831333+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "jaipur",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.065,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 16.881,
+            "interval_90_upper": 23.249,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "kochi": {
+      "city_id": "kochi",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.9312,
+      "longitude": 76.2673,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 23.29,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.852608+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kochi",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 24.52,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.067,
+            "interval_90_upper": 26.973,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.879029+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kochi",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.153,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.118,
+            "interval_90_upper": 28.188,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.902304+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kochi",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 26.558,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 23.375,
+            "interval_90_upper": 29.742,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "kolkata": {
+      "city_id": "kolkata",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 20.88,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.925355+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kolkata",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.662,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 18.209,
+            "interval_90_upper": 23.115,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.946015+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kolkata",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.36,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 17.325,
+            "interval_90_upper": 23.395,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.966050+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "kolkata",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 20.007,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 16.824,
+            "interval_90_upper": 23.191,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "lucknow": {
+      "city_id": "lucknow",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.8467,
+      "longitude": 80.9462,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 16.75,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:35.987237+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "lucknow",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 17.126,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 14.673,
+            "interval_90_upper": 19.58,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.009060+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "lucknow",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 17.042,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 14.007,
+            "interval_90_upper": 20.077,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.032261+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "lucknow",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 17.392,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 14.208,
+            "interval_90_upper": 20.575,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "mumbai": {
+      "city_id": "mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 25.65,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.052399+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "mumbai",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.722,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 23.269,
+            "interval_90_upper": 28.176,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.071265+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "mumbai",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.524,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.489,
+            "interval_90_upper": 28.559,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.091488+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "mumbai",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.319,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.135,
+            "interval_90_upper": 28.502,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "nagpur": {
+      "city_id": "nagpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.1458,
+      "longitude": 79.0882,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 24.19,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.112170+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "nagpur",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 23.859,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 21.406,
+            "interval_90_upper": 26.312,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.135006+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "nagpur",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 23.373,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 20.338,
+            "interval_90_upper": 26.407,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.154087+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "nagpur",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 22.979,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.796,
+            "interval_90_upper": 26.163,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "patna": {
+      "city_id": "patna",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.5941,
+      "longitude": 85.1376,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 14.44,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.176959+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "patna",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 15.241,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 12.788,
+            "interval_90_upper": 17.694,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.196170+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "patna",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 15.84,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 12.805,
+            "interval_90_upper": 18.875,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.219731+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "patna",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 16.802,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 13.619,
+            "interval_90_upper": 19.986,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "pune": {
+      "city_id": "pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.5204,
+      "longitude": 73.8567,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 22.19,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.242010+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "pune",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 21.817,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 19.364,
+            "interval_90_upper": 24.27,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.262064+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "pune",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 21.718,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 18.684,
+            "interval_90_upper": 24.753,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.282833+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "pune",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 21.336,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 18.152,
+            "interval_90_upper": 24.52,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "surat": {
+      "city_id": "surat",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.1702,
+      "longitude": 72.8311,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 26.93,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.303942+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "surat",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 26.669,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 24.216,
+            "interval_90_upper": 29.122,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.323368+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "surat",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 26.305,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 23.27,
+            "interval_90_upper": 29.34,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.345867+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "surat",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 26.154,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.97,
+            "interval_90_upper": 29.337,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    },
+    "thane": {
+      "city_id": "thane",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "latitude": 19.2183,
+      "longitude": 72.9781,
+      "origin_date": "2025-12-31",
+      "origin_air_temp_mean_c": 25.02,
+      "horizons": {
+        "1d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.367930+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "thane",
+          "model_id": "temp_forecast_1d_experimental_v1",
+          "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h1d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.306,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.853,
+            "interval_90_upper": 27.759,
+            "halfwidth": 2.453,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "3d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.408766+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "thane",
+          "model_id": "temp_forecast_3d_experimental_v1",
+          "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h3d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.264,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.229,
+            "interval_90_upper": 28.299,
+            "halfwidth": 3.035,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        },
+        "7d": {
+          "status": "EXPERIMENTAL_PREDICTION",
+          "prediction_timestamp": "2026-12-08T12:39:36.431532+00:00",
+          "input_timestamp": "2025-12-31",
+          "location": "thane",
+          "model_id": "temp_forecast_7d_experimental_v1",
+          "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+          "model_version": "1.0.0-experimental",
+          "target_variable": "target_temp_h7d",
+          "data_classification": "EXPERIMENTAL_SYNTHETIC",
+          "validation_status": "EXPERIMENTAL_SYNTHETIC",
+          "prediction": 25.586,
+          "units": "\u00b0C",
+          "uncertainty": {
+            "method": "Empirical 90% split-conformal interval from 2024 synthetic validation residuals",
+            "interval_90_lower": 22.402,
+            "interval_90_upper": 28.769,
+            "halfwidth": 3.184,
+            "is_real_world_calibrated": false
+          },
+          "reliability_checks": {
+            "unseen_location": false,
+            "out_of_distribution_features": []
+          },
+          "known_limitations": [
+            "Trained on SYNTHETIC development data (2021-2023); NOT validated on real-world observations."
+          ]
+        }
+      }
+    }
+  }
+}

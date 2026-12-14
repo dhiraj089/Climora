@@ -1,0 +1,1310 @@
+{
+  "generated_at": "2026-12-08T12:39:31.075340+00:00",
+  "data_classification": "EXPERIMENTAL_SYNTHETIC",
+  "temporal_resolution": "daily",
+  "hourly_data_fabricated": false,
+  "feature_metadata": {
+    "granularity": "daily",
+    "satellite_indices_included": false,
+    "feature_columns": [
+      "latitude",
+      "longitude",
+      "month",
+      "day_of_year",
+      "season_code",
+      "month_sin",
+      "month_cos",
+      "doy_sin",
+      "doy_cos",
+      "air_temp_mean_c",
+      "air_temp_min_c",
+      "air_temp_max_c",
+      "diurnal_temp_range_c",
+      "humidity_pct",
+      "rainfall_mm",
+      "wind_speed_kmh",
+      "cloud_cover_pct",
+      "solar_radiation_mj_m2_day",
+      "temp_lag_1d_c",
+      "temp_lag_2d_c",
+      "temp_lag_3d_c",
+      "temp_lag_7d_c",
+      "temp_lag_14d_c",
+      "temp_roll_3d_c",
+      "temp_roll_7d_c",
+      "temp_roll_14d_c",
+      "temp_roll_30d_c",
+      "temp_std_7d_c",
+      "temp_trend_3d_vs_14d_c",
+      "humidity_roll_7d_pct",
+      "rainfall_roll_7d_mm",
+      "solar_roll_7d_mj",
+      "cloud_roll_7d_pct",
+      "temp_anomaly_vs_train_clim_c"
+    ],
+    "target_columns": {
+      "1": "target_temp_h1d",
+      "3": "target_temp_h3d",
+      "7": "target_temp_h7d"
+    },
+    "target_date_columns": {
+      "1": "target_date_h1d",
+      "3": "target_date_h3d",
+      "7": "target_date_h7d"
+    },
+    "climatology_fit_period": "2021-01-01 to 2023-12-31 (training split only)"
+  },
+  "sarima_walk_forward_benchmark": {
+    "specification": "SARIMAX(1,0,1) with annual Fourier harmonic exogenous regressors (k=2)",
+    "benchmark_cities": [
+      "thane",
+      "delhi",
+      "jaipur"
+    ],
+    "by_city": {
+      "thane": {
+        "horizon_1d_validation_2024": {
+          "n_samples": 366,
+          "mae": 1.2762,
+          "rmse": 1.6241,
+          "r2": 0.5335,
+          "mean_bias": -0.02,
+          "residuals": {
+            "std": 1.624,
+            "p05": -2.5415,
+            "p25": -1.1318,
+            "median": -0.078,
+            "p75": 1.0273,
+            "p95": 2.5696,
+            "abs_p90": 2.5551,
+            "max_abs": 6.1033
+          }
+        },
+        "horizon_1d_test_2025": {
+          "n_samples": 365,
+          "mae": 1.2063,
+          "rmse": 1.5869,
+          "r2": 0.6105,
+          "mean_bias": -0.0125,
+          "residuals": {
+            "std": 1.5869,
+            "p05": -2.6526,
+            "p25": -0.8645,
+            "median": -0.007,
+            "p75": 0.9432,
+            "p95": 2.391,
+            "abs_p90": 2.5188,
+            "max_abs": 5.9557
+          }
+        }
+      },
+      "delhi": {
+        "horizon_1d_validation_2024": {
+          "n_samples": 366,
+          "mae": 1.234,
+          "rmse": 1.6955,
+          "r2": 0.9402,
+          "mean_bias": -0.0425,
+          "residuals": {
+            "std": 1.6949,
+            "p05": -2.7499,
+            "p25": -0.9791,
+            "median": 0.0167,
+            "p75": 0.9626,
+            "p95": 2.3228,
+            "abs_p90": 2.5445,
+            "max_abs": 9.2365
+          }
+        },
+        "horizon_1d_test_2025": {
+          "n_samples": 365,
+          "mae": 1.2281,
+          "rmse": 1.6042,
+          "r2": 0.9444,
+          "mean_bias": -0.0323,
+          "residuals": {
+            "std": 1.6038,
+            "p05": -2.3963,
+            "p25": -0.9814,
+            "median": -0.095,
+            "p75": 0.9793,
+            "p95": 2.407,
+            "abs_p90": 2.4061,
+            "max_abs": 7.916
+          }
+        }
+      },
+      "jaipur": {
+        "horizon_1d_validation_2024": {
+          "n_samples": 366,
+          "mae": 1.2271,
+          "rmse": 1.5769,
+          "r2": 0.9091,
+          "mean_bias": -0.0292,
+          "residuals": {
+            "std": 1.5766,
+            "p05": -2.7165,
+            "p25": -0.9503,
+            "median": 0.0841,
+            "p75": 1.0343,
+            "p95": 2.3835,
+            "abs_p90": 2.5686,
+            "max_abs": 6.43
+          }
+        },
+        "horizon_1d_test_2025": {
+          "n_samples": 365,
+          "mae": 1.1833,
+          "rmse": 1.5411,
+          "r2": 0.9055,
+          "mean_bias": -0.0245,
+          "residuals": {
+            "std": 1.5409,
+            "p05": -2.296,
+            "p25": -0.9808,
+            "median": -0.0853,
+            "p75": 0.9958,
+            "p95": 2.4437,
+            "abs_p90": 2.3814,
+            "max_abs": 7.423
+          }
+        }
+      }
+    },
+    "summary_1d_validation_2024": {
+      "mean_mae": 1.2458,
+      "mean_rmse": 1.6322,
+      "mean_r2": 0.7943
+    },
+    "summary_1d_test_2025": {
+      "mean_mae": 1.2059,
+      "mean_rmse": 1.5774,
+      "mean_r2": 0.8201
+    }
+  },
+  "horizons": {
+    "horizon_1d": {
+      "model_id": "temp_forecast_1d_experimental_v1",
+      "model_name": "Experimental 1-Day Daily Air Temperature Forecaster",
+      "horizon_days": 1,
+      "target_variable": "target_temp_h1d",
+      "data_classification": "EXPERIMENTAL_SYNTHETIC",
+      "validation_status": "EXPERIMENTAL_SYNTHETIC",
+      "artifact_path": "pipeline/models/temp_forecast_1d_experimental.joblib",
+      "selected_algorithm": "xgboost",
+      "split_counts": {
+        "train_2021_2023": 21300,
+        "validation_2024": 7320,
+        "test_2025": 7300
+      },
+      "leakage_check": {
+        "passed": true,
+        "train_max_date": "2023-12-31",
+        "val_min_date": "2024-01-01",
+        "val_max_date": "2024-12-31",
+        "test_min_date": "2025-01-01",
+        "target_excluded_from_features": true
+      },
+      "empirical_interval_90_halfwidth_c": 2.4532,
+      "candidate_comparison": {
+        "persistence_baseline": {
+          "algorithm": "Persistence (Today's Mean Air Temperature)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.2969,
+            "rmse": 1.6662,
+            "r2": 0.884,
+            "mean_bias": 0.0008,
+            "residuals": {
+              "std": 1.6662,
+              "p05": -2.69,
+              "p25": -1.07,
+              "median": 0.01,
+              "p75": 1.08,
+              "p95": 2.63,
+              "abs_p90": 2.65,
+              "max_abs": 10.66
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.3015,
+            "rmse": 1.6899,
+            "r2": 0.8812,
+            "mean_bias": 0.0004,
+            "residuals": {
+              "std": 1.6899,
+              "p05": -2.66,
+              "p25": -1.06,
+              "median": -0.02,
+              "p75": 1.05,
+              "p95": 2.7005,
+              "abs_p90": 2.69,
+              "max_abs": 8.82
+            }
+          }
+        },
+        "seasonal_average_baseline": {
+          "algorithm": "City-Month Seasonal Mean (Train 2021-2023)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5721,
+            "rmse": 1.9844,
+            "r2": 0.8355,
+            "mean_bias": 0.1491,
+            "residuals": {
+              "std": 1.9788,
+              "p05": -3.0927,
+              "p25": -1.1613,
+              "median": 0.124,
+              "p75": 1.4691,
+              "p95": 3.4559,
+              "abs_p90": 3.2958,
+              "max_abs": 8.0323
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.63,
+            "rmse": 2.0344,
+            "r2": 0.8278,
+            "mean_bias": 0.041,
+            "residuals": {
+              "std": 2.034,
+              "p05": -3.2686,
+              "p25": -1.3739,
+              "median": 0.0191,
+              "p75": 1.4275,
+              "p95": 3.4451,
+              "abs_p90": 3.3497,
+              "max_abs": 7.7739
+            }
+          }
+        },
+        "random_forest": {
+          "algorithm": "RandomForestRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.1923,
+            "rmse": 1.5256,
+            "r2": 0.9028,
+            "mean_bias": 0.0426,
+            "residuals": {
+              "std": 1.525,
+              "p05": -2.4097,
+              "p25": -0.9383,
+              "median": 0.0275,
+              "p75": 1.009,
+              "p95": 2.519,
+              "abs_p90": 2.4605,
+              "max_abs": 9.6756
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.2055,
+            "rmse": 1.5491,
+            "r2": 0.9002,
+            "mean_bias": 0.0194,
+            "residuals": {
+              "std": 1.549,
+              "p05": -2.4205,
+              "p25": -0.9915,
+              "median": 0.0039,
+              "p75": 1.0361,
+              "p95": 2.4788,
+              "abs_p90": 2.4541,
+              "max_abs": 8.1046
+            }
+          }
+        },
+        "xgboost": {
+          "algorithm": "XGBRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.1756,
+            "rmse": 1.4992,
+            "r2": 0.9061,
+            "mean_bias": 0.0335,
+            "residuals": {
+              "std": 1.4988,
+              "p05": -2.4239,
+              "p25": -0.9395,
+              "median": 0.0381,
+              "p75": 0.9841,
+              "p95": 2.4855,
+              "abs_p90": 2.4527,
+              "max_abs": 8.0978
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.1678,
+            "rmse": 1.4841,
+            "r2": 0.9084,
+            "mean_bias": 0.0194,
+            "residuals": {
+              "std": 1.484,
+              "p05": -2.3405,
+              "p25": -0.9651,
+              "median": -0.0081,
+              "p75": 1.0082,
+              "p95": 2.421,
+              "abs_p90": 2.3872,
+              "max_abs": 6.7519
+            }
+          }
+        }
+      },
+      "geographical_holdout_experiment": {
+        "held_out_cities": [
+          "jaipur",
+          "kochi",
+          "guwahati",
+          "chandigarh"
+        ],
+        "train_rows": 17040,
+        "eval_rows": 2924,
+        "overall": {
+          "n_samples": 2924,
+          "mae": 1.187,
+          "rmse": 1.5159,
+          "r2": 0.9161,
+          "mean_bias": 0.0772,
+          "residuals": {
+            "std": 1.514,
+            "p05": -2.3787,
+            "p25": -0.9152,
+            "median": 0.0538,
+            "p75": 1.037,
+            "p95": 2.5584,
+            "abs_p90": 2.4746,
+            "max_abs": 6.7866
+          }
+        }
+      },
+      "test_breakdown_by_city": {
+        "ahmedabad": {
+          "n_samples": 365,
+          "mae": 1.1254,
+          "rmse": 1.458,
+          "r2": 0.9177,
+          "mean_bias": -0.2428
+        },
+        "bengaluru": {
+          "n_samples": 365,
+          "mae": 1.1706,
+          "rmse": 1.5237,
+          "r2": 0.6989,
+          "mean_bias": -0.0034
+        },
+        "bhopal": {
+          "n_samples": 365,
+          "mae": 1.1186,
+          "rmse": 1.3985,
+          "r2": 0.8988,
+          "mean_bias": 0.2262
+        },
+        "bhubaneswar": {
+          "n_samples": 365,
+          "mae": 1.2481,
+          "rmse": 1.5429,
+          "r2": 0.8683,
+          "mean_bias": 0.2845
+        },
+        "chandigarh": {
+          "n_samples": 365,
+          "mae": 1.2406,
+          "rmse": 1.5664,
+          "r2": 0.941,
+          "mean_bias": 0.2093
+        },
+        "chennai": {
+          "n_samples": 365,
+          "mae": 1.1717,
+          "rmse": 1.4861,
+          "r2": 0.7704,
+          "mean_bias": -0.2329
+        },
+        "delhi": {
+          "n_samples": 365,
+          "mae": 1.2075,
+          "rmse": 1.5717,
+          "r2": 0.9466,
+          "mean_bias": 0.6293
+        },
+        "guwahati": {
+          "n_samples": 365,
+          "mae": 1.186,
+          "rmse": 1.5019,
+          "r2": 0.8507,
+          "mean_bias": -0.0498
+        },
+        "hyderabad": {
+          "n_samples": 365,
+          "mae": 1.2088,
+          "rmse": 1.5318,
+          "r2": 0.8488,
+          "mean_bias": -0.0762
+        },
+        "indore": {
+          "n_samples": 365,
+          "mae": 1.2055,
+          "rmse": 1.515,
+          "r2": 0.8843,
+          "mean_bias": -0.0501
+        },
+        "jaipur": {
+          "n_samples": 365,
+          "mae": 1.0549,
+          "rmse": 1.3368,
+          "r2": 0.9289,
+          "mean_bias": 0.0913
+        },
+        "kochi": {
+          "n_samples": 365,
+          "mae": 1.1876,
+          "rmse": 1.5125,
+          "r2": 0.6,
+          "mean_bias": -0.0907
+        },
+        "kolkata": {
+          "n_samples": 365,
+          "mae": 1.2184,
+          "rmse": 1.5388,
+          "r2": 0.8779,
+          "mean_bias": -0.0103
+        },
+        "lucknow": {
+          "n_samples": 365,
+          "mae": 1.1336,
+          "rmse": 1.4497,
+          "r2": 0.9565,
+          "mean_bias": 0.0724
+        },
+        "mumbai": {
+          "n_samples": 365,
+          "mae": 1.1527,
+          "rmse": 1.4343,
+          "r2": 0.6478,
+          "mean_bias": -0.0177
+        },
+        "nagpur": {
+          "n_samples": 365,
+          "mae": 1.1367,
+          "rmse": 1.4201,
+          "r2": 0.8642,
+          "mean_bias": 0.0977
+        },
+        "patna": {
+          "n_samples": 365,
+          "mae": 1.2063,
+          "rmse": 1.5163,
+          "r2": 0.9566,
+          "mean_bias": -0.0219
+        },
+        "pune": {
+          "n_samples": 365,
+          "mae": 1.1474,
+          "rmse": 1.4959,
+          "r2": 0.891,
+          "mean_bias": -0.1618
+        },
+        "surat": {
+          "n_samples": 365,
+          "mae": 1.0862,
+          "rmse": 1.3787,
+          "r2": 0.7192,
+          "mean_bias": -0.0992
+        },
+        "thane": {
+          "n_samples": 365,
+          "mae": 1.1487,
+          "rmse": 1.4776,
+          "r2": 0.6623,
+          "mean_bias": -0.1667
+        }
+      },
+      "test_breakdown_by_season": {
+        "post_monsoon": {
+          "n_samples": 1220,
+          "mae": 1.1937,
+          "rmse": 1.5218,
+          "r2": 0.7904,
+          "mean_bias": 0.0203
+        },
+        "pre_monsoon_summer": {
+          "n_samples": 1840,
+          "mae": 1.1295,
+          "rmse": 1.4478,
+          "r2": 0.8441,
+          "mean_bias": -0.0169
+        },
+        "southwest_monsoon": {
+          "n_samples": 2440,
+          "mae": 1.2051,
+          "rmse": 1.53,
+          "r2": 0.7638,
+          "mean_bias": 0.0466
+        },
+        "winter": {
+          "n_samples": 1800,
+          "mae": 1.1387,
+          "rmse": 1.4309,
+          "r2": 0.8953,
+          "mean_bias": 0.0189
+        }
+      },
+      "disclaimer": "EXPERIMENTAL_SYNTHETIC_MODEL (1-day daily horizon): Trained on synthetic daily records (2021-2023). NOT a validated 48-hour hourly forecast model. Use Phase 3 Open-Meteo NWP API (/api/environment/forecast) for authentic user-facing 48-hour forecasts."
+    },
+    "horizon_3d": {
+      "model_id": "temp_forecast_3d_experimental_v1",
+      "model_name": "Experimental 3-Day Daily Air Temperature Forecaster",
+      "horizon_days": 3,
+      "target_variable": "target_temp_h3d",
+      "data_classification": "EXPERIMENTAL_SYNTHETIC",
+      "validation_status": "EXPERIMENTAL_SYNTHETIC",
+      "artifact_path": "pipeline/models/temp_forecast_3d_experimental.joblib",
+      "selected_algorithm": "xgboost",
+      "split_counts": {
+        "train_2021_2023": 21260,
+        "validation_2024": 7320,
+        "test_2025": 7300
+      },
+      "leakage_check": {
+        "passed": true,
+        "train_max_date": "2023-12-31",
+        "val_min_date": "2024-01-01",
+        "val_max_date": "2024-12-31",
+        "test_min_date": "2025-01-01",
+        "target_excluded_from_features": true
+      },
+      "empirical_interval_90_halfwidth_c": 3.0349,
+      "candidate_comparison": {
+        "persistence_baseline": {
+          "algorithm": "Persistence (Today's Mean Air Temperature)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.8363,
+            "rmse": 2.3327,
+            "r2": 0.7727,
+            "mean_bias": 0.0002,
+            "residuals": {
+              "std": 2.3327,
+              "p05": -3.83,
+              "p25": -1.53,
+              "median": -0.03,
+              "p75": 1.53,
+              "p95": 3.78,
+              "abs_p90": 3.811,
+              "max_abs": 12.54
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.8394,
+            "rmse": 2.372,
+            "r2": 0.766,
+            "mean_bias": -0.0003,
+            "residuals": {
+              "std": 2.372,
+              "p05": -3.82,
+              "p25": -1.4825,
+              "median": 0.04,
+              "p75": 1.47,
+              "p95": 3.86,
+              "abs_p90": 3.83,
+              "max_abs": 13.26
+            }
+          }
+        },
+        "seasonal_average_baseline": {
+          "algorithm": "City-Month Seasonal Mean (Train 2021-2023)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5725,
+            "rmse": 1.9849,
+            "r2": 0.8354,
+            "mean_bias": 0.1488,
+            "residuals": {
+              "std": 1.9793,
+              "p05": -3.0927,
+              "p25": -1.1614,
+              "median": 0.1234,
+              "p75": 1.4691,
+              "p95": 3.4559,
+              "abs_p90": 3.2958,
+              "max_abs": 8.0323
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.6305,
+            "rmse": 2.0349,
+            "r2": 0.8278,
+            "mean_bias": 0.0406,
+            "residuals": {
+              "std": 2.0345,
+              "p05": -3.2697,
+              "p25": -1.3728,
+              "median": 0.0191,
+              "p75": 1.4287,
+              "p95": 3.455,
+              "abs_p90": 3.3433,
+              "max_abs": 7.7739
+            }
+          }
+        },
+        "random_forest": {
+          "algorithm": "RandomForestRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5039,
+            "rmse": 1.8945,
+            "r2": 0.8501,
+            "mean_bias": 0.0601,
+            "residuals": {
+              "std": 1.8935,
+              "p05": -2.9655,
+              "p25": -1.2131,
+              "median": 0.0693,
+              "p75": 1.2998,
+              "p95": 3.1675,
+              "abs_p90": 3.0698,
+              "max_abs": 8.322
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.5282,
+            "rmse": 1.9314,
+            "r2": 0.8448,
+            "mean_bias": -0.0086,
+            "residuals": {
+              "std": 1.9314,
+              "p05": -3.0897,
+              "p25": -1.2901,
+              "median": -0.0426,
+              "p75": 1.2739,
+              "p95": 3.1811,
+              "abs_p90": 3.1478,
+              "max_abs": 7.4108
+            }
+          }
+        },
+        "xgboost": {
+          "algorithm": "XGBRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.4629,
+            "rmse": 1.8455,
+            "r2": 0.8577,
+            "mean_bias": 0.0739,
+            "residuals": {
+              "std": 1.844,
+              "p05": -2.9466,
+              "p25": -1.1817,
+              "median": 0.0735,
+              "p75": 1.2794,
+              "p95": 3.1008,
+              "abs_p90": 3.0333,
+              "max_abs": 8.5595
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.4853,
+            "rmse": 1.8669,
+            "r2": 0.855,
+            "mean_bias": 0.0163,
+            "residuals": {
+              "std": 1.8668,
+              "p05": -3.0096,
+              "p25": -1.2401,
+              "median": -0.0076,
+              "p75": 1.2422,
+              "p95": 3.0888,
+              "abs_p90": 3.0519,
+              "max_abs": 7.2023
+            }
+          }
+        }
+      },
+      "geographical_holdout_experiment": {
+        "held_out_cities": [
+          "jaipur",
+          "kochi",
+          "guwahati",
+          "chandigarh"
+        ],
+        "train_rows": 17008,
+        "eval_rows": 2924,
+        "overall": {
+          "n_samples": 2924,
+          "mae": 1.4996,
+          "rmse": 1.8954,
+          "r2": 0.8689,
+          "mean_bias": 0.0148,
+          "residuals": {
+            "std": 1.8954,
+            "p05": -2.9868,
+            "p25": -1.2792,
+            "median": -0.0238,
+            "p75": 1.2339,
+            "p95": 3.2024,
+            "abs_p90": 3.1156,
+            "max_abs": 8.0925
+          }
+        }
+      },
+      "test_breakdown_by_city": {
+        "ahmedabad": {
+          "n_samples": 365,
+          "mae": 1.4454,
+          "rmse": 1.8385,
+          "r2": 0.8692,
+          "mean_bias": -0.4341
+        },
+        "bengaluru": {
+          "n_samples": 365,
+          "mae": 1.5695,
+          "rmse": 1.9791,
+          "r2": 0.492,
+          "mean_bias": -0.0142
+        },
+        "bhopal": {
+          "n_samples": 365,
+          "mae": 1.3707,
+          "rmse": 1.7436,
+          "r2": 0.8427,
+          "mean_bias": 0.3662
+        },
+        "bhubaneswar": {
+          "n_samples": 365,
+          "mae": 1.6115,
+          "rmse": 1.9596,
+          "r2": 0.7876,
+          "mean_bias": 0.494
+        },
+        "chandigarh": {
+          "n_samples": 365,
+          "mae": 1.6064,
+          "rmse": 2.027,
+          "r2": 0.9012,
+          "mean_bias": 0.3602
+        },
+        "chennai": {
+          "n_samples": 365,
+          "mae": 1.4552,
+          "rmse": 1.8494,
+          "r2": 0.6443,
+          "mean_bias": -0.4084
+        },
+        "delhi": {
+          "n_samples": 365,
+          "mae": 1.6247,
+          "rmse": 2.0845,
+          "r2": 0.9061,
+          "mean_bias": 1.0375
+        },
+        "guwahati": {
+          "n_samples": 365,
+          "mae": 1.4414,
+          "rmse": 1.7976,
+          "r2": 0.7861,
+          "mean_bias": -0.126
+        },
+        "hyderabad": {
+          "n_samples": 365,
+          "mae": 1.6301,
+          "rmse": 2.0317,
+          "r2": 0.7341,
+          "mean_bias": -0.1217
+        },
+        "indore": {
+          "n_samples": 365,
+          "mae": 1.5551,
+          "rmse": 1.8993,
+          "r2": 0.8182,
+          "mean_bias": -0.0933
+        },
+        "jaipur": {
+          "n_samples": 365,
+          "mae": 1.3405,
+          "rmse": 1.6486,
+          "r2": 0.8919,
+          "mean_bias": 0.1016
+        },
+        "kochi": {
+          "n_samples": 365,
+          "mae": 1.4396,
+          "rmse": 1.8432,
+          "r2": 0.406,
+          "mean_bias": -0.224
+        },
+        "kolkata": {
+          "n_samples": 365,
+          "mae": 1.4731,
+          "rmse": 1.89,
+          "r2": 0.8158,
+          "mean_bias": -0.0165
+        },
+        "lucknow": {
+          "n_samples": 365,
+          "mae": 1.4702,
+          "rmse": 1.8577,
+          "r2": 0.9286,
+          "mean_bias": 0.107
+        },
+        "mumbai": {
+          "n_samples": 365,
+          "mae": 1.3468,
+          "rmse": 1.6561,
+          "r2": 0.5305,
+          "mean_bias": -0.0246
+        },
+        "nagpur": {
+          "n_samples": 365,
+          "mae": 1.4454,
+          "rmse": 1.8024,
+          "r2": 0.7812,
+          "mean_bias": 0.1436
+        },
+        "patna": {
+          "n_samples": 365,
+          "mae": 1.6197,
+          "rmse": 1.97,
+          "r2": 0.9267,
+          "mean_bias": -0.0758
+        },
+        "pune": {
+          "n_samples": 365,
+          "mae": 1.4573,
+          "rmse": 1.8365,
+          "r2": 0.8358,
+          "mean_bias": -0.3056
+        },
+        "surat": {
+          "n_samples": 365,
+          "mae": 1.3149,
+          "rmse": 1.6517,
+          "r2": 0.597,
+          "mean_bias": -0.1586
+        },
+        "thane": {
+          "n_samples": 365,
+          "mae": 1.488,
+          "rmse": 1.8904,
+          "r2": 0.4473,
+          "mean_bias": -0.2811
+        }
+      },
+      "test_breakdown_by_season": {
+        "post_monsoon": {
+          "n_samples": 1220,
+          "mae": 1.4905,
+          "rmse": 1.8773,
+          "r2": 0.7098,
+          "mean_bias": 0.0408
+        },
+        "pre_monsoon_summer": {
+          "n_samples": 1840,
+          "mae": 1.4611,
+          "rmse": 1.8412,
+          "r2": 0.7421,
+          "mean_bias": -0.0462
+        },
+        "southwest_monsoon": {
+          "n_samples": 2440,
+          "mae": 1.5104,
+          "rmse": 1.9045,
+          "r2": 0.6294,
+          "mean_bias": 0.0521
+        },
+        "winter": {
+          "n_samples": 1800,
+          "mae": 1.4723,
+          "rmse": 1.834,
+          "r2": 0.8305,
+          "mean_bias": 0.0151
+        }
+      },
+      "disclaimer": "EXPERIMENTAL_SYNTHETIC_MODEL (3-day daily horizon): Trained on synthetic daily records (2021-2023). NOT a validated 48-hour hourly forecast model. Use Phase 3 Open-Meteo NWP API (/api/environment/forecast) for authentic user-facing 48-hour forecasts."
+    },
+    "horizon_7d": {
+      "model_id": "temp_forecast_7d_experimental_v1",
+      "model_name": "Experimental 7-Day Daily Air Temperature Forecaster",
+      "horizon_days": 7,
+      "target_variable": "target_temp_h7d",
+      "data_classification": "EXPERIMENTAL_SYNTHETIC",
+      "validation_status": "EXPERIMENTAL_SYNTHETIC",
+      "artifact_path": "pipeline/models/temp_forecast_7d_experimental.joblib",
+      "selected_algorithm": "xgboost",
+      "split_counts": {
+        "train_2021_2023": 21180,
+        "validation_2024": 7320,
+        "test_2025": 7300
+      },
+      "leakage_check": {
+        "passed": true,
+        "train_max_date": "2023-12-31",
+        "val_min_date": "2024-01-01",
+        "val_max_date": "2024-12-31",
+        "test_min_date": "2025-01-01",
+        "target_excluded_from_features": true
+      },
+      "empirical_interval_90_halfwidth_c": 3.1836,
+      "candidate_comparison": {
+        "persistence_baseline": {
+          "algorithm": "Persistence (Today's Mean Air Temperature)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 2.1333,
+            "rmse": 2.7343,
+            "r2": 0.6877,
+            "mean_bias": 0.0005,
+            "residuals": {
+              "std": 2.7343,
+              "p05": -4.45,
+              "p25": -1.7325,
+              "median": 0.04,
+              "p75": 1.7325,
+              "p95": 4.4805,
+              "abs_p90": 4.47,
+              "max_abs": 12.24
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 2.1848,
+            "rmse": 2.8105,
+            "r2": 0.6714,
+            "mean_bias": -0.0067,
+            "residuals": {
+              "std": 2.8105,
+              "p05": -4.56,
+              "p25": -1.77,
+              "median": -0.01,
+              "p75": 1.8,
+              "p95": 4.52,
+              "abs_p90": 4.55,
+              "max_abs": 12.32
+            }
+          }
+        },
+        "seasonal_average_baseline": {
+          "algorithm": "City-Month Seasonal Mean (Train 2021-2023)",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5729,
+            "rmse": 1.9855,
+            "r2": 0.8353,
+            "mean_bias": 0.1483,
+            "residuals": {
+              "std": 1.9799,
+              "p05": -3.0941,
+              "p25": -1.1619,
+              "median": 0.1226,
+              "p75": 1.4681,
+              "p95": 3.4632,
+              "abs_p90": 3.2904,
+              "max_abs": 8.0323
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.6301,
+            "rmse": 2.0342,
+            "r2": 0.8279,
+            "mean_bias": 0.0402,
+            "residuals": {
+              "std": 2.0338,
+              "p05": -3.2673,
+              "p25": -1.3719,
+              "median": 0.0191,
+              "p75": 1.4296,
+              "p95": 3.4444,
+              "abs_p90": 3.3366,
+              "max_abs": 7.7739
+            }
+          }
+        },
+        "random_forest": {
+          "algorithm": "RandomForestRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5659,
+            "rmse": 1.9739,
+            "r2": 0.8373,
+            "mean_bias": 0.0679,
+            "residuals": {
+              "std": 1.9727,
+              "p05": -3.2083,
+              "p25": -1.2258,
+              "median": 0.0789,
+              "p75": 1.3693,
+              "p95": 3.3182,
+              "abs_p90": 3.2632,
+              "max_abs": 8.9961
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.6118,
+            "rmse": 2.0329,
+            "r2": 0.8281,
+            "mean_bias": -0.0307,
+            "residuals": {
+              "std": 2.0327,
+              "p05": -3.3887,
+              "p25": -1.3869,
+              "median": -0.0637,
+              "p75": 1.3196,
+              "p95": 3.3214,
+              "abs_p90": 3.3677,
+              "max_abs": 7.898
+            }
+          }
+        },
+        "xgboost": {
+          "algorithm": "XGBRegressor",
+          "validation": {
+            "n_samples": 7320,
+            "mae": 1.5425,
+            "rmse": 1.9416,
+            "r2": 0.8425,
+            "mean_bias": 0.0825,
+            "residuals": {
+              "std": 1.9398,
+              "p05": -3.0652,
+              "p25": -1.2146,
+              "median": 0.0845,
+              "p75": 1.3509,
+              "p95": 3.2561,
+              "abs_p90": 3.1829,
+              "max_abs": 9.1534
+            }
+          },
+          "test": {
+            "n_samples": 7300,
+            "mae": 1.5682,
+            "rmse": 1.97,
+            "r2": 0.8386,
+            "mean_bias": 0.0003,
+            "residuals": {
+              "std": 1.97,
+              "p05": -3.1874,
+              "p25": -1.3386,
+              "median": -0.0434,
+              "p75": 1.3209,
+              "p95": 3.2559,
+              "abs_p90": 3.2375,
+              "max_abs": 7.3867
+            }
+          }
+        }
+      },
+      "geographical_holdout_experiment": {
+        "held_out_cities": [
+          "jaipur",
+          "kochi",
+          "guwahati",
+          "chandigarh"
+        ],
+        "train_rows": 16944,
+        "eval_rows": 2924,
+        "overall": {
+          "n_samples": 2924,
+          "mae": 1.6663,
+          "rmse": 2.1059,
+          "r2": 0.8381,
+          "mean_bias": -0.2077,
+          "residuals": {
+            "std": 2.0957,
+            "p05": -3.6731,
+            "p25": -1.561,
+            "median": -0.2637,
+            "p75": 1.1722,
+            "p95": 3.2969,
+            "abs_p90": 3.5061,
+            "max_abs": 10.0103
+          }
+        }
+      },
+      "test_breakdown_by_city": {
+        "ahmedabad": {
+          "n_samples": 365,
+          "mae": 1.4966,
+          "rmse": 1.8942,
+          "r2": 0.8612,
+          "mean_bias": -0.5425
+        },
+        "bengaluru": {
+          "n_samples": 365,
+          "mae": 1.628,
+          "rmse": 2.0249,
+          "r2": 0.4683,
+          "mean_bias": -0.098
+        },
+        "bhopal": {
+          "n_samples": 365,
+          "mae": 1.5337,
+          "rmse": 1.9265,
+          "r2": 0.808,
+          "mean_bias": 0.4516
+        },
+        "bhubaneswar": {
+          "n_samples": 365,
+          "mae": 1.7236,
+          "rmse": 2.0925,
+          "r2": 0.7578,
+          "mean_bias": 0.4999
+        },
+        "chandigarh": {
+          "n_samples": 365,
+          "mae": 1.664,
+          "rmse": 2.1202,
+          "r2": 0.8919,
+          "mean_bias": 0.4532
+        },
+        "chennai": {
+          "n_samples": 365,
+          "mae": 1.6035,
+          "rmse": 2.0279,
+          "r2": 0.5724,
+          "mean_bias": -0.4863
+        },
+        "delhi": {
+          "n_samples": 365,
+          "mae": 1.692,
+          "rmse": 2.1551,
+          "r2": 0.8996,
+          "mean_bias": 1.047
+        },
+        "guwahati": {
+          "n_samples": 365,
+          "mae": 1.5061,
+          "rmse": 1.8903,
+          "r2": 0.7635,
+          "mean_bias": -0.111
+        },
+        "hyderabad": {
+          "n_samples": 365,
+          "mae": 1.7217,
+          "rmse": 2.1532,
+          "r2": 0.7013,
+          "mean_bias": -0.0974
+        },
+        "indore": {
+          "n_samples": 365,
+          "mae": 1.644,
+          "rmse": 1.9997,
+          "r2": 0.7984,
+          "mean_bias": -0.1085
+        },
+        "jaipur": {
+          "n_samples": 365,
+          "mae": 1.4224,
+          "rmse": 1.7351,
+          "r2": 0.8803,
+          "mean_bias": 0.1265
+        },
+        "kochi": {
+          "n_samples": 365,
+          "mae": 1.5224,
+          "rmse": 1.9697,
+          "r2": 0.3217,
+          "mean_bias": -0.2836
+        },
+        "kolkata": {
+          "n_samples": 365,
+          "mae": 1.5326,
+          "rmse": 1.9718,
+          "r2": 0.7995,
+          "mean_bias": -0.0098
+        },
+        "lucknow": {
+          "n_samples": 365,
+          "mae": 1.6072,
+          "rmse": 2.0506,
+          "r2": 0.913,
+          "mean_bias": 0.1989
+        },
+        "mumbai": {
+          "n_samples": 365,
+          "mae": 1.3794,
+          "rmse": 1.7114,
+          "r2": 0.4986,
+          "mean_bias": -0.0853
+        },
+        "nagpur": {
+          "n_samples": 365,
+          "mae": 1.5169,
+          "rmse": 1.9,
+          "r2": 0.7569,
+          "mean_bias": 0.0856
+        },
+        "patna": {
+          "n_samples": 365,
+          "mae": 1.7178,
+          "rmse": 2.0628,
+          "r2": 0.9196,
+          "mean_bias": -0.075
+        },
+        "pune": {
+          "n_samples": 365,
+          "mae": 1.5609,
+          "rmse": 1.9737,
+          "r2": 0.8103,
+          "mean_bias": -0.4135
+        },
+        "surat": {
+          "n_samples": 365,
+          "mae": 1.3589,
+          "rmse": 1.6862,
+          "r2": 0.58,
+          "mean_bias": -0.1813
+        },
+        "thane": {
+          "n_samples": 365,
+          "mae": 1.5331,
+          "rmse": 1.965,
+          "r2": 0.4028,
+          "mean_bias": -0.3645
+        }
+      },
+      "test_breakdown_by_season": {
+        "post_monsoon": {
+          "n_samples": 1220,
+          "mae": 1.5786,
+          "rmse": 1.98,
+          "r2": 0.7187,
+          "mean_bias": 0.064
+        },
+        "pre_monsoon_summer": {
+          "n_samples": 1840,
+          "mae": 1.555,
+          "rmse": 1.9581,
+          "r2": 0.6942,
+          "mean_bias": -0.0598
+        },
+        "southwest_monsoon": {
+          "n_samples": 2440,
+          "mae": 1.5938,
+          "rmse": 2.0157,
+          "r2": 0.581,
+          "mean_bias": 0.0348
+        },
+        "winter": {
+          "n_samples": 1800,
+          "mae": 1.5401,
+          "rmse": 1.9117,
+          "r2": 0.8223,
+          "mean_bias": -0.0283
+        }
+      },
+      "disclaimer": "EXPERIMENTAL_SYNTHETIC_MODEL (7-day daily horizon): Trained on synthetic daily records (2021-2023). NOT a validated 48-hour hourly forecast model. Use Phase 3 Open-Meteo NWP API (/api/environment/forecast) for authentic user-facing 48-hour forecasts."
+    }
+  },
+  "production_forecast_note": "Authentic user-facing 48-hour hourly weather forecasts remain exclusively powered by the Phase 3 Open-Meteo NWP service (/api/environment/forecast)."
+}

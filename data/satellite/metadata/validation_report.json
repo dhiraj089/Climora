@@ -1,0 +1,105 @@
+{
+  "schema_version": "phase4-satellite-validation-v1",
+  "validated_at": "2026-12-08T12:14:37.315374+00:00",
+  "source_file": "Weather Data/Weather Data.csv",
+  "original_file_modified": false,
+  "overall_status": "PASSED",
+  "record_count": 1200,
+  "city_count": 20,
+  "expected_city_count": 20,
+  "missing_cities": [],
+  "months_per_city": {
+    "ahmedabad": 60,
+    "bengaluru": 60,
+    "bhopal": 60,
+    "bhubaneswar": 60,
+    "chandigarh": 60,
+    "chennai": 60,
+    "delhi": 60,
+    "guwahati": 60,
+    "hyderabad": 60,
+    "indore": 60,
+    "jaipur": 60,
+    "kochi": 60,
+    "kolkata": 60,
+    "lucknow": 60,
+    "mumbai": 60,
+    "nagpur": 60,
+    "patna": 60,
+    "pune": 60,
+    "surat": 60,
+    "thane": 60
+  },
+  "date_range": {
+    "min_month_start": "2021-01-01",
+    "max_month_start": "2025-12-01"
+  },
+  "classifications_found": [
+    "SYNTHETIC"
+  ],
+  "sources_found": [
+    "HeatShield synthetic generator v1"
+  ],
+  "temperature_units": "degC (verified plausible range -15 to 75 degC)",
+  "checks": {
+    "ndvi_range_pass": true,
+    "ndbi_range_pass": true,
+    "ndwi_range_pass": true,
+    "lst_finite_and_plausible_pass": true,
+    "lst_day_gte_night_pass": true,
+    "valid_dates_pass": true,
+    "valid_india_coordinates_pass": true,
+    "no_duplicates_pass": true,
+    "no_missing_values_pass": true,
+    "consistent_synthetic_classification_pass": true,
+    "all_20_cities_present_pass": true,
+    "expected_1200_records_pass": true
+  },
+  "missing_values_by_column": {},
+  "duplicate_keys": [],
+  "anomaly_count": 0,
+  "anomalies_sample": [],
+  "variable_statistics": {
+    "lst_day_mean_c": {
+      "count": 1200,
+      "min": 24.5,
+      "max": 54.36,
+      "mean": 38.923,
+      "median": 38.345,
+      "stdev": 5.4629
+    },
+    "lst_night_mean_c": {
+      "count": 1200,
+      "min": 7.62,
+      "max": 34.21,
+      "mean": 23.346,
+      "median": 24.155,
+      "stdev": 4.8664
+    },
+    "ndvi": {
+      "count": 1200,
+      "min": 0.106,
+      "max": 0.69,
+      "mean": 0.3619,
+      "median": 0.3475,
+      "stdev": 0.1154
+    },
+    "ndbi": {
+      "count": 1200,
+      "min": 0.074,
+      "max": 0.467,
+      "mean": 0.2743,
+      "median": 0.277,
+      "stdev": 0.074
+    },
+    "ndwi": {
+      "count": 1200,
+      "min": -0.309,
+      "max": 0.014,
+      "mean": -0.175,
+      "median": -0.191,
+      "stdev": 0.0629
+    }
+  },
+  "provenance_warning": "All 1,200 validated monthly records are classified as SYNTHETIC development proxies (HeatShield synthetic generator v1). They are NOT authentic satellite observations, must NOT be disaggregated to locality/street level, and must NOT be interpolated into synthetic daily satellite measurements."
+}

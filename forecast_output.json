@@ -1,0 +1,2135 @@
+﻿{
+    "timestamp":  "2026-08-02T04:24:21.419Z",
+    "areas":  [
+                  {
+                      "name":  "Thane Station",
+                      "lat":  19.1859,
+                      "lon":  72.9755,
+                      "elevation":  12,
+                      "peakUtci":  31.5,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.4,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.2,
+                      "next_24h_total_mm":  10,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Naupada",
+                      "lat":  19.1983,
+                      "lon":  72.9683,
+                      "elevation":  10,
+                      "peakUtci":  31.6,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.5,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  28,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  1.94,
+                      "next_24h_total_mm":  8.7,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Kopri",
+                      "lat":  19.2247,
+                      "lon":  72.9938,
+                      "elevation":  3,
+                      "peakUtci":  31.7,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.9,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.6,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.6,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  29,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  29.1,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.6,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  28.1,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  29.1,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.7,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.82,
+                      "next_24h_total_mm":  13.4,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Wagle Estate",
+                      "lat":  19.2041,
+                      "lon":  72.9691,
+                      "elevation":  15,
+                      "peakUtci":  31.5,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.4,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.7,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  28.9,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  1.8,
+                      "next_24h_total_mm":  7.9,
+                      "waterloggingRisk":  "Medium",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Majiwada",
+                      "lat":  19.2374,
+                      "lon":  72.975,
+                      "elevation":  8,
+                      "peakUtci":  31.6,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.8,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.5,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  28,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.46,
+                      "next_24h_total_mm":  11.4,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Manpada",
+                      "lat":  19.2561,
+                      "lon":  73.0031,
+                      "elevation":  30,
+                      "peakUtci":  31.1,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.1,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  29.9,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.1,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  28.9,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.1,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.5,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.5,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  29.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.1,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  28.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  63
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.97,
+                      "next_24h_total_mm":  14.8,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  63
+                  },
+                  {
+                      "name":  "Ghodbunder Rd",
+                      "lat":  19.2703,
+                      "lon":  72.9677,
+                      "elevation":  55,
+                      "peakUtci":  30.2,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  25.7,
+                                                "utci":  27.9,
+                                                "precipitation":  0.2,
+                                                "windspeed":  12.6,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.4,
+                                                "utci":  27.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  12,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.1,
+                                                "utci":  27.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  27.6,
+                                                "utci":  29.2,
+                                                "precipitation":  0.2,
+                                                "windspeed":  14.5,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  29.4,
+                                                "precipitation":  1.6,
+                                                "windspeed":  19.4,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  28.8,
+                                                "utci":  30.2,
+                                                "precipitation":  0.2,
+                                                "windspeed":  20.4,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26,
+                                                "utci":  28,
+                                                "precipitation":  0.5,
+                                                "windspeed":  16,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.2,
+                                                "utci":  27.5,
+                                                "precipitation":  0.2,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.1,
+                                                "utci":  27.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  9.3,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  24.8,
+                                                "utci":  27.1,
+                                                "precipitation":  0.5,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  26.9,
+                                                "precipitation":  0.8,
+                                                "windspeed":  6.9,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.5,
+                                                "utci":  27.7,
+                                                "precipitation":  2.2,
+                                                "windspeed":  11.3,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.6,
+                                                "utci":  29.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  12.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.4,
+                                                "utci":  29,
+                                                "precipitation":  0.3,
+                                                "windspeed":  18.3,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  25.8,
+                                                "utci":  27.9,
+                                                "precipitation":  0.2,
+                                                "windspeed":  13.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  25.7,
+                                                "utci":  27.9,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.9,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  3.12,
+                      "next_24h_total_mm":  17.79,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Hiranandani Est.",
+                      "lat":  19.2554,
+                      "lon":  72.9788,
+                      "elevation":  40,
+                      "peakUtci":  30.9,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  27.9,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  29.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  29.9,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  30.8,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  28.7,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.3,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  27.9,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.3,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.3,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  29.8,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  29.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  28.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.6,
+                      "next_24h_total_mm":  12.3,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Pokhran Road",
+                      "lat":  19.2189,
+                      "lon":  72.9903,
+                      "elevation":  25,
+                      "peakUtci":  31.3,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.2,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.1,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.2,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.7,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.6,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  29.8,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.3,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.31,
+                      "next_24h_total_mm":  10.4,
+                      "waterloggingRisk":  "Medium",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Kolbad",
+                      "lat":  19.1935,
+                      "lon":  72.9701,
+                      "elevation":  10,
+                      "peakUtci":  31.6,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.5,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  28,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  1.87,
+                      "next_24h_total_mm":  8.5,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Charai",
+                      "lat":  19.1921,
+                      "lon":  72.9774,
+                      "elevation":  8,
+                      "peakUtci":  31.6,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.8,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.5,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  28,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.6,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29.1,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.02,
+                      "next_24h_total_mm":  9.3,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Panchpakhadi",
+                      "lat":  19.1957,
+                      "lon":  72.9785,
+                      "elevation":  12,
+                      "peakUtci":  31.5,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.4,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.5,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  29,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.11,
+                      "next_24h_total_mm":  9.7,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Louis Wadi",
+                      "lat":  19.2093,
+                      "lon":  72.9734,
+                      "elevation":  15,
+                      "peakUtci":  31.5,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.5,
+                                                "utci":  29.4,
+                                                "precipitation":  0.1,
+                                                "windspeed":  11.7,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.2,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.5,
+                                                "utci":  28.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28,
+                                                "utci":  30.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  13.9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.1,
+                                                "utci":  30.4,
+                                                "precipitation":  0.4,
+                                                "windspeed":  16.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.3,
+                                                "utci":  31.3,
+                                                "precipitation":  0.4,
+                                                "windspeed":  18.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26.6,
+                                                "utci":  29.2,
+                                                "precipitation":  0.4,
+                                                "windspeed":  13.5,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.7,
+                                                "precipitation":  0.4,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.2,
+                                                "utci":  28.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.9,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.2,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.8,
+                                                "precipitation":  1.5,
+                                                "windspeed":  6.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  30.3,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.7,
+                                                "utci":  30,
+                                                "precipitation":  0.3,
+                                                "windspeed":  15.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.5,
+                                                "precipitation":  0.1,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.1,
+                                                "utci":  28.9,
+                                                "precipitation":  0.3,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.38,
+                      "next_24h_total_mm":  10.9,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Brahmand",
+                      "lat":  19.2631,
+                      "lon":  72.974,
+                      "elevation":  45,
+                      "peakUtci":  30.4,
+                      "heatRisk":  "low",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  25.7,
+                                                "utci":  28.1,
+                                                "precipitation":  0.2,
+                                                "windspeed":  12.6,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  25.4,
+                                                "utci":  27.8,
+                                                "precipitation":  0.3,
+                                                "windspeed":  12,
+                                                "predictedAqi":  65
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.1,
+                                                "utci":  27.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  10.1,
+                                                "predictedAqi":  64
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  27.6,
+                                                "utci":  29.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  14.5,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  27.8,
+                                                "utci":  29.6,
+                                                "precipitation":  1.6,
+                                                "windspeed":  19.4,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  28.8,
+                                                "utci":  30.4,
+                                                "precipitation":  0.2,
+                                                "windspeed":  20.4,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  26,
+                                                "utci":  28.3,
+                                                "precipitation":  0.5,
+                                                "windspeed":  16,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  25.2,
+                                                "utci":  27.8,
+                                                "precipitation":  0.2,
+                                                "windspeed":  10.9,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  25.1,
+                                                "utci":  27.6,
+                                                "precipitation":  0.2,
+                                                "windspeed":  9.3,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  24.8,
+                                                "utci":  27.4,
+                                                "precipitation":  0.5,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.5,
+                                                "utci":  27.1,
+                                                "precipitation":  0.8,
+                                                "windspeed":  6.9,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  25.5,
+                                                "utci":  27.9,
+                                                "precipitation":  2.2,
+                                                "windspeed":  11.3,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  27.6,
+                                                "utci":  29.6,
+                                                "precipitation":  0.3,
+                                                "windspeed":  12.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.4,
+                                                "utci":  29.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  18.3,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  25.8,
+                                                "utci":  28.1,
+                                                "precipitation":  0.2,
+                                                "windspeed":  13.1,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  25.7,
+                                                "utci":  28.1,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.9,
+                                                "predictedAqi":  62
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  3.04,
+                      "next_24h_total_mm":  16.92,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  65
+                  },
+                  {
+                      "name":  "Kalwa",
+                      "lat":  19.17,
+                      "lon":  73.0013,
+                      "elevation":  5,
+                      "peakUtci":  32.1,
+                      "heatRisk":  "medium",
+                      "next48_hourly":  [
+                                            {
+                                                "time":  "2026-08-02T00:00",
+                                                "temperature":  26.7,
+                                                "utci":  29.7,
+                                                "precipitation":  0.3,
+                                                "windspeed":  11.1,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T03:00",
+                                                "temperature":  24.8,
+                                                "utci":  28.2,
+                                                "precipitation":  0.6,
+                                                "windspeed":  9,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T06:00",
+                                                "temperature":  25.9,
+                                                "utci":  29.1,
+                                                "precipitation":  0.2,
+                                                "windspeed":  8.3,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-02T09:00",
+                                                "temperature":  28.7,
+                                                "utci":  31.1,
+                                                "precipitation":  0.1,
+                                                "windspeed":  13.2,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-02T12:00",
+                                                "temperature":  28.8,
+                                                "utci":  30.9,
+                                                "precipitation":  0.5,
+                                                "windspeed":  14.8,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-02T15:00",
+                                                "temperature":  29.5,
+                                                "utci":  31.8,
+                                                "precipitation":  0.1,
+                                                "windspeed":  16.5,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-02T18:00",
+                                                "temperature":  27.5,
+                                                "utci":  30.2,
+                                                "precipitation":  0.3,
+                                                "windspeed":  12.1,
+                                                "predictedAqi":  60
+                                            },
+                                            {
+                                                "time":  "2026-08-02T21:00",
+                                                "temperature":  26.4,
+                                                "utci":  29.4,
+                                                "precipitation":  0.3,
+                                                "windspeed":  6.9,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T00:00",
+                                                "temperature":  26.1,
+                                                "utci":  29.1,
+                                                "precipitation":  0.1,
+                                                "windspeed":  9.1,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T03:00",
+                                                "temperature":  25.3,
+                                                "utci":  28.5,
+                                                "precipitation":  0.4,
+                                                "windspeed":  7.7,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T06:00",
+                                                "temperature":  24.7,
+                                                "utci":  28.1,
+                                                "precipitation":  1.3,
+                                                "windspeed":  4.7,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T09:00",
+                                                "temperature":  26.3,
+                                                "utci":  29.4,
+                                                "precipitation":  1.4,
+                                                "windspeed":  2,
+                                                "predictedAqi":  59
+                                            },
+                                            {
+                                                "time":  "2026-08-03T12:00",
+                                                "temperature":  28.3,
+                                                "utci":  30.9,
+                                                "precipitation":  0.1,
+                                                "windspeed":  8.1,
+                                                "predictedAqi":  61
+                                            },
+                                            {
+                                                "time":  "2026-08-03T15:00",
+                                                "temperature":  27.9,
+                                                "utci":  30.4,
+                                                "precipitation":  0.1,
+                                                "windspeed":  13.6,
+                                                "predictedAqi":  62
+                                            },
+                                            {
+                                                "time":  "2026-08-03T18:00",
+                                                "temperature":  27,
+                                                "utci":  29.8,
+                                                "precipitation":  0.2,
+                                                "windspeed":  9.4,
+                                                "predictedAqi":  63
+                                            },
+                                            {
+                                                "time":  "2026-08-03T21:00",
+                                                "temperature":  26.2,
+                                                "utci":  29.3,
+                                                "precipitation":  0.2,
+                                                "windspeed":  7.2,
+                                                "predictedAqi":  63
+                                            }
+                                        ],
+                      "next_rain_max_mm_h":  2.32,
+                      "next_24h_total_mm":  10.96,
+                      "waterloggingRisk":  "High",
+                      "predictedAqi":  63
+                  }
+              ]
+}

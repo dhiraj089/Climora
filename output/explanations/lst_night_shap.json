@@ -1,0 +1,1391 @@
+{
+  "generated_at": "2026-12-08T12:39:33.284825+00:00",
+  "model_id": "lst_night_experimental_v1",
+  "model_name": "Experimental Monthly Nighttime LST Estimator",
+  "model_version": "1.0.0-experimental",
+  "algorithm": "linear_regression",
+  "explainer_type": "shap.LinearExplainer",
+  "data_classification": "EXPERIMENTAL_SYNTHETIC",
+  "validation_status": "EXPERIMENTAL_SYNTHETIC",
+  "background_sample_size": 120,
+  "explained_sample_size": 120,
+  "base_value": 24.2769,
+  "units": "\u00b0C",
+  "global_feature_importance": [
+    {
+      "feature": "air_temp_mean_c",
+      "mean_abs_shap": 13.2617,
+      "mean_signed_shap": 2.1787,
+      "relative_importance_pct": 40.69
+    },
+    {
+      "feature": "air_temp_max_mean_c",
+      "mean_abs_shap": 8.7219,
+      "mean_signed_shap": -1.3428,
+      "relative_importance_pct": 26.76
+    },
+    {
+      "feature": "air_temp_min_mean_c",
+      "mean_abs_shap": 8.7002,
+      "mean_signed_shap": -1.3835,
+      "relative_importance_pct": 26.69
+    },
+    {
+      "feature": "diurnal_temp_range_c",
+      "mean_abs_shap": 1.1083,
+      "mean_signed_shap": -0.0314,
+      "relative_importance_pct": 3.4
+    },
+    {
+      "feature": "ndbi",
+      "mean_abs_shap": 0.2027,
+      "mean_signed_shap": 0.0215,
+      "relative_importance_pct": 0.62
+    },
+    {
+      "feature": "ndvi",
+      "mean_abs_shap": 0.1853,
+      "mean_signed_shap": -0.0174,
+      "relative_importance_pct": 0.57
+    },
+    {
+      "feature": "cloud_cover_mean_pct",
+      "mean_abs_shap": 0.0988,
+      "mean_signed_shap": -0.0037,
+      "relative_importance_pct": 0.3
+    },
+    {
+      "feature": "humidity_mean_pct",
+      "mean_abs_shap": 0.0617,
+      "mean_signed_shap": 0.0037,
+      "relative_importance_pct": 0.19
+    },
+    {
+      "feature": "month_cos",
+      "mean_abs_shap": 0.0505,
+      "mean_signed_shap": -0.0029,
+      "relative_importance_pct": 0.15
+    },
+    {
+      "feature": "month",
+      "mean_abs_shap": 0.0479,
+      "mean_signed_shap": -0.0054,
+      "relative_importance_pct": 0.15
+    },
+    {
+      "feature": "ndwi",
+      "mean_abs_shap": 0.0283,
+      "mean_signed_shap": 0.0061,
+      "relative_importance_pct": 0.09
+    },
+    {
+      "feature": "month_sin",
+      "mean_abs_shap": 0.0269,
+      "mean_signed_shap": 0.0005,
+      "relative_importance_pct": 0.08
+    },
+    {
+      "feature": "solar_radiation_mean_mj_m2_day",
+      "mean_abs_shap": 0.0199,
+      "mean_signed_shap": 0.0011,
+      "relative_importance_pct": 0.06
+    },
+    {
+      "feature": "latitude",
+      "mean_abs_shap": 0.0197,
+      "mean_signed_shap": 0.0019,
+      "relative_importance_pct": 0.06
+    },
+    {
+      "feature": "longitude",
+      "mean_abs_shap": 0.0158,
+      "mean_signed_shap": -0.0006,
+      "relative_importance_pct": 0.05
+    },
+    {
+      "feature": "wind_speed_mean_kmh",
+      "mean_abs_shap": 0.0136,
+      "mean_signed_shap": -0.0004,
+      "relative_importance_pct": 0.04
+    },
+    {
+      "feature": "rainfall_total_mm",
+      "mean_abs_shap": 0.0115,
+      "mean_signed_shap": -0.0002,
+      "relative_importance_pct": 0.04
+    },
+    {
+      "feature": "season_code",
+      "mean_abs_shap": 0.0101,
+      "mean_signed_shap": -0.0007,
+      "relative_importance_pct": 0.03
+    },
+    {
+      "feature": "air_temp_anomaly_vs_train_clim_c",
+      "mean_abs_shap": 0.0069,
+      "mean_signed_shap": -0.0005,
+      "relative_importance_pct": 0.02
+    }
+  ],
+  "local_explanations": [
+    {
+      "city_id": "ahmedabad",
+      "city": "Ahmedabad",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 16.8449,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 21.05,
+          "shap_contribution": 25.5069,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.197,
+          "shap_contribution": 0.324,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.36,
+          "shap_contribution": 0.2759,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 17.28,
+          "shap_contribution": 0.1499,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 14.54,
+          "shap_contribution": -19.2722,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 27.55,
+          "shap_contribution": -12.4371,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 13.01,
+          "shap_contribution": -1.8907,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 44.4,
+          "shap_contribution": -0.0728,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 21.05,
+          "shap_contribution": 25.5069,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 14.54,
+          "shap_contribution": -19.2722,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 27.55,
+          "shap_contribution": -12.4371,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 13.01,
+          "shap_contribution": -1.8907,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.197,
+          "shap_contribution": 0.324,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.36,
+          "shap_contribution": 0.2759,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 17.28,
+          "shap_contribution": 0.1499,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        }
+      ]
+    },
+    {
+      "city_id": "bengaluru",
+      "city": "Bengaluru",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 19.6933,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.01,
+          "shap_contribution": 17.7943,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.312,
+          "shap_contribution": 0.1171,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "solar_radiation_mean_mj_m2_day",
+          "feature_value": 14.32,
+          "shap_contribution": 0.0203,
+          "direction": "positive"
+        },
+        {
+          "feature": "rainfall_total_mm",
+          "feature_value": 7.79,
+          "shap_contribution": 0.0106,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 28.01,
+          "shap_contribution": -11.266,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 18.0,
+          "shap_contribution": -11.029,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 10.01,
+          "shap_contribution": -0.1204,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 12.9716,
+          "shap_contribution": -0.0374,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.01,
+          "shap_contribution": 17.7943,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 28.01,
+          "shap_contribution": -11.266,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 18.0,
+          "shap_contribution": -11.029,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 10.01,
+          "shap_contribution": -0.1204,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.312,
+          "shap_contribution": 0.1171,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 12.9716,
+          "shap_contribution": -0.0374,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "bhopal",
+      "city": "Bhopal",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 15.2958,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.33,
+          "shap_contribution": 32.2752,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 28.49,
+          "shap_contribution": 0.0754,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 23.2599,
+          "shap_contribution": 0.0113,
+          "direction": "positive"
+        },
+        {
+          "feature": "rainfall_total_mm",
+          "feature_value": 3.07,
+          "shap_contribution": 0.0112,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 13.73,
+          "shap_contribution": -21.202,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 24.93,
+          "shap_contribution": -19.1073,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.2,
+          "shap_contribution": -0.8226,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.243,
+          "shap_contribution": -0.1113,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.33,
+          "shap_contribution": 32.2752,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 13.73,
+          "shap_contribution": -21.202,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 24.93,
+          "shap_contribution": -19.1073,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.2,
+          "shap_contribution": -0.8226,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.243,
+          "shap_contribution": -0.1113,
+          "direction": "negative"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 28.49,
+          "shap_contribution": 0.0754,
+          "direction": "positive"
+        }
+      ]
+    },
+    {
+      "city_id": "bhubaneswar",
+      "city": "Bhubaneswar",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 17.8442,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 20.73,
+          "shap_contribution": 26.7662,
+          "direction": "positive"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 8.66,
+          "shap_contribution": 0.6762,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 66.71,
+          "shap_contribution": 0.0194,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 37.31,
+          "shap_contribution": 0.0167,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 25.06,
+          "shap_contribution": -18.7763,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 16.4,
+          "shap_contribution": -14.8409,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.221,
+          "shap_contribution": -0.1841,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.392,
+          "shap_contribution": -0.0726,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 20.73,
+          "shap_contribution": 26.7662,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 25.06,
+          "shap_contribution": -18.7763,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 16.4,
+          "shap_contribution": -14.8409,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 8.66,
+          "shap_contribution": 0.6762,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.221,
+          "shap_contribution": -0.1841,
+          "direction": "negative"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.392,
+          "shap_contribution": -0.0726,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "chandigarh",
+      "city": "Chandigarh",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 10.9244,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 15.21,
+          "shap_contribution": 48.4876,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 30.7333,
+          "shap_contribution": 0.0467,
+          "direction": "positive"
+        },
+        {
+          "feature": "solar_radiation_mean_mj_m2_day",
+          "feature_value": 13.88,
+          "shap_contribution": 0.0232,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 67.43,
+          "shap_contribution": 0.0223,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 9.27,
+          "shap_contribution": -31.8277,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 21.14,
+          "shap_contribution": -28.7561,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.87,
+          "shap_contribution": -1.218,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.253,
+          "shap_contribution": -0.0782,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 15.21,
+          "shap_contribution": 48.4876,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 9.27,
+          "shap_contribution": -31.8277,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 21.14,
+          "shap_contribution": -28.7561,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.87,
+          "shap_contribution": -1.218,
+          "direction": "negative"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.253,
+          "shap_contribution": -0.0782,
+          "direction": "negative"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 47.64,
+          "shap_contribution": -0.0519,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "chennai",
+      "city": "Chennai",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 23.2365,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 25.4,
+          "shap_contribution": 8.3895,
+          "direction": "positive"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 7.66,
+          "shap_contribution": 1.2662,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.325,
+          "shap_contribution": 0.1601,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 80.77,
+          "shap_contribution": 0.0775,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 29.23,
+          "shap_contribution": -8.16,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 21.57,
+          "shap_contribution": -2.5237,
+          "direction": "negative"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 60.92,
+          "shap_contribution": -0.1402,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.402,
+          "shap_contribution": -0.093,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 25.4,
+          "shap_contribution": 8.3895,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 29.23,
+          "shap_contribution": -8.16,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 21.57,
+          "shap_contribution": -2.5237,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 7.66,
+          "shap_contribution": 1.2662,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.325,
+          "shap_contribution": 0.1601,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 60.92,
+          "shap_contribution": -0.1402,
+          "direction": "negative"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.402,
+          "shap_contribution": -0.093,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "delhi",
+      "city": "Delhi",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 8.7321,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 12.32,
+          "shap_contribution": 59.8599,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.376,
+          "shap_contribution": 0.3289,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.238,
+          "shap_contribution": 0.2406,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 71.25,
+          "shap_contribution": 0.0381,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 6.37,
+          "shap_contribution": -38.7367,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 18.27,
+          "shap_contribution": -36.0628,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.9,
+          "shap_contribution": -1.2357,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndwi",
+          "feature_value": -0.269,
+          "shap_contribution": -0.0505,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 12.32,
+          "shap_contribution": 59.8599,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 6.37,
+          "shap_contribution": -38.7367,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 18.27,
+          "shap_contribution": -36.0628,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.9,
+          "shap_contribution": -1.2357,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.376,
+          "shap_contribution": 0.3289,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.238,
+          "shap_contribution": 0.2406,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "guwahati",
+      "city": "Guwahati",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 16.0486,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.79,
+          "shap_contribution": 30.4651,
+          "direction": "positive"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 9.5,
+          "shap_contribution": 0.1805,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "wind_speed_mean_kmh",
+          "feature_value": 7.28,
+          "shap_contribution": 0.032,
+          "direction": "positive"
+        },
+        {
+          "feature": "latitude",
+          "feature_value": 26.1445,
+          "shap_contribution": 0.0249,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 24.54,
+          "shap_contribution": -20.1002,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 15.04,
+          "shap_contribution": -18.081,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.146,
+          "shap_contribution": -0.4323,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.502,
+          "shap_contribution": -0.2964,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 19.79,
+          "shap_contribution": 30.4651,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 24.54,
+          "shap_contribution": -20.1002,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 15.04,
+          "shap_contribution": -18.081,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.146,
+          "shap_contribution": -0.4323,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.502,
+          "shap_contribution": -0.2964,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 9.5,
+          "shap_contribution": 0.1805,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ]
+    },
+    {
+      "city_id": "hyderabad",
+      "city": "Hyderabad",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 20.1206,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.59,
+          "shap_contribution": 15.5119,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.272,
+          "shap_contribution": 0.1715,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.319,
+          "shap_contribution": 0.1402,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 22.22,
+          "shap_contribution": 0.117,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 18.15,
+          "shap_contribution": -10.6716,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 29.04,
+          "shap_contribution": -8.6437,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 10.89,
+          "shap_contribution": -0.6397,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "humidity_mean_pct",
+          "feature_value": 46.63,
+          "shap_contribution": -0.0636,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 23.59,
+          "shap_contribution": 15.5119,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 18.15,
+          "shap_contribution": -10.6716,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 29.04,
+          "shap_contribution": -8.6437,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 10.89,
+          "shap_contribution": -0.6397,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.272,
+          "shap_contribution": 0.1715,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.319,
+          "shap_contribution": 0.1402,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 22.22,
+          "shap_contribution": 0.117,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        }
+      ]
+    },
+    {
+      "city_id": "indore",
+      "city": "Indore",
+      "reference_date": "2025-12-01",
+      "base_value": 24.2769,
+      "predicted_value": 17.3523,
+      "top_positive_drivers": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 20.96,
+          "shap_contribution": 25.8611,
+          "direction": "positive"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 19.07,
+          "shap_contribution": 0.138,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.315,
+          "shap_contribution": 0.127,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndvi",
+          "feature_value": 0.324,
+          "shap_contribution": 0.0657,
+          "direction": "positive"
+        }
+      ],
+      "top_negative_drivers": [
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 15.43,
+          "shap_contribution": -17.1519,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 26.49,
+          "shap_contribution": -15.1357,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.06,
+          "shap_contribution": -0.74,
+          "direction": "negative"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        },
+        {
+          "feature": "ndwi",
+          "feature_value": -0.306,
+          "shap_contribution": -0.0714,
+          "direction": "negative"
+        }
+      ],
+      "top_contributions": [
+        {
+          "feature": "air_temp_mean_c",
+          "feature_value": 20.96,
+          "shap_contribution": 25.8611,
+          "direction": "positive"
+        },
+        {
+          "feature": "air_temp_min_mean_c",
+          "feature_value": 15.43,
+          "shap_contribution": -17.1519,
+          "direction": "negative"
+        },
+        {
+          "feature": "air_temp_max_mean_c",
+          "feature_value": 26.49,
+          "shap_contribution": -15.1357,
+          "direction": "negative"
+        },
+        {
+          "feature": "diurnal_temp_range_c",
+          "feature_value": 11.06,
+          "shap_contribution": -0.74,
+          "direction": "negative"
+        },
+        {
+          "feature": "cloud_cover_mean_pct",
+          "feature_value": 19.07,
+          "shap_contribution": 0.138,
+          "direction": "positive"
+        },
+        {
+          "feature": "ndbi",
+          "feature_value": 0.315,
+          "shap_contribution": 0.127,
+          "direction": "positive"
+        },
+        {
+          "feature": "month",
+          "feature_value": 12.0,
+          "shap_contribution": 0.0949,
+          "direction": "positive"
+        },
+        {
+          "feature": "month_cos",
+          "feature_value": 1.0,
+          "shap_contribution": -0.0867,
+          "direction": "negative"
+        }
+      ]
+    }
+  ],
+  "model_sensitivity_analysis": [
+    {
+      "feature": "air_temp_mean_c",
+      "perturbation": "+1 SD (4.553)",
+      "mean_prediction_delta": -17.9162,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "air_temp_max_mean_c",
+      "perturbation": "+1 SD (4.5373)",
+      "mean_prediction_delta": 11.5514,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "air_temp_min_mean_c",
+      "perturbation": "+1 SD (4.8067)",
+      "mean_prediction_delta": 11.4515,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "diurnal_temp_range_c",
+      "perturbation": "+1 SD (2.1117)",
+      "mean_prediction_delta": -1.2461,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "ndbi",
+      "perturbation": "+1 SD (0.0736)",
+      "mean_prediction_delta": 0.2437,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    },
+    {
+      "feature": "ndvi",
+      "perturbation": "+1 SD (0.1154)",
+      "mean_prediction_delta": -0.2347,
+      "units": "\u00b0C",
+      "interpretation_note": "Statistical model sensitivity only; NOT proof of physical causation."
+    }
+  ],
+  "plots": {
+    "bar_plot": "output/explanations/plots/lst_night_shap_bar.png",
+    "summary_plot": "output/explanations/plots/lst_night_shap_summary.png"
+  },
+  "causal_disclaimer": "SHAP attributions quantify how this EXPERIMENTAL_SYNTHETIC model weights input features on synthetic data. They do NOT establish physical or environmental causation."
+}

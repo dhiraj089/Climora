@@ -1,0 +1,12 @@
+# Heat Shield India — Phase 4 Optional Satellite Ingestion Dependencies
+# Install inside an isolated Python virtual environment (.venv-satellite):
+#   python -m venv .venv-satellite
+#   .\.venv-satellite\Scripts\Activate.ps1
+#   pip install -r pipeline\requirements-satellite.txt
+#
+# Local validation (`pipeline/satellite_data_pipeline.py`) uses Python stdlib
+# only and does NOT require installing these packages.
+
+earthengine-api>=1.0.0
+google-auth>=2.29.0
+python-dotenv>=1.0.1

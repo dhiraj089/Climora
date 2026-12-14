@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-08T11:39:23.040486+00:00",
+  "data_status": "SYNTHETIC",
+  "ml_mode": "EXPERIMENTAL_SYNTHETIC_DEMO",
+  "warning": "Prepared from SYNTHETIC weather fixtures only. Models trained on these splits learn generator assumptions, not real-world atmospheric or satellite physics. Do not claim real-world predictive accuracy until retrained and validated on authentic independent observational data.",
+  "split_policy": {
+    "strategy": "strict_chronological",
+    "train_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "validation_years": [
+      2024
+    ],
+    "test_years": [
+      2025
+    ],
+    "leakage_prevention": [
+      "All lag and rolling trend features are computed strictly from prior timestamps (shift >= 1).",
+      "No target or future-year statistics are used during feature engineering.",
+      "Monthly satellite index proxies (LST, NDVI, NDBI, NDWI) are kept strictly at monthly resolution and never interpolated into daily records."
+    ]
+  },
+  "daily_features": {
+    "granularity": "daily",
+    "satellite_indices_included": false,
+    "feature_columns": [
+      "air_temp_mean_c",
+      "air_temp_min_c",
+      "air_temp_max_c",
+      "humidity_pct",
+      "rainfall_mm",
+      "wind_speed_kmh",
+      "cloud_cover_pct",
+      "solar_radiation_mj_m2_day",
+      "pm25_ug_m3",
+      "pm10_ug_m3",
+      "month",
+      "season",
+      "temp_lag_1d_c",
+      "temp_roll_7d_past_c",
+      "temp_roll_30d_past_c",
+      "temp_trend_7d_vs_30d_c"
+    ],
+    "splits": {
+      "train": {
+        "path": "data/weather/ml/train_2021_2023_daily.csv",
+        "rows": 21900,
+        "years": [
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "val": {
+        "path": "data/weather/ml/val_2024_daily.csv",
+        "rows": 7320,
+        "years": [
+          2024
+        ]
+      },
+      "test": {
+        "path": "data/weather/ml/test_2025_daily.csv",
+        "rows": 7300,
+        "years": [
+          2025
+        ]
+      }
+    }
+  },
+  "monthly_features": {
+    "granularity": "monthly",
+    "satellite_indices_included": true,
+    "feature_columns": [
+      "air_temp_mean_c",
+      "air_temp_min_mean_c",
+      "air_temp_max_mean_c",
+      "air_temp_peak_c",
+      "humidity_mean_pct",
+      "rainfall_total_mm",
+      "wind_speed_mean_kmh",
+      "cloud_cover_mean_pct",
+      "solar_radiation_mean_mj_m2_day",
+      "lst_day_mean_c",
+      "lst_night_mean_c",
+      "ndvi",
+      "ndbi",
+      "ndwi",
+      "pm25_mean_ug_m3",
+      "pm10_mean_ug_m3",
+      "month",
+      "season",
+      "temp_lag_1m_c",
+      "temp_roll_3m_past_c",
+      "temp_lag_12m_c",
+      "temp_yoy_lag_delta_c",
+      "lst_day_lag_1m_c"
+    ],
+    "splits": {
+      "train": {
+        "path": "data/weather/ml/train_2021_2023_monthly.csv",
+        "rows": 720,
+        "years": [
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "val": {
+        "path": "data/weather/ml/val_2024_monthly.csv",
+        "rows": 240,
+        "years": [
+          2024
+        ]
+      },
+      "test": {
+        "path": "data/weather/ml/test_2025_monthly.csv",
+        "rows": 240,
+        "years": [
+          2025
+        ]
+      }
+    }
+  }
+}

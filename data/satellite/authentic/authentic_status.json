@@ -1,0 +1,8 @@
+{
+  "provider": "Google Earth Engine (earthengine-api)",
+  "status": "SATELLITE_PROVIDER_NOT_CONFIGURED",
+  "classification": "UNAVAILABLE",
+  "ingested_observations_count": 0,
+  "last_checked_at": "2026-12-08T12:14:37.360679+00:00",
+  "note": "No authentic satellite observations have been ingested yet. Follow docs/SATELLITE_SETUP.md to configure Google Earth Engine and run pipeline/gee_satellite_ingestion.py --city thane --pilot."
+}
