@@ -211,6 +211,31 @@ export function Dashboard() {
       setTab(matched.id)
     }
   }, [])
+
+  useEffect(() => {
+    if (typeof window === "undefined") return
+    const handleNavigateTab = (event: Event) => {
+      const custom = event as CustomEvent<{ tab?: TabId }>
+      const targetTab = custom.detail?.tab
+      if (!targetTab) return
+      if (ALL_TABS.some((t) => t.id === targetTab)) {
+        setTab(targetTab)
+        try {
+          const params = new URLSearchParams(window.location.search)
+          params.set("tab", targetTab)
+          window.history.replaceState(
+            null,
+            "",
+            `${window.location.pathname}?${params.toString()}${window.location.hash}`
+          )
+        } catch {
+          // Ignore history API restrictions
+        }
+      }
+    }
+    window.addEventListener("climora:navigate-tab", handleNavigateTab)
+    return () => window.removeEventListener("climora:navigate-tab", handleNavigateTab)
+  }, [])
   const [selectedId, setSelectedId] = useState<string>(summary.hottestZone.id)
   const [searchQuery, setSearchQuery] = useState("")
   const [searchError, setSearchError] = useState(false)

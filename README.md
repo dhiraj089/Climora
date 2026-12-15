@@ -48,7 +48,22 @@ Climora is organized into four functional groups spanning nine user-facing secti
 8. **Risk Horizon** — Multi-hazard seasonal environmental risk monitoring covering heat, winter cold, heavy rainfall, flood susceptibility, and air-quality hazard awareness.
 
 ### Decision & AI
-9. **Intervention Plan** — Personalized weather preparation offering practical clothing guidance, hydration and nutrition suggestions, packing checklists, seasonal readiness plans, and everyday precautions, complemented by the optional Gemini-powered **Climora Assistant**.
+9. **Intervention Plan** — Personalized weather preparation offering practical clothing guidance, hydration and nutrition suggestions, packing checklists, seasonal readiness plans, and everyday precautions, complemented by the Gemini-powered **Climora Assistant**.
+
+---
+
+## Climora Assistant
+
+**Climora Assistant** (*Your climate. Understood.*) is a server-grounded environmental intelligence assistant integrated with all nine Climora sections:
+
+- **Gemini AI Integration (`@google/genai`):** Uses server-side `GEMINI_API_KEY` (and optional `GEMINI_MODEL` override) with supported Gemini Flash-class models. Secrets are never exposed to the browser.
+- **Verified Environmental Grounding:** Selectively queries Climora's live weather, 48-hour/7-day forecasts, PureAir CAMS AQI, Safe Hours windows, RainFlow outlook, DrainSafe terrain susceptibility, Risk Horizon seasonal risks, Intervention Plan recommendations, and 2021–2025 Climate Echo historical archive (clearly distinguishing synthetic development data from ERA5 reanalysis).
+- **Live & India-Wide Location Support:** Supports explicit GPS consent, manual city/state search across India, follow-up conversation location retention, and National India overview.
+- **Multilingual Support:** Responds in English, Hindi (`हिंदी`), and Marathi (`मराठी`) while preserving accurate scientific units.
+- **Graceful Non-AI Fallback:** If `GEMINI_API_KEY` is unconfigured or provider quotas are reached, the assistant transparently serves verified **Climora Data Summary** responses with structured cards, source attributions, and section links.
+- **Responsive UI:** Uses Climora's warm ivory and sage-green palette with a desktop floating chat panel (`≥768px`) and a full-screen safe-area-aware mobile sheet (`<768px`) positioned cleanly above mobile bottom navigation.
+
+**Configuration & Quotas:** Set `GEMINI_API_KEY` (and optionally `GEMINI_MODEL`) in `.env.local` for local development or in Vercel Environment Variables for production. Free-tier Google AI Studio keys are subject to Google's per-minute and daily rate limits; `/api/chat` also enforces request size, message length, concurrency, and per-instance rate-limit protections.
 
 ---
 
