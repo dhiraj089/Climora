@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useCallback, useEffect, useId, useRef, useState } from "react"
+import { createPortal } from "react-dom"
 import styles from "./intro-overlay.module.css"
 
 export interface IntroOverlayProps {
@@ -19,10 +20,16 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
   const [replayKey, setReplayKey] = useState(0)
   const [isExiting, setIsExiting] = useState(false)
   const [isPortrait, setIsPortrait] = useState(false)
+  const [isClient, setIsClient] = useState(false)
 
+  const rafRef = useRef<number | null>(null)
   const autoTimerRef = useRef<number | null>(null)
   const fadeTimerRef = useRef<number | null>(null)
   const hasExitedRef = useRef(false)
+
+  useEffect(() => {
+    setIsClient(true)
+  }, [])
 
   useEffect(() => {
     if (typeof window === "undefined" || typeof window.matchMedia !== "function") return
@@ -44,6 +51,9 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
     const prevBodyOverflow = document.body.style.overflow
     document.documentElement.style.overflow = "hidden"
     document.body.style.overflow = "hidden"
+    if (typeof window !== "undefined") {
+      window.scrollTo(0, 0)
+    }
 
     return () => {
       document.documentElement.style.overflow = prevHtmlOverflow
@@ -52,6 +62,10 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
   }, [isOpen])
 
   const clearTimers = useCallback(() => {
+    if (rafRef.current !== null && typeof window !== "undefined") {
+      window.cancelAnimationFrame(rafRef.current)
+      rafRef.current = null
+    }
     if (autoTimerRef.current !== null) {
       window.clearTimeout(autoTimerRef.current)
       autoTimerRef.current = null
@@ -94,11 +108,21 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
 
     hasExitedRef.current = false
     setIsExiting(false)
+    clearTimers()
 
-    autoTimerRef.current = window.setTimeout(() => {
-      autoTimerRef.current = null
-      finishIntro(false)
-    }, AUTO_ENTER_DELAY_MS)
+    const scheduleCompletion = () => {
+      rafRef.current = null
+      autoTimerRef.current = window.setTimeout(() => {
+        autoTimerRef.current = null
+        finishIntro(false)
+      }, AUTO_ENTER_DELAY_MS)
+    }
+
+    if (typeof window.requestAnimationFrame === "function") {
+      rafRef.current = window.requestAnimationFrame(scheduleCompletion)
+    } else {
+      scheduleCompletion()
+    }
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -138,7 +162,7 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
   const rgId = `rg-${uid}`
   const cpId = `cp-${uid}`
 
-  return (
+  const overlayNode = (
     <div
       className={`${styles.overlay} ${isExiting ? styles.overlayExiting : ""}`}
       role="dialog"
@@ -416,4 +440,10 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
       </div>
     </div>
   )
+
+  if (isClient && typeof document !== "undefined") {
+    return createPortal(overlayNode, document.body)
+  }
+
+  return overlayNode
 }

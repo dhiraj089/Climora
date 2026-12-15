@@ -3,6 +3,7 @@ import { CLIMORA_ASSETS, CLIMORA_BRAND } from '@/lib/branding'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
+    id: '/',
     name: CLIMORA_BRAND.name,
     short_name: CLIMORA_BRAND.name,
     description: CLIMORA_BRAND.description,

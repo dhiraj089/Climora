@@ -1,6 +1,6 @@
 "use client"
 
-import { useMemo, useState, useEffect, useCallback } from "react"
+import { useMemo, useState, useEffect, useCallback, useRef } from "react"
 import { useWeatherSound } from "@/hooks/useWeatherSound"
 import { generateZones, computeUTCI, classifyRisk } from "@/lib/synthetic-data"
 import { summarize } from "@/lib/summary"
@@ -218,45 +218,59 @@ export function Dashboard() {
   const [isMobileOpen, setIsMobileOpen] = useState(false)
   const [showLiveAlertBanner, setShowLiveAlertBanner] = useState(true)
   const [showIntro, setShowIntro] = useState(true)
+  const lastHiddenAtRef = useRef<number | null>(null)
 
   useEffect(() => {
     if (typeof window === "undefined") return
-    const INTRO_SESSION_KEY = "climora_intro_session"
-    const LEGACY_INTRO_KEY = "climora_intro_seen"
-    const INTRO_SESSION_TTL_MS = 30 * 60 * 1000
+    const LEGACY_INTRO_KEYS = ["climora_intro_seen", "climora_intro_session"]
 
     try {
-      // Remove legacy boolean flag so restored mobile/iOS PWA sessions are not permanently suppressed
-      window.sessionStorage.removeItem(LEGACY_INTRO_KEY)
-      window.localStorage.removeItem(LEGACY_INTRO_KEY)
-
-      const params = new URLSearchParams(window.location.search)
-      if (params.get("intro") === "1") {
-        setShowIntro(true)
-        return
-      }
-
-      const rawSeenAt = window.sessionStorage.getItem(INTRO_SESSION_KEY)
-      if (rawSeenAt) {
-        const seenAt = Number(rawSeenAt)
-        const ageMs = Date.now() - seenAt
-        if (Number.isFinite(seenAt) && ageMs >= 0 && ageMs < INTRO_SESSION_TTL_MS) {
-          setShowIntro(false)
-        } else {
-          window.sessionStorage.removeItem(INTRO_SESSION_KEY)
-        }
+      // Remove legacy intro-suppression keys while preserving all user preferences and app data
+      for (const key of LEGACY_INTRO_KEYS) {
+        window.sessionStorage.removeItem(key)
+        window.localStorage.removeItem(key)
       }
     } catch {
       // Ignore storage access errors in restricted browsing contexts
     }
   }, [])
 
-  const handleEnterDashboard = useCallback(() => {
-    try {
-      window.sessionStorage.setItem("climora_intro_session", String(Date.now()))
-    } catch {
-      // Ignore storage access errors in restricted browsing contexts
+  useEffect(() => {
+    if (typeof window === "undefined" || typeof document === "undefined") return
+
+    // Account for iOS standalone PWA restoring an existing web-app session after a long idle period,
+    // without treating normal short app switches (visibilitychange) as a new launch.
+    const STANDALONE_IDLE_RELAUNCH_MS = 30 * 60 * 1000
+    const isStandaloneApp = () =>
+      (typeof window.matchMedia === "function" &&
+        window.matchMedia("(display-mode: standalone)").matches) ||
+      Boolean((window.navigator as Navigator & { standalone?: boolean }).standalone)
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === "hidden") {
+        lastHiddenAtRef.current = Date.now()
+        return
+      }
+      if (
+        document.visibilityState === "visible" &&
+        lastHiddenAtRef.current !== null &&
+        isStandaloneApp()
+      ) {
+        const hiddenDurationMs = Date.now() - lastHiddenAtRef.current
+        lastHiddenAtRef.current = null
+        if (hiddenDurationMs >= STANDALONE_IDLE_RELAUNCH_MS) {
+          setShowIntro(true)
+        }
+      }
     }
+
+    document.addEventListener("visibilitychange", handleVisibilityChange)
+    return () => {
+      document.removeEventListener("visibilitychange", handleVisibilityChange)
+    }
+  }, [])
+
+  const handleEnterDashboard = useCallback(() => {
     setShowIntro(false)
   }, [])
   const [soundEnabled, setSoundEnabled] = useState(true)
@@ -482,6 +496,22 @@ export function Dashboard() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Mobile Sidebar Intro Replay Control */}
+        <div className="px-3 pb-2 md:hidden">
+          <button
+            type="button"
+            onClick={() => {
+              setIsMobileOpen(false)
+              setShowIntro(true)
+            }}
+            className="w-full flex items-center justify-center gap-2 rounded-xl border border-[#E07A5F]/40 bg-[#E07A5F]/15 px-3 py-2 text-xs font-bold text-[#F4F1DE] hover:bg-[#E07A5F]/25 transition-colors cursor-pointer"
+            title="Replay Climora Intro"
+          >
+            <Zap size={14} className="text-[#E07A5F]" />
+            <span>Replay Intro</span>
+          </button>
         </div>
 
         {/* Sidebar Footer */}
