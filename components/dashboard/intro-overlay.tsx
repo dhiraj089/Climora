@@ -18,10 +18,38 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
 
   const [replayKey, setReplayKey] = useState(0)
   const [isExiting, setIsExiting] = useState(false)
+  const [isPortrait, setIsPortrait] = useState(false)
 
   const autoTimerRef = useRef<number | null>(null)
   const fadeTimerRef = useRef<number | null>(null)
   const hasExitedRef = useRef(false)
+
+  useEffect(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return
+    const query = window.matchMedia("(orientation: portrait)")
+    const updateOrientation = () => setIsPortrait(query.matches)
+    updateOrientation()
+
+    if (typeof query.addEventListener === "function") {
+      query.addEventListener("change", updateOrientation)
+      return () => query.removeEventListener("change", updateOrientation)
+    }
+    query.addListener(updateOrientation)
+    return () => query.removeListener(updateOrientation)
+  }, [])
+
+  useEffect(() => {
+    if (!isOpen || typeof document === "undefined") return
+    const prevHtmlOverflow = document.documentElement.style.overflow
+    const prevBodyOverflow = document.body.style.overflow
+    document.documentElement.style.overflow = "hidden"
+    document.body.style.overflow = "hidden"
+
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow
+      document.body.style.overflow = prevBodyOverflow
+    }
+  }, [isOpen])
 
   const clearTimers = useCallback(() => {
     if (autoTimerRef.current !== null) {
@@ -137,7 +165,11 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
 
         {/* Scene 1: The World */}
         <div className={styles.world}>
-          <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <svg
+            viewBox={isPortrait ? "160 0 880 700" : "0 0 1200 700"}
+            preserveAspectRatio={isPortrait ? "xMidYMid meet" : "xMidYMid slice"}
+            aria-hidden="true"
+          >
             <defs>
               <radialGradient id={goldId}>
                 <stop offset="0" stopColor="#fff3c8" />
@@ -181,8 +213,8 @@ export function IntroOverlay({ onEnter, isOpen }: IntroOverlayProps) {
                 </g>
               </g>
               <polygon className={styles.beam} points="560,200 640,200 720,610 480,610" fill={`url(#${bmId})`} />
-              <path d="M0 520 C200 470 400 500 600 480 C800 460 1000 500 1200 470 L1200 700 L0 700Z" fill="#eee8d2" />
-              <path d="M0 585 C250 545 500 595 760 565 C960 545 1100 575 1200 560 L1200 700 L0 700Z" fill="#dfe5d0" />
+              <path d="M0 520 C200 470 400 500 600 480 C800 460 1000 500 1200 470 L1400 470 L1400 1800 L-200 1800 L-200 520Z" fill="#eee8d2" />
+              <path d="M0 585 C250 545 500 595 760 565 C960 545 1100 575 1200 560 L1400 560 L1400 1800 L-200 1800 L-200 585Z" fill="#dfe5d0" />
               <g transform="translate(0 612)">
                 <g className={styles.walker}>
                   <ellipse cx="0" cy="3" rx="32" ry="4.5" fill="#6b5f3a" opacity=".16" />

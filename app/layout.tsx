@@ -13,6 +13,11 @@ export const metadata: Metadata = {
   title: CLIMORA_BRAND.browserTitle,
   description: CLIMORA_BRAND.description,
   applicationName: CLIMORA_BRAND.name,
+  appleWebApp: {
+    capable: true,
+    title: CLIMORA_BRAND.name,
+    statusBarStyle: 'default',
+  },
   icons: {
     icon: [
       {
@@ -67,6 +72,9 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
   colorScheme: 'light',
   themeColor: '#F4F1DE',
 }

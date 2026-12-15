@@ -7,6 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: CLIMORA_BRAND.name,
     description: CLIMORA_BRAND.description,
     start_url: '/',
+    scope: '/',
     display: 'standalone',
     background_color: '#F3F3EB',
     theme_color: '#F3F3EB',

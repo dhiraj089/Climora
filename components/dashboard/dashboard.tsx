@@ -221,9 +221,30 @@ export function Dashboard() {
 
   useEffect(() => {
     if (typeof window === "undefined") return
+    const INTRO_SESSION_KEY = "climora_intro_session"
+    const LEGACY_INTRO_KEY = "climora_intro_seen"
+    const INTRO_SESSION_TTL_MS = 30 * 60 * 1000
+
     try {
-      if (window.sessionStorage.getItem("climora_intro_seen") === "1") {
-        setShowIntro(false)
+      // Remove legacy boolean flag so restored mobile/iOS PWA sessions are not permanently suppressed
+      window.sessionStorage.removeItem(LEGACY_INTRO_KEY)
+      window.localStorage.removeItem(LEGACY_INTRO_KEY)
+
+      const params = new URLSearchParams(window.location.search)
+      if (params.get("intro") === "1") {
+        setShowIntro(true)
+        return
+      }
+
+      const rawSeenAt = window.sessionStorage.getItem(INTRO_SESSION_KEY)
+      if (rawSeenAt) {
+        const seenAt = Number(rawSeenAt)
+        const ageMs = Date.now() - seenAt
+        if (Number.isFinite(seenAt) && ageMs >= 0 && ageMs < INTRO_SESSION_TTL_MS) {
+          setShowIntro(false)
+        } else {
+          window.sessionStorage.removeItem(INTRO_SESSION_KEY)
+        }
       }
     } catch {
       // Ignore storage access errors in restricted browsing contexts
@@ -232,7 +253,7 @@ export function Dashboard() {
 
   const handleEnterDashboard = useCallback(() => {
     try {
-      window.sessionStorage.setItem("climora_intro_seen", "1")
+      window.sessionStorage.setItem("climora_intro_session", String(Date.now()))
     } catch {
       // Ignore storage access errors in restricted browsing contexts
     }

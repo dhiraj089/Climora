@@ -2,17 +2,20 @@
   position: fixed;
   inset: 0;
   z-index: 10000;
-  width: 100vw;
+  width: 100%;
   height: 100vh;
+  height: 100svh;
   height: 100dvh;
   color-scheme: light;
   box-sizing: border-box;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
   background: #faf8f1;
   color: #1f3a2e;
   font-family: var(--font-inter), Inter, system-ui, sans-serif;
   overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
   opacity: 1;
   transition: opacity 0.45s ease;
 }
@@ -37,7 +40,10 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 24px;
+  padding: calc(24px + env(safe-area-inset-top, 0px))
+    calc(24px + env(safe-area-inset-right, 0px))
+    calc(24px + env(safe-area-inset-bottom, 0px))
+    calc(24px + env(safe-area-inset-left, 0px));
   background: radial-gradient(ellipse at 50% 30%, #fffefa 0%, #faf8f1 60%, #f3efe1 100%);
 }
 
@@ -110,23 +116,23 @@
 }
 
 .th {
-  transform-origin: 0 -88px;
+  transform-origin: 0px -88px;
 }
 
 .sh {
-  transform-origin: 0 -46px;
+  transform-origin: 0px -46px;
 }
 
 .ua {
-  transform-origin: 0 -144px;
+  transform-origin: 0px -144px;
 }
 
 .fa {
-  transform-origin: 0 -114px;
+  transform-origin: 0px -114px;
 }
 
 .head {
-  transform-origin: 0 -150px;
+  transform-origin: 0px -150px;
 }
 
 .th.n {
@@ -582,6 +588,8 @@
   text-decoration: none;
   border-radius: 4px;
   transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 .devLink:hover {
@@ -615,6 +623,8 @@
   opacity: 0;
   animation: up2 1s ease 15.2s forwards;
   transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 .enter:hover {
@@ -648,7 +658,8 @@
 .skip,
 .replay {
   position: absolute;
-  top: calc(20px + env(safe-area-inset-top, 0px));
+  top: calc(16px + env(safe-area-inset-top, 0px));
+  padding: 6px 4px;
   background: none;
   border: 0;
   color: #7b7e90;
@@ -656,6 +667,8 @@
   letter-spacing: 0.12em;
   cursor: pointer;
   z-index: 5;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
 .skip:hover,
@@ -671,12 +684,12 @@
 }
 
 .skip {
-  right: 24px;
+  right: calc(24px + env(safe-area-inset-right, 0px));
   animation: gone 0.5s ease 15s forwards;
 }
 
 .replay {
-  left: 24px;
+  left: calc(24px + env(safe-area-inset-left, 0px));
   opacity: 0;
   animation: up2 1s ease 15.5s forwards;
 }
@@ -685,6 +698,80 @@
   to {
     opacity: 0;
     visibility: hidden;
+  }
+}
+
+@media (max-width: 480px) {
+  .stage {
+    padding: calc(20px + env(safe-area-inset-top, 0px))
+      calc(16px + env(safe-area-inset-right, 0px))
+      calc(20px + env(safe-area-inset-bottom, 0px))
+      calc(16px + env(safe-area-inset-left, 0px));
+  }
+  .orb {
+    width: clamp(54px, 16.5vmin, 72px);
+    height: clamp(54px, 16.5vmin, 72px);
+  }
+  .orb em {
+    top: calc(100% + 10px);
+    font-size: clamp(9px, 2.5vmin, 12px);
+    letter-spacing: 0.14em;
+  }
+  .logo {
+    width: min(40vmin, 170px);
+  }
+  .word {
+    margin-top: 24px;
+    font-size: clamp(24px, 7.2vw, 36px);
+    letter-spacing: 0.34em;
+    padding-left: 0.34em;
+  }
+  .tag {
+    margin-top: 16px;
+    font-size: clamp(15px, 4.2vw, 19px);
+  }
+  .pil {
+    margin-top: 12px;
+    font-size: clamp(9px, 2.5vw, 12px);
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+    max-width: 100%;
+  }
+  .dev {
+    margin-top: 24px;
+    gap: 8px;
+  }
+  .enter {
+    bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+    padding: 12px 24px;
+  }
+  .skip {
+    right: calc(16px + env(safe-area-inset-right, 0px));
+  }
+  .replay {
+    left: calc(16px + env(safe-area-inset-left, 0px));
+  }
+}
+
+@media (max-height: 640px) {
+  .logo {
+    width: min(26vmin, 150px);
+  }
+  .word {
+    margin-top: 18px;
+  }
+  .tag {
+    margin-top: 12px;
+  }
+  .pil {
+    margin-top: 10px;
+  }
+  .dev {
+    margin-top: 18px;
+    gap: 6px;
+  }
+  .enter {
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
   }
 }
 
